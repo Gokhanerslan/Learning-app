@@ -1,10 +1,10 @@
 import { useSyncExternalStore } from 'react'
 
-/** localStorage üzerinde tutulan, React bileşenlerinin abone olabildiği küçük depo. */
-export function createStore<T>(key: string, initial: T) {
+/** localStorage üzerinde (persist=false ise yalnızca bellekte) tutulan, React bileşenlerinin abone olabildiği küçük depo. */
+export function createStore<T>(key: string, initial: T, persist = true) {
   let value: T = initial
   try {
-    const raw = localStorage.getItem(key)
+    const raw = persist ? localStorage.getItem(key) : null
     if (raw) value = { ...initial, ...JSON.parse(raw) }
   } catch {
     /* bozuk veri: varsayılanla devam */
@@ -15,7 +15,7 @@ export function createStore<T>(key: string, initial: T) {
   const set = (next: T | ((prev: T) => T)) => {
     value = typeof next === 'function' ? (next as (p: T) => T)(value) : next
     try {
-      localStorage.setItem(key, JSON.stringify(value))
+      if (persist) localStorage.setItem(key, JSON.stringify(value))
     } catch {
       /* depolama dolu ya da kapalı */
     }

@@ -4,7 +4,7 @@ import { NavLink, Outlet, useLocation } from 'react-router-dom'
 
 const NAV = [
   { to: '/', label: 'Ana Sayfa', icon: House, match: (p: string) => p === '/' || p === '/tekrar' || p === '/ozet' || p === '/ara' },
-  { to: '/ogrenme', label: 'Öğrenme', icon: BookOpenText, match: (p: string) => p.startsWith('/ogrenme') || p.startsWith('/ders') },
+  { to: '/ogrenme', label: 'Öğrenme', icon: BookOpenText, match: (p: string) => p.startsWith('/ogrenme') || p.startsWith('/ders') || p === '/pdf-ders' },
   { to: '/sinavlar', label: 'Sınavlar', icon: ClipboardList, match: (p: string) => p.startsWith('/sinav') },
   { to: '/profil', label: 'Profil', icon: User, match: (p: string) => p.startsWith('/profil') },
 ]

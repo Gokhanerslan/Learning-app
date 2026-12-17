@@ -1,4 +1,5 @@
-import { Copy, Download, Moon, Sun, Trash2, Upload } from 'lucide-react'
+import { Copy, Download, FileUp, Moon, Sun, Trash2, Upload } from 'lucide-react'
+import { Link } from 'react-router-dom'
 import { useRef, useState } from 'react'
 import { Page } from '../components/Layout'
 import { GENERATOR_PROMPT } from '../data/generatorPrompt'
@@ -60,11 +61,19 @@ export function ProfilePage() {
         </div>
       </div>
 
-      <h2 className="section-title">PDF'ten ders oluştur</h2>
+      <h2 className="section-title">Ders ekle</h2>
+      <Link to="/pdf-ders" className="list-item">
+        <span className="tile-icon"><FileUp size={24} /></span>
+        <span className="grow">
+          <span className="li-title">PDF'ten ders oluştur</span>
+          <span className="li-sub">PDF'i yükleyin, Claude API ile otomatik hazırlansın</span>
+        </span>
+        <span className="chev">›</span>
+      </Link>
       <div className="card stack">
-        <p>
-          Elinizdeki bir PDF'i (örn. C++ veya PLC notları) derse dönüştürmek için: aşağıdaki talimatı kopyalayın,
-          PDF ile birlikte Claude'a gönderin, gelen cevabı aşağıdaki kutuya yapıştırın.
+        <h3>Elle ekleme (API anahtarı olmadan)</h3>
+        <p className="small">
+          Aşağıdaki talimatı kopyalayın, PDF ile birlikte Claude sohbetine gönderin, gelen cevabı kutuya yapıştırın.
         </p>
         <button className="btn" onClick={async () => {
           await navigator.clipboard.writeText(GENERATOR_PROMPT)

@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react'
 import { HashRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { Layout } from './components/Layout'
 import { ActivityPage } from './pages/ActivityPage'
@@ -6,6 +7,9 @@ import { HomePage, QuickReviewPage, SearchPage, SummaryPage } from './pages/Home
 import { CoursePage, LearnPage, UnitPage } from './pages/LearnPages'
 import { ProfilePage } from './pages/ProfilePage'
 import { ScrollToTop } from './components/ScrollToTop'
+
+// Claude SDK'sı yalnızca bu ekran açıldığında yüklenir
+const PdfImportPage = lazy(() => import('./pages/PdfImportPage').then((m) => ({ default: m.PdfImportPage })))
 
 export default function App() {
   return (
@@ -24,6 +28,7 @@ export default function App() {
           <Route path="sinavlar" element={<ExamsPage />} />
           <Route path="sinav/:courseId/:type" element={<ExamRunPage />} />
           <Route path="profil" element={<ProfilePage />} />
+          <Route path="pdf-ders" element={<Suspense fallback={null}><PdfImportPage /></Suspense>} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>

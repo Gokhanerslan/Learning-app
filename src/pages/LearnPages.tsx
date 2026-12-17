@@ -31,11 +31,11 @@ export function LearnPage() {
     <Page header={<div className="plain-header"><h1>Öğrenme</h1></div>}>
       <h2 className="section-title">Derslerim</h2>
       <CourseList courses={courses} />
-      <Link to="/profil" className="list-item dashed">
+      <Link to="/pdf-ders" className="list-item dashed">
         <span className="tile-icon"><PlusCircle size={24} /></span>
         <span className="grow">
-          <span className="li-title">Ders ekle</span>
-          <span className="li-sub">Hazırladığınız ders dosyasını (JSON) içe aktarın</span>
+          <span className="li-title">PDF'ten ders oluştur</span>
+          <span className="li-sub">PDF yükleyin, Claude ünite ünite tüm etkinlikleri hazırlasın</span>
         </span>
       </Link>
     </Page>

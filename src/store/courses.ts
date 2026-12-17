@@ -85,3 +85,7 @@ export function examScopeLabel(course: Course) {
   if (midterm.length === all.length) return `Tüm sınavlar: Ünite ${range(all)}`
   return `Vize: Ünite ${range(midterm)} · Diğerleri: ${range(all)}`
 }
+
+export function findCourseById(id: string): Course | undefined {
+  return getAllCourses().find((c) => c.id === id)
+}

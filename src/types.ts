@@ -8,8 +8,8 @@ export interface Course {
   id: string
   title: string
   description?: string
-  /** Uygulamayla gelen örnek ders mi, kullanıcının eklediği ders mi */
-  source?: 'builtin' | 'imported'
+  /** repo: depodaki dersler/ klasöründen gelir. imported: kullanıcının bu cihazda eklediği ders */
+  source?: 'repo' | 'imported'
   units: Unit[]
 }
 
@@ -18,6 +18,8 @@ export interface Unit {
   number: number
   title: string
   examScope?: ExamScope
+  /** Ünitenin kapsamı (konular, PDF'teki sayfa aralığı). Yapay zekâ talimatlarında kullanılır. */
+  focus?: string
   content: UnitContent
 }
 

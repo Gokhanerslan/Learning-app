@@ -1,4 +1,5 @@
-import { BookOpenText, ClipboardCheck, Info, ListChecks, PlusCircle } from 'lucide-react'
+import { BookOpenText, ClipboardCheck, Info, ListChecks, Sparkles } from 'lucide-react'
+import { AddCourseLinks } from '../components/AddCourseLinks'
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { ACTIVITIES, SECTIONS, hasContent } from '../activities/registry'
@@ -16,7 +17,7 @@ export function CourseList({ courses }: { courses: Course[] }) {
           <span className="tile-icon"><BookOpenText size={24} /></span>
           <span className="grow">
             <span className="li-title">{c.title}</span>
-            <span className="li-sub">{c.units.length} ünite{c.source === 'builtin' ? ' · örnek ders' : ''}</span>
+            <span className="li-sub">{c.units.length} ünite{c.source === 'imported' ? ' · bu cihazda' : ''}</span>
           </span>
           <span className="chev">›</span>
         </Link>
@@ -31,13 +32,8 @@ export function LearnPage() {
     <Page header={<div className="plain-header"><h1>Öğrenme</h1></div>}>
       <h2 className="section-title">Derslerim</h2>
       <CourseList courses={courses} />
-      <Link to="/pdf-ders" className="list-item dashed">
-        <span className="tile-icon"><PlusCircle size={24} /></span>
-        <span className="grow">
-          <span className="li-title">PDF'ten ders oluştur</span>
-          <span className="li-sub">PDF yükleyin, Claude ünite ünite tüm etkinlikleri hazırlasın</span>
-        </span>
-      </Link>
+      <h2 className="section-title">Ders ekle</h2>
+      <AddCourseLinks />
     </Page>
   )
 }
@@ -103,6 +99,14 @@ export function CoursePage() {
           {grid(finalOnly, 'orange')}
         </>
       )}
+      <Link to={`/sihirbaz/${course.id}`} className="list-item dashed">
+        <span className="tile-icon"><Sparkles size={22} /></span>
+        <span className="grow">
+          <span className="li-title">İçerik ekle / güncelle</span>
+          <span className="li-sub">Ünite içeriklerini bir yapay zekâ sohbetiyle hazırlayın</span>
+        </span>
+        <span className="chev">›</span>
+      </Link>
     </Page>
   )
 }
@@ -118,7 +122,12 @@ export function UnitPage() {
   return (
     <Page header={<BackHeader badge={unit.number} title={`Ünite ${unit.number}`} subtitle={course.title} to={`/ders/${course.id}`} />}>
       <p className="unit-title">{unit.title}</p>
-      {available.length === 0 && <Empty>Bu ünite için henüz içerik eklenmemiş.</Empty>}
+      {available.length === 0 && (
+        <Empty>
+          Bu ünite için henüz içerik eklenmemiş.{' '}
+          <Link className="link" to={`/sihirbaz/${course.id}`}>Yapay zekâ ile hazırlayın</Link>
+        </Empty>
+      )}
       {SECTIONS.map((section) => {
         const items = available.filter((a) => a.section === section)
         if (!items.length) return null

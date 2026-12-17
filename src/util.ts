@@ -19,3 +19,21 @@ export function normalizeAnswer(s: string) {
 export function percent(correct: number, total: number) {
   return total === 0 ? 0 : Math.round((correct / total) * 100)
 }
+
+/** Panoya kopyalar; tarayıcı izin vermezse eski yöntemi dener. Başarılıysa true döner. */
+export async function copyText(text: string): Promise<boolean> {
+  try {
+    await navigator.clipboard.writeText(text)
+    return true
+  } catch {
+    const ta = document.createElement('textarea')
+    ta.value = text
+    ta.style.position = 'fixed'
+    ta.style.opacity = '0'
+    document.body.appendChild(ta)
+    ta.select()
+    const ok = document.execCommand('copy')
+    ta.remove()
+    return ok
+  }
+}

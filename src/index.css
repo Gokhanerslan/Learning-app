@@ -351,3 +351,19 @@ tbody th { color: var(--muted); font-weight: 600; }
 .st-error { color: var(--bad); flex-shrink: 0; }
 .st-pending { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--border); flex-shrink: 0; }
 .link { color: var(--accent-text); text-decoration: underline; }
+
+/* Sohbetle ders oluşturma */
+.steps { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; }
+.wizard-head { border: none; background: none; padding: 0; text-align: left; width: 100%; }
+.wizard-unit.open { border-color: var(--accent); }
+.st-part { color: var(--orange); flex-shrink: 0; }
+
+/* Bilgisayar ekranı */
+@media (min-width: 900px) {
+  .app { max-width: 980px; }
+  .bottom-nav { max-width: 640px; }
+  .grid.three { grid-template-columns: repeat(4, 1fr); }
+  .grid.four { grid-template-columns: repeat(6, 1fr); }
+  .quiz, .flash, .match { max-width: 760px; margin-left: auto; margin-right: auto; width: 100%; }
+  .flashcard { height: 320px; }
+}

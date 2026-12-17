@@ -1,18 +1,19 @@
-import { Copy, Download, FileUp, Moon, Sun, Trash2, Upload } from 'lucide-react'
-import { Link } from 'react-router-dom'
-import { useRef, useState } from 'react'
+import { Download, Moon, Sun, Trash2, Upload } from 'lucide-react'
+import { useEffect, useRef, useState } from 'react'
+import { useLocation } from 'react-router-dom'
+import { AddCourseLinks } from '../components/AddCourseLinks'
 import { Page } from '../components/Layout'
-import { GENERATOR_PROMPT } from '../data/generatorPrompt'
-import {
-  deleteImportedCourse, isBuiltin, normalizeCourse, saveImportedCourse, useCourses,
-} from '../store/courses'
+import { fullCourseChatPrompt } from '../content/chatPrompts'
+import { extractJson, normalizeCourse } from '../content/sanitize'
+import { deleteImportedCourse, findCourseById, isRepoCourse, saveImportedCourse, useCourses } from '../store/courses'
 import { resetProgress } from '../store/progress'
 import { applyTheme, settingsStore } from '../store/settings'
 import type { Course } from '../types'
+import { copyText } from '../util'
 
 function downloadJson(course: Course) {
   const { source: _source, ...rest } = course
-  const blob = new Blob([JSON.stringify(rest, null, 2)], { type: 'application/json' })
+  const blob = new Blob([JSON.stringify(rest, null, 2) + '\n'], { type: 'application/json' })
   const a = document.createElement('a')
   a.href = URL.createObjectURL(blob)
   a.download = `${course.id}.json`
@@ -27,18 +28,22 @@ export function ProfilePage() {
   const [paste, setPaste] = useState('')
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null)
   const [copied, setCopied] = useState(false)
+  const { hash } = useLocation()
+  const importRef = useRef<HTMLHeadingElement>(null)
+  useEffect(() => {
+    if (hash === '#ice-aktar') importRef.current?.scrollIntoView({ behavior: 'smooth' })
+  }, [hash])
 
   const importText = (text: string) => {
     try {
-      // Yapay zekâ cevabı ```json ... ``` içinde gelirse çitleri temizle
-      const cleaned = text.trim().replace(/^```(?:json)?\s*/i, '').replace(/```\s*$/, '')
-      const course = normalizeCourse(JSON.parse(cleaned))
-      if (isBuiltin(course.id)) course.id = `${course.id}-2`
+      const stats = { dropped: 0 }
+      const course = normalizeCourse(extractJson(text), stats)
+      if (findCourseById(course.id) && !confirm(`"${course.title}" zaten var. Üzerine yazılsın mı?`)) return
       saveImportedCourse(course)
-      setMsg({ ok: true, text: `“${course.title}” eklendi (${course.units.length} ünite).` })
+      setMsg({ ok: true, text: `“${course.title}” eklendi (${course.units.length} ünite).` + (stats.dropped ? ` ${stats.dropped} hatalı madde atlandı.` : '') })
       setPaste('')
     } catch (e) {
-      setMsg({ ok: false, text: e instanceof SyntaxError ? 'Geçerli bir JSON değil: ' + e.message : (e as Error).message })
+      setMsg({ ok: false, text: (e as Error).message })
     }
   }
 
@@ -62,24 +67,17 @@ export function ProfilePage() {
       </div>
 
       <h2 className="section-title">Ders ekle</h2>
-      <Link to="/pdf-ders" className="list-item">
-        <span className="tile-icon"><FileUp size={24} /></span>
-        <span className="grow">
-          <span className="li-title">PDF'ten ders oluştur</span>
-          <span className="li-sub">PDF'i yükleyin, Claude API ile otomatik hazırlansın</span>
-        </span>
-        <span className="chev">›</span>
-      </Link>
+      <AddCourseLinks />
       <div className="card stack">
-        <h3>Elle ekleme (API anahtarı olmadan)</h3>
+        <h3 ref={importRef}>Ders dosyası içe aktar / tek seferde yapıştır</h3>
         <p className="small">
-          Aşağıdaki talimatı kopyalayın, PDF ile birlikte Claude sohbetine gönderin, gelen cevabı kutuya yapıştırın.
+          Claude Code'un veya başka bir cihazın ürettiği .json dosyasını seçin ya da içeriğini yapıştırın. Küçük bir PDF
+          için yapay zekâdan bütün dersi tek seferde de isteyebilirsiniz:
         </p>
-        <button className="btn" onClick={async () => {
-          await navigator.clipboard.writeText(GENERATOR_PROMPT)
-          setCopied(true); setTimeout(() => setCopied(false), 2000)
+        <button className="btn ghost" onClick={async () => {
+          if (await copyText(fullCourseChatPrompt())) { setCopied(true); setTimeout(() => setCopied(false), 2000) }
         }}>
-          <Copy size={18} /> {copied ? 'Kopyalandı' : 'Talimatı kopyala'}
+          {copied ? 'Kopyalandı' : 'Tek seferde ders talimatını kopyala'}
         </button>
         <textarea
           className="input mono"
@@ -112,12 +110,13 @@ export function ProfilePage() {
           <div key={c.id} className="card row gap">
             <span className="grow">
               <span className="li-title">{c.title}</span>
-              <span className="li-sub">{c.units.length} ünite · {c.source === 'builtin' ? 'örnek ders' : 'eklediğiniz ders'}</span>
+              <span className="li-sub">{c.units.length} ünite · {c.source === 'repo' ? 'dersler klasöründen' : isRepoCourse(c.id) ? 'bu cihazda değiştirildi' : 'bu cihazda eklendi'}</span>
             </span>
             <button className="icon-btn small" aria-label="Dışa aktar" title="JSON olarak indir" onClick={() => downloadJson(c)}><Download size={20} /></button>
-            {c.source !== 'builtin' && (
-              <button className="icon-btn small" aria-label="Sil" title="Sil" onClick={() => {
-                if (confirm(`“${c.title}” silinsin mi?`)) deleteImportedCourse(c.id)
+            {c.source === 'imported' && (
+              <button className="icon-btn small" aria-label="Sil" title={isRepoCourse(c.id) ? 'Değişiklikleri geri al' : 'Sil'} onClick={() => {
+                const q = isRepoCourse(c.id) ? `“${c.title}” için bu cihazdaki değişiklikler silinip orijinal hâline dönülsün mü?` : `“${c.title}” silinsin mi?`
+                if (confirm(q)) deleteImportedCourse(c.id)
               }}><Trash2 size={20} /></button>
             )}
           </div>
@@ -126,7 +125,10 @@ export function ProfilePage() {
 
       <h2 className="section-title">Veriler</h2>
       <div className="card stack">
-        <p className="muted small">İlerlemeniz, notlarınız ve eklediğiniz dersler bu cihazın tarayıcısında saklanır.</p>
+        <p className="muted small">
+          İlerlemeniz, notlarınız ve bu cihazda eklediğiniz dersler bu tarayıcıda saklanır. Bir dersi başka cihaza
+          taşımak için ⤓ ile indirip orada içe aktarın; kalıcı olması için dosyayı depodaki <code>dersler/</code> klasörüne koyun.
+        </p>
         <button className="btn bad" onClick={() => { if (confirm('Tüm çalışma geçmişi ve tekrar listesi silinsin mi?')) resetProgress() }}>
           <Trash2 size={18} /> Çalışma geçmişini sıfırla
         </button>

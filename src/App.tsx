@@ -6,6 +6,7 @@ import { ExamRunPage, ExamsPage } from './pages/ExamPages'
 import { HomePage, QuickReviewPage, SearchPage, SummaryPage } from './pages/HomePages'
 import { CoursePage, LearnPage, UnitPage } from './pages/LearnPages'
 import { ProfilePage } from './pages/ProfilePage'
+import { WizardCoursePage, WizardStartPage } from './pages/WizardPage'
 import { ScrollToTop } from './components/ScrollToTop'
 
 // Claude SDK'sı yalnızca bu ekran açıldığında yüklenir
@@ -28,6 +29,8 @@ export default function App() {
           <Route path="sinavlar" element={<ExamsPage />} />
           <Route path="sinav/:courseId/:type" element={<ExamRunPage />} />
           <Route path="profil" element={<ProfilePage />} />
+          <Route path="sihirbaz" element={<WizardStartPage />} />
+          <Route path="sihirbaz/:courseId" element={<WizardCoursePage />} />
           <Route path="pdf-ders" element={<Suspense fallback={null}><PdfImportPage /></Suspense>} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>

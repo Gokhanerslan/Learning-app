@@ -1,7 +1,8 @@
 # İçerik formatı
 
-Bir ders, JSON olarak tanımlanır. Uygulamadaki örnek ders (`src/data/sampleCourses.ts`) ve
-Profil ekranından eklenen dersler aynı yapıyı kullanır. Tam tip tanımı: `src/types.ts`.
+Bir ders, JSON olarak tanımlanır. `dersler/` klasöründeki dosyalar (örnek: `dersler/cpp-temelleri.json`),
+uygulamada eklenen dersler ve yapay zekâ cevapları aynı yapıyı kullanır. Tam tip tanımı: `src/types.ts`.
+Kontrol için: `npm run dersleri-dogrula`.
 
 ```json
 {
@@ -13,6 +14,7 @@ Profil ekranından eklenen dersler aynı yapıyı kullanır. Tam tip tanımı: `
       "number": 1,
       "title": "PLC'ye Giriş",
       "examScope": "all",
+      "focus": "Kapsadığı konular, PDF'teki sayfa aralığı (isteğe bağlı)",
       "content": { "...": "aşağıdaki alanlar" }
     }
   ]
@@ -44,5 +46,6 @@ Profil ekranından eklenen dersler aynı yapıyı kullanır. Tam tip tanımı: `
 
 Metinlerde `` `kod` `` ve `**kalın**` kullanılabilir.
 
-Bir PDF'ten bu formatta içerik üretmek için kullanılan yapay zekâ talimatı
-`src/data/generatorPrompt.ts` dosyasındadır (uygulamada Profil → "Talimatı kopyala").
+Yapay zekâ talimatları: `src/content/chatPrompts.ts` (sohbet), `src/ai/` (Claude API),
+`.claude/skills/pdf-ders/SKILL.md` (Claude Code). Farklı yapay zekâlardan gelen küçük biçim farkları
+(`"answer": "Doğru"`, `____`, sondaki virgüller, kod blokları) `src/content/sanitize.ts` tarafından düzeltilir.

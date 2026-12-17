@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+dist-pc
+
+# Ders kaynak PDF'leri (telif nedeniyle depoya eklenmez)
+kaynaklar/*.pdf

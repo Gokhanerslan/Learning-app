@@ -1,4 +1,5 @@
 import Anthropic from '@anthropic-ai/sdk'
+import { sanitizeContent } from '../content/sanitize'
 import { findCourseById, saveImportedCourse } from '../store/courses'
 import { createStore } from '../store/storage'
 import type { Course, UnitContent } from '../types'
@@ -166,7 +167,7 @@ async function runUnits(client: Anthropic) {
     setUnit(i, 'running')
     patch({ phase: `Ünite ${u.number} hazırlanıyor: ${u.title}` })
     try {
-      const content = await ask<UnitContent>(client, unitPrompt(outline, i, ctx.extra), unitContentSchema, 64000)
+      const content = sanitizeContent(await ask<UnitContent>(client, unitPrompt(outline, i, ctx.extra), unitContentSchema, 64000))
       const course = findCourseById(courseId!)
       if (course) {
         saveImportedCourse({
@@ -205,6 +206,7 @@ export async function startGeneration(file: File, extra: string) {
         number: u.number || i + 1,
         title: u.title,
         examScope: u.examScope === 'final' ? 'final' : 'all',
+        focus: u.focus,
         content: {},
       })),
     }

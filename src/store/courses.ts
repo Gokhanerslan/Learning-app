@@ -88,5 +88,6 @@ export function examScopeLabel(course: Course) {
   const midterm = nums((u) => u.examScope !== 'final')
   const all = nums(() => true)
   if (midterm.length === all.length) return `Tüm sınavlar: Ünite ${range(all)}`
+  if (midterm.length === 0) return `Vize hariç sınavlar: Ünite ${range(all)}`
   return `Vize: Ünite ${range(midterm)} · Diğerleri: ${range(all)}`
 }

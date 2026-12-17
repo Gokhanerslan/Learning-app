@@ -35,7 +35,7 @@ export function ExamsPage() {
       <div className="stack">
         {courses.map((c) => {
           const hasFinal = c.units.some((u) => u.examScope === 'final')
-          const types: ExamType[] = hasFinal ? ['vize', 'final'] : ['final']
+          const types: ExamType[] = hasFinal ? (['vize', 'final'] as ExamType[]).filter((t) => examRefs(c, t).length > 0) : ['final']
           return (
             <div key={c.id} className="card">
               <div className="row gap">

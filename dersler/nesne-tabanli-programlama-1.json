@@ -1,0 +1,767 @@
+{
+  "id": "nesne-tabanli-programlama-1",
+  "title": "Nesne Tabanlı Programlama I",
+  "description": "Atatürk Üniversitesi AÖF Nesne Tabanlı Programlama I ders kitabının ünite PDF'lerinden hazırlanmış çalışma içeriği (C#). Kitapta güncel C# ile uyuşmayan noktalar ünitelerde \"Güncel C# notu\" olarak belirtilmiştir. Şimdilik Ünite 10 (Sınıflar) eklidir.",
+  "units": [
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Sınıflar",
+      "examScope": "final",
+      "focus": "PDF s.1–21: sınıf ve nesne kavramı, sınıf tanımlama, erişim belirleyiciler (private, public, protected, internal, protected internal), Main metodunun ayrı sınıfta ve ayrı dosyada olması, this anahtar sözcüğü, set ve get (özellik), yapıcı, kopyalayıcı ve yıkıcı metotlar, çöp toplayıcı (GC), statik sınıflar, statik değişkenler ve statik metotlar",
+      "content": {
+        "reading": {
+          "text": "## Giriş\nC# tamamen **nesne tabanlı** (object-oriented) bir dildir. Nesne tabanlı programlamada problem küçük parçalara ayrılır; her parça kendi verisi ve davranışıyla kodlanır ve bu parçalar birleştirilerek yazılım tamamlanır. Bu parçaların her birine **nesne** (object), nesnelerin C# kodundaki karşılığına (şablonuna) **sınıf** (class) denir.\n\nSınıfın üye elemanları **özellikler** (değişkenler) ve **metotlardır**:\n- **Metot**: Bir ya da daha fazla komutun bir araya getirilmiş hâlidir; parametre alabilir, geriye değer döndürebilir.\n- **Özellik**: Nesnenin verisini tutar. Metot içindeki yerel değişkenden farkı, sınıfın üyesi olmasıdır; bu yüzden sınıfın tüm metotlarından erişilebilir.\n\n## Sınıf ve nesne: cep telefonu örneği\n\"Bilgisayar\" dediğimizde aklımıza bir **kavram** (sınıf) gelir: masaüstü, sunucu, tablet, cep telefonu... Bilgisayarlar sınıfının alt sınıfı **taşınabilir bilgisayarlar**, onun da alt sınıfı **cep telefonları**dır. Sınıflar marka, model, renk, ekran büyüklüğü gibi niteliklerle daraltılabilir; ama sınıf yine de **soyut bir kavramdır**. Arkadaşınızın elindeki belirli bir telefon ise **somut bir varlıktır**, yani bir **nesnedir**. Nesnenin ekran kalitesi, bellek büyüklüğü gibi nitelikleri ait olduğu sınıf tarafından belirlenir.\n- **Sınıf**: ortak özellikleri olan varlıkları tanımlayan soyut kavram (şablon).\n- **Nesne**: o sınıfa ait belirli bir öğe, örnek (instance).\n\n## Sınıf tanımlama\nSınıflar **class** anahtar sözcüğüyle tanımlanır; üyeler süslü parantezler içine yazılır:\n```csharp\nclass SinifAdi\n{\n    <erişim belirleyici> <veri tipi> ozellik1;\n    <erişim belirleyici> <veri tipi> ozellik2;\n\n    <erişim belirleyici> <geri dönüş tipi> Metot1(parametreler)\n    {\n        // metot ifadeleri\n    }\n}\n```\nGövdesi boş bir sınıf hiçbir işe yaramaz; içine sabit, değişken ve metot tanımları (sınıfın **öğeleri**) yerleştirilmelidir.\n\n## Erişim belirleyiciler\nBir üyeye nerelerden erişilebileceğini belirler:\n- **private (gizli)**: Yalnızca tanımlandığı sınıfın içinden erişilir. Değiştirilmemesi gereken önemli veriler için kullanılır. **Erişim belirleyici yazılmazsa üye private kabul edilir.**\n- **public (genel)**: Her yerden erişilir; hiçbir kısıtlama yoktur.\n- **protected (korumalı)**: Tanımlandığı sınıf ve ondan **türetilen** sınıflar erişebilir.\n- **internal (içsel)**: Aynı program (proje/assembly) içinden erişilir, farklı bir programdan erişilemez.\n- **protected internal (içsel korumalı)**: Aynı programdan **veya** türetilen sınıflardan erişilir (türetilen sınıf başka programda olsa bile).\n\n## İlk sınıf örneği\n```csharp\nusing System;\n\nclass Ders\n{\n    private string Isim;\n\n    public void IsimAl(string isim)\n    {\n        Isim = isim;\n        Console.WriteLine(Isim);\n    }\n\n    static void Main()\n    {\n        Ders yeni = new Ders();            // Ders türünden nesne oluşturulur\n        yeni.IsimAl(\"C# Programlama dili\"); // nesnenin metodu çağrılır\n    }\n}\n```\nÇıktı: `C# Programlama dili`. Dikkat: `IsimAl` metodu kodda Main'den önce yazılmış olsa da **önce çalışmaz**. Program her zaman **Main** metodundan başlar; sınıfın metotları ancak çağrıldıklarında çalışır. `new` anahtar sözcüğü sınıftan yeni bir **nesne** (örnek) oluşturur.\n\n## Main metodunu ayrı sınıfa almak\nDüzenli bir yapı için Main metodu genellikle ayrı bir sınıfa yazılır:\n```csharp\nclass Ders\n{\n    private string Isim;\n    public void IsimAl(string isim)\n    {\n        Isim = \"Nesne Tabanlı Programlama-2\";\n        Console.WriteLine(isim);   // parametre\n        Console.WriteLine(Isim);   // üye değişken\n    }\n}\n\nclass Uygulama\n{\n    static void Main()\n    {\n        Ders yeni = new Ders();\n        yeni.IsimAl(\"Nesne Tabanlı Programlama-1\");\n    }\n}\n```\nÇıktı: önce \"Nesne Tabanlı Programlama-1\" (parametre), sonra \"Nesne Tabanlı Programlama-2\" (üye değişken). Başka bir sınıftaki metodu kullanabilmek için o metot **public** olmalıdır; `Isim` ise private olduğu için Uygulama sınıfından doğrudan erişilemez.\n\nTicari projelerde farklı kişiler farklı sınıfları yazar; bu yüzden sınıflar genellikle **ayrı dosyalara** konur. Visual Studio'da **Project > Add Class** komutuyla (Name: `Class2.cs`) yeni sınıf dosyası eklenir. Program **Ctrl+F5** (Start Without Debugging) ile çalıştırılır. Farklı dosyalardaki sınıflar aynı projede olduğu sürece birbirini kullanabilir.\n\n## this anahtar sözcüğü\nMetot parametresi ile sınıfın üye değişkeni aynı adı taşıyabilir. Bu durumda **this**, o anki nesnenin üyesini belirtir (this, içinde bulunulan nesnenin referansıdır):\n```csharp\nclass Program\n{\n    int topla;                              // üye (nesneye ait) değişken\n\n    public void SayiTopla(int topla)        // parametre (yerel)\n    {\n        this.topla += topla;                // this.topla → üye, topla → parametre\n    }\n\n    public void EkranaYaz() => Console.WriteLine(\"Toplam = \" + topla);\n\n    static void Main()\n    {\n        Program bu = new Program();\n        bu.SayiTopla(6); bu.SayiTopla(9); bu.EkranaYaz();   // Toplam = 15\n    }\n}\n```\n\n## set ve get: özellikler\nBir üye değişkene değer atarken veya okunurken **kontrol** yapmak gerekiyorsa `set` ve `get` blokları kullanılır. Kitapta bu yapıya **\"sahte özellik\"** denir; güncel C# terminolojisindeki adı **özellik (property)**'dir.\n- **set**: Özelliğe değer **atandığında** çalışır. Atanan değer `value` anahtar sözcüğüyle alınır.\n- **get**: Özelliğin değeri **okunduğunda** çalışır.\n\nAynı işi önce metotlarla, sonra özellikle yapalım:\n```csharp\nclass YavruSinif\n{\n    int Sayi;\n\n    // 1) Metotlarla\n    public void SayiBelirle(int sayi) { if (sayi < 0) Sayi = 0; else Sayi = sayi; }\n    public int SayiyiAl() { if (Sayi > 100) return Sayi / 100; else return Sayi; }\n\n    // 2) Özellikle (set / get)\n    public int SahteOzellik\n    {\n        set { if (value < 0) Sayi = 0; else Sayi = value; }\n        get { if (Sayi > 100) return Sayi / 100; else return Sayi; }\n    }\n}\n\nvar nesne = new YavruSinif();\nnesne.SayiBelirle(134);\nConsole.WriteLine(nesne.SayiyiAl());      // 1  (134 / 100, tam sayı bölmesi)\nnesne.SahteOzellik = 110;                  // set çalışır\nConsole.WriteLine(nesne.SahteOzellik);     // get çalışır → 1\n```\nÖzellikler, değişken gibi kullanılır ama arkada metot gibi kod çalıştırır. C# kütüphanesindeki özelliklerin çoğu bu yöntemle yazılmıştır.\n- Yalnızca **get** yazılırsa özellik **salt okunur**, yalnızca **set** yazılırsa **salt yazılır** olur.\n- C# 2.0 ve sonrasında set ve get bloklarına ayrı erişim belirleyici verilebilir: `public int Sayi { get; private set; }`\n\n## Sınıflara metot eklemek\nSınıfa istenildiği kadar metot eklenebilir. Özel görevli üç metot türü vardır: **yapıcı**, **kopyalayıcı** ve **yıkıcı**.\n\n## Yapıcı metotlar (constructor)\nGörevi, oluşturulan nesneyi **ilk kullanıma hazırlamaktır**: üye elemanlara ilk değer vermek, gerekli ilk düzenlemeleri yapmak. Nesne oluşturulduğu anda (`new`) **otomatik** çalışır.\n- Adı **sınıf adıyla aynıdır**, **dönüş değeri yoktur** (void bile yazılmaz).\n- Dışarıdan çağrıldığı için genellikle **public** tanımlanır; private olursa dışarıdan nesne oluşturulamaz.\n- Hiç yapıcı yazılmazsa her sınıfın **varsayılan yapıcısı** (default constructor) vardır: parametresi yoktur ve üyelere varsayılan değerleri atar — sayılara **0**, referanslara **null**, bool'a **false**.\n- Kendi yapıcımızı tanımlarsak varsayılan yapıcı artık **kullanılmaz** (derleyici onu eklemez).\n```csharp\nclass Toplam\n{\n    public int A;\n    public int B;\n\n    public Toplam(int a, int b)                 // yapıcı metot\n    {\n        A = a; B = b;\n        Console.WriteLine(\"bir nesne için yapıcı metot çalıştırıldı.\");\n    }\n\n    public int Islem() => A + B;\n}\n\nToplam sayilariTopla = new Toplam(60, 90);       // yapıcı burada çalışır\nConsole.WriteLine(sayilariTopla.Islem());        // 150\n```\n\n## Kopyalayıcı yapıcı metotlar (copy constructor)\nBir yapıcı metot parametre olarak **kendi sınıfından bir nesne** alıyorsa **kopyalayıcı** adını alır. Var olan bir nesnenin değerleriyle yeni bir nesne oluşturur:\n```csharp\nclass Toplam\n{\n    public int A, B;\n    public Toplam(int a, int b) { A = a; B = b; }\n    public Toplam(Toplam t) { A = t.A; B = t.B; }   // kopyalayıcı yapıcı\n    public void Goster() { Console.WriteLine(A); Console.WriteLine(B); }\n}\n\nToplam sonuc1 = new Toplam(33, 66);\nsonuc1.Goster();                       // 33 66\nToplam sonuc2 = new Toplam(sonuc1);    // sonuc1'in kopyası\nsonuc2.Goster();                       // 33 66\n```\nNot: `Toplam sonuc2 = sonuc1;` yazmak kopya oluşturmaz; iki değişken **aynı nesneyi** gösterir. Ayrı bir nesne için kopyalayıcı yapıcı (veya benzeri bir yöntem) gerekir; C# bunu otomatik üretmez.\n\n## Yıkıcı metotlar (destructor / finalizer)\nErişilemez hâle gelen nesneler **heap** bellekten silinmeden hemen önce çalışır. Sınıf adının önüne **~ (tilda)** konarak yazılır:\n```csharp\nclass Yikici\n{\n    ~Yikici()\n    {\n        Console.WriteLine(\"Yıkıcı metot çalıştı...\");\n    }\n}\n```\n- Dönüş değeri ve **parametresi yoktur**.\n- **Erişim belirleyici** (public, private) kullanılmaz.\n- Bir sınıfın **yalnızca bir** yıkıcısı olabilir; elle çağrılamaz.\n\nNesneyi bellekten silen **çöp toplayıcı** (Garbage Collector, GC), programcının isteği dışında, kendi belirlediği zamanda çalışır. Bu yüzden yıkıcının **ne zaman** çalışacağı belli değildir. `System.GC` sınıfıyla (`GC.Collect()`) çöp toplayıcı istenen anda çalıştırılmaya zorlanabilir.\n\n**Güncel C# notu:** Kitaptaki ekran çıktıları eski .NET Framework'e göredir. Güncel .NET'te (.NET 5 ve sonrası) program kapanırken yıkıcılar **çalıştırılmaz**; ayrıca `GC.Collect()` hemen ardından yıkıcının çalışacağı da garanti değildir (bunun için `GC.WaitForPendingFinalizers()` de gerekir ve nesneye referans kalmamalıdır). Bu yüzden \"Yıkıcı metot çalıştı...\" satırını göremeyebilirsiniz. Dosya, bağlantı gibi kaynakların temizliği için yıkıcı yerine **IDisposable** arayüzü ve **using** kullanılır.\n\n## Statik sınıflar\nİçinde **yalnızca statik üyeler** bulunan sınıflardır; `static class` ile tanımlanır.\n- Statik sınıftan **nesne oluşturulamaz** (`new` kullanılamaz).\n- İçinde statik olmayan metot veya özellik tanımlanamaz.\n- **Türetilemez** (kalıtım desteklemez).\n- Nesne (örnek) yapıcısı olamaz.\n- Üyelerine nesne oluşturmadan **SınıfAdı.Üye** şeklinde erişilir. `Math` ve `Console` statik sınıflardır.\n\n**Güncel C# notu:** Kitapta \"statik sınıfların yapıcı metotları olmaz\" denir; doğrusu, statik sınıfların **nesne yapıcısı** olmaz ama parametresiz bir **statik yapıcısı** olabilir: `static Ayarlar() { ... }`. Statik yapıcı, sınıf ilk kullanıldığında bir kez otomatik çalışır.\n\n## Statik üye elemanlar\nNormal üyelere nesne üzerinden erişilir. Bir üye **static** ile tanımlanırsa **nesneye değil sınıfa** aittir; nesne oluşturmadan kullanılır ve bellekte her nesne için ayrı yer ayrılmaz, **tek bir kopya** bulunur. Nesneyle doğrudan iş yapmayan metotlar statik tanımlanabilir. Statik üyelere nesne üzerinden erişilemez; **SınıfAdı.Üye** yazılır. Static sözcüğü erişim belirleyiciden önce ya da sonra yazılabilir (`public static` / `static public`).\n\n### Statik değişkenler\nSınıf genelinde **ortak (global)** bilgi tutmak için kullanılır; tanımlandıklarında varsayılan değerlerini alırlar.\n```csharp\nclass StatikDegiskenler\n{\n    public static int b = 30;\n    public static int Metot()\n    {\n        int a = 30; b = a;\n        return b;\n    }\n}\n\nConsole.WriteLine(\"Ana Program...\");\nConsole.WriteLine(StatikDegiskenler.Metot());   // 30\nConsole.WriteLine(StatikDegiskenler.b);         // 30\n```\n**Güncel C# notu:** Kitaptaki \"statik üyelere ancak statik bir metot içerisinden erişilebilir\" ifadesi eksiktir: statik üyelere **statik olmayan (normal) metotlardan da** erişilebilir. Kısıtlama ters yöndedir: **statik bir metot**, nesneye ait (statik olmayan) üyelere doğrudan erişemez.\n\n### Statik metotlar\n**Main** metodu, herhangi bir nesne oluşturulmadan çalışabilmesi için statiktir; program Main'den başladığı için henüz bir nesne yoktur.\n- Statik bir metodun içinden **diğer statik metotlar** çağrılabilir, **normal metotlar doğrudan çağrılamaz**; çünkü normal metotlar bir nesneye (onun adresine, `this`'e) ihtiyaç duyar. Statik metotların ise `this` referansı yoktur.\n```csharp\nclass StatikMetotlar\n{\n    public static void StatikMetot1() => Console.WriteLine(\"Statik metod1\");\n    public static void StatikMetot2() => Console.WriteLine(\"Statik metod2\");\n}\n\nConsole.WriteLine(\"Ana Program...\");\nStatikMetotlar.StatikMetot1();\nStatikMetotlar.StatikMetot2();\n```"
+        },
+        "video": {
+          "summary": "Bu ünitede C#'ın temel yapı taşı olan sınıfları öğreniyoruz. Sınıf, ortak özellikleri olan varlıkları tanımlayan soyut bir şablondur; nesne ise o şablondan new ile üretilmiş somut bir örnektir, tıpkı \"cep telefonu\" kavramı ile arkadaşınızın elindeki telefon gibi. Sınıfın üyeleri özellikler ve metotlardır. Erişim belirleyiciler üyelere nereden erişileceğini belirler: private yalnızca sınıf içinden, public her yerden, protected türetilen sınıflardan, internal aynı programdan erişim sağlar. Hiçbir şey yazılmazsa üye private kabul edilir.\n\nProgram her zaman Main metodundan başlar; diğer metotlar çağrılınca çalışır. this anahtar sözcüğü aynı adlı parametre ile üye değişkeni ayırır. set ve get blokları değer atanırken ve okunurken kontrol yapmayı sağlar. Yapıcı metot sınıfla aynı adı taşır, dönüş tipi yoktur ve nesne oluşturulurken çalışır; parametre olarak kendi sınıfından nesne alan yapıcıya kopyalayıcı denir. Yıkıcı metot tilda ile yazılır ve çöp toplayıcı nesneyi silerken, ne zaman olacağı belirsiz bir anda çalışır. Son olarak static üyeler nesneye değil sınıfa aittir ve SınıfAdı nokta Üye şeklinde kullanılır; statik metotlar normal metotları doğrudan çağıramaz."
+        },
+        "glossary": [
+          {
+            "term": "Sınıf (class)",
+            "definition": "Ortak özellik ve davranışlara sahip varlıkları tanımlayan soyut şablon; `class` anahtar sözcüğüyle tanımlanır."
+          },
+          {
+            "term": "Nesne (object / instance)",
+            "definition": "Bir sınıfa ait belirli, somut öğe; `new` ile oluşturulur."
+          },
+          {
+            "term": "Özellik (property)",
+            "definition": "Nesnenin verisini tutan üye; set/get bloklarıyla kontrollü erişim sağlanabilir. Kitapta \"sahte özellik\" olarak da geçer."
+          },
+          {
+            "term": "Metot (method)",
+            "definition": "Bir veya daha fazla komutun bir araya getirildiği, parametre alıp değer döndürebilen üye."
+          },
+          {
+            "term": "Erişim belirleyici (access modifier)",
+            "definition": "Üyeye nereden erişilebileceğini belirler: private, public, protected, internal, protected internal."
+          },
+          {
+            "term": "private",
+            "definition": "Yalnızca tanımlandığı sınıfın içinden erişilebilir; erişim belirleyici yazılmazsa varsayılan budur."
+          },
+          {
+            "term": "protected internal",
+            "definition": "Aynı programdan veya tanımlandığı sınıftan türetilen sınıflardan erişilebilir."
+          },
+          {
+            "term": "this",
+            "definition": "İçinde bulunulan nesnenin referansı; aynı adlı parametre ile üye değişkeni ayırt etmek için kullanılır."
+          },
+          {
+            "term": "set / get",
+            "definition": "Özelliğe değer atanırken (set, değer `value` ile gelir) ve okunurken (get) çalışan bloklar."
+          },
+          {
+            "term": "Yapıcı metot (constructor)",
+            "definition": "Nesne oluşturulurken otomatik çalışan, sınıfla aynı adlı ve dönüş tipi olmayan metot."
+          },
+          {
+            "term": "Varsayılan yapıcı (default constructor)",
+            "definition": "Hiç yapıcı yazılmadığında bulunan parametresiz yapıcı; sayılara 0, referanslara null, bool'a false atar."
+          },
+          {
+            "term": "Kopyalayıcı yapıcı (copy constructor)",
+            "definition": "Parametre olarak kendi sınıfından bir nesne alıp onun değerleriyle yeni nesne oluşturan yapıcı."
+          },
+          {
+            "term": "Yıkıcı metot (destructor)",
+            "definition": "`~SinifAdi()` biçiminde yazılan, nesne bellekten silinmeden önce çalışan metot."
+          },
+          {
+            "term": "Çöp toplayıcı (Garbage Collector)",
+            "definition": "Erişilemeyen nesneleri heap bellekten kendi belirlediği zamanda silen mekanizma; `GC.Collect()` ile zorlanabilir."
+          },
+          {
+            "term": "Statik sınıf (static class)",
+            "definition": "Yalnızca statik üyeler içeren, nesnesi oluşturulamayan ve türetilemeyen sınıf."
+          },
+          {
+            "term": "Statik üye (static member)",
+            "definition": "Nesneye değil sınıfa ait üye; tek kopyası vardır ve SınıfAdı.Üye şeklinde erişilir."
+          }
+        ],
+        "keyPoints": [
+          "Sınıf soyut bir şablon, nesne ise o sınıfa ait somut bir örnektir; nesne `new` ile oluşturulur.",
+          "Sınıfın üye elemanları özellikler (değişkenler) ve metotlardır.",
+          "Beş erişim belirleyici: private, public, protected, internal, protected internal. Yazılmazsa üye private olur.",
+          "Program Main metodundan başlar; diğer metotlar yalnızca çağrıldıklarında çalışır.",
+          "Başka bir sınıftan erişilecek üyeler public olmalıdır.",
+          "this, aynı adlı parametre ile üye değişkeni ayırt eder: `this.topla += topla;`",
+          "set değer atanırken (`value`), get değer okunurken çalışır; yalnız get → salt okunur, yalnız set → salt yazılır.",
+          "Yapıcı metot sınıfla aynı adı taşır, dönüş tipi yoktur; kendi yapıcımızı yazınca varsayılan yapıcı kullanılmaz.",
+          "Kendi sınıfından nesne alan yapıcıya kopyalayıcı yapıcı denir.",
+          "Yıkıcı `~SinifAdi()`: parametresiz, erişim belirleyicisiz, sınıfta tek; ne zaman çalışacağını çöp toplayıcı belirler.",
+          "Statik sınıftan nesne oluşturulamaz, türetilemez ve yalnızca statik üye içerir.",
+          "Statik metotlar normal (nesneye ait) üyelere doğrudan erişemez; Main bu yüzden statiktir."
+        ],
+        "podcast": {
+          "script": [
+            {
+              "speaker": "Ayşe",
+              "text": "Nesne Tabanlı Programlama dersinin onuncu ünitesindeyiz, konu sınıflar. Mert, sınıf ile nesne arasındaki farkı kitaptaki gibi nasıl anlatırsın?"
+            },
+            {
+              "speaker": "Mert",
+              "text": "Kitap cep telefonu örneği veriyor. \"Cep telefonu\" dediğinde aklına bir kavram gelir, bu sınıf. Ama arkadaşının elindeki belirli telefon somut bir varlık, o da nesne. Sınıf şablon, nesne o şablondan üretilmiş örnek."
+            },
+            {
+              "speaker": "Ayşe",
+              "text": "Sınıfın içinde neler oluyor?"
+            },
+            {
+              "speaker": "Mert",
+              "text": "Özellikler ve metotlar. Özellikler veriyi tutuyor, metotlar işi yapıyor. Hepsinin başına da bir erişim belirleyici yazıyorsun: private, public, protected, internal ve protected internal."
+            },
+            {
+              "speaker": "Ayşe",
+              "text": "Hiçbir şey yazmazsam?"
+            },
+            {
+              "speaker": "Mert",
+              "text": "O zaman private kabul ediliyor, yani sadece o sınıfın içinden erişilebiliyor. Main metodunu başka bir sınıfa koyduğunda diğer sınıfın metodunu çağırabilmek için onu public yapman gerekiyor."
+            },
+            {
+              "speaker": "Ayşe",
+              "text": "Kitapta ilginç bir nokta vardı: metot Main'den önce yazılmış ama önce çalışmıyor."
+            },
+            {
+              "speaker": "Mert",
+              "text": "Evet, çünkü program her zaman Main'den başlar. Diğer metotlar yazıldıkları sıraya göre değil, çağrıldıklarında çalışır."
+            },
+            {
+              "speaker": "Ayşe",
+              "text": "this ne işe yarıyor?"
+            },
+            {
+              "speaker": "Mert",
+              "text": "Parametrenin adı da topla, üye değişkenin adı da topla olunca karışıyor. this nokta topla dediğinde nesnenin kendi değişkenini kastediyorsun."
+            },
+            {
+              "speaker": "Ayşe",
+              "text": "set ve get de kontrol için kullanılıyordu."
+            },
+            {
+              "speaker": "Mert",
+              "text": "Aynen. Değer atanırken set çalışıyor, negatif gelirse sıfır yap diyebiliyorsun. Okunurken de get çalışıyor. Dışarıdan bakan biri bunu sıradan bir değişken gibi kullanıyor ama arkada kod çalışıyor."
+            },
+            {
+              "speaker": "Ayşe",
+              "text": "Yapıcı, kopyalayıcı ve yıkıcı metotları özetler misin?"
+            },
+            {
+              "speaker": "Mert",
+              "text": "Yapıcı nesne doğarken çalışır, adı sınıfla aynıdır ve dönüş tipi yoktur. Kopyalayıcı, kendi sınıfından bir nesne alıp onun kopyasını üreten yapıcıdır. Yıkıcı ise başında tilda olan metot; nesne bellekten silinirken çalışır ama ne zaman çalışacağına çöp toplayıcı karar verir."
+            },
+            {
+              "speaker": "Ayşe",
+              "text": "Son olarak static."
+            },
+            {
+              "speaker": "Mert",
+              "text": "Static üye nesneye değil sınıfa ait. Nesne oluşturmadan sınıf adı nokta üye adıyla kullanıyorsun. Main de bu yüzden static; program başladığında henüz hiç nesne yok. Bir de unutma: static metot içinden normal bir metodu doğrudan çağıramazsın."
+            }
+          ]
+        },
+        "flashcards": [
+          {
+            "front": "Sınıf ile nesne arasındaki fark?",
+            "back": "Sınıf soyut bir şablon (kavram), nesne o sınıfa ait somut bir örnektir."
+          },
+          {
+            "front": "Sınıflar hangi anahtar sözcükle tanımlanır?",
+            "back": "`class`"
+          },
+          {
+            "front": "Sınıfın üye elemanları nelerdir?",
+            "back": "Özellikler (değişkenler) ve metotlar."
+          },
+          {
+            "front": "Erişim belirleyici yazılmazsa üye ne kabul edilir?",
+            "back": "`private`"
+          },
+          {
+            "front": "protected erişim belirleyicisi?",
+            "back": "Tanımlandığı sınıf ve ondan türetilen sınıflar erişebilir."
+          },
+          {
+            "front": "internal erişim belirleyicisi?",
+            "back": "Aynı program (proje) içinden erişilebilir, başka programdan erişilemez."
+          },
+          {
+            "front": "Program hangi metottan çalışmaya başlar?",
+            "back": "`Main` metodundan."
+          },
+          {
+            "front": "Visual Studio'da projeye yeni sınıf dosyası eklemek için?",
+            "back": "`Project > Add Class`"
+          },
+          {
+            "front": "`this` anahtar sözcüğü neyi ifade eder?",
+            "back": "İçinde bulunulan nesnenin referansını."
+          },
+          {
+            "front": "set bloğunda atanan değere nasıl erişilir?",
+            "back": "`value` anahtar sözcüğüyle."
+          },
+          {
+            "front": "Yalnızca get bloğu olan özellik nasıldır?",
+            "back": "Salt okunur."
+          },
+          {
+            "front": "Yapıcı metodun iki temel özelliği?",
+            "back": "Adı sınıf adıyla aynıdır ve dönüş değeri yoktur."
+          },
+          {
+            "front": "Varsayılan yapıcı hangi değerleri atar?",
+            "back": "Sayılara 0, referanslara null, bool'a false."
+          },
+          {
+            "front": "Kopyalayıcı yapıcı nedir?",
+            "back": "Parametre olarak kendi sınıfından bir nesne alan yapıcı metot."
+          },
+          {
+            "front": "Yıkıcı metot nasıl yazılır?",
+            "back": "Sınıf adının önüne tilda konarak: `~Yikici()`"
+          },
+          {
+            "front": "Statik üyelere nasıl erişilir?",
+            "back": "`SinifAdi.Uye` şeklinde, nesne oluşturmadan."
+          },
+          {
+            "front": "Main metodu neden static?",
+            "back": "Program başladığında henüz nesne yoktur; nesneye ihtiyaç duymadan çalışabilmesi için."
+          }
+        ],
+        "causeEffect": [
+          {
+            "cause": "Bir sınıftaki metot için erişim belirleyici yazılmadı ve metot başka bir sınıftan çağrıldı.",
+            "effect": "Derleyici \"erişilemez\" hatası verdi.",
+            "explanation": "Belirleyici yazılmayan üye private kabul edilir; başka sınıftan çağrılacaksa public olmalıdır."
+          },
+          {
+            "cause": "Metot parametresi ile üye değişken aynı adı taşıyor ve this kullanılmadı.",
+            "effect": "Atama parametrenin kendisine yapıldı, nesnenin değişkeni değişmedi.",
+            "explanation": "`this.topla` üye değişkeni, `topla` parametreyi gösterir."
+          },
+          {
+            "cause": "Özelliğin set bloğuna \"negatifse 0 yap\" kontrolü yazıldı.",
+            "effect": "Nesneye hiçbir zaman negatif değer atanamadı.",
+            "explanation": "set, her atamada otomatik çalışır."
+          },
+          {
+            "cause": "Sınıfa parametreli bir yapıcı eklendi.",
+            "effect": "new Toplam() ile parametresiz nesne oluşturan kod derlenmedi.",
+            "explanation": "Kendi yapıcımız tanımlanınca varsayılan yapıcı artık kullanılmaz."
+          },
+          {
+            "cause": "Bir nesne başka bir değişkene `=` ile atandı.",
+            "effect": "İki değişken aynı nesneyi gösterdi; birinde yapılan değişiklik diğerinde de görüldü.",
+            "explanation": "Ayrı bir kopya için kopyalayıcı yapıcı gerekir."
+          },
+          {
+            "cause": "Statik bir metodun içinden normal (statik olmayan) bir metot doğrudan çağrıldı.",
+            "effect": "Derleme hatası oluştu.",
+            "explanation": "Normal metotlar bir nesneye ihtiyaç duyar; statik metotların this referansı yoktur."
+          }
+        ],
+        "metaphors": [
+          {
+            "concept": "Sınıf ve nesne",
+            "metaphor": "\"Cep telefonu\" kavramı ve elinizdeki telefon",
+            "explanation": "Kavram (sınıf) ekran, bellek gibi özellikleri tanımlar; elinizdeki belirli telefon (nesne) bu özelliklerin somut değerlerine sahiptir."
+          },
+          {
+            "concept": "Erişim belirleyiciler",
+            "metaphor": "Bir binanın kapı kartı yetkileri",
+            "explanation": "Private yalnızca kendi odanız, protected aile üyeleri, internal aynı binadakiler, public herkes için açık kapılardır."
+          },
+          {
+            "concept": "set / get",
+            "metaphor": "Kasadaki görevli",
+            "explanation": "Paranızı yatırırken (set) görevli sahte parayı reddeder; bakiyenizi sorduğunuzda (get) size uygun biçimde söyler. Kasaya doğrudan dokunamazsınız."
+          },
+          {
+            "concept": "Yapıcı ve yıkıcı metot",
+            "metaphor": "Otele giriş ve çıkış işlemleri",
+            "explanation": "Girişte (yapıcı) oda hazırlanıp anahtar verilir; çıkışta (yıkıcı) oda temizlenir. Ancak temizlik görevlisinin (çöp toplayıcı) ne zaman geleceği belli değildir."
+          },
+          {
+            "concept": "Statik üye",
+            "metaphor": "Sınıfın ortak duyuru panosu",
+            "explanation": "Her öğrencinin kendi defteri (nesne üyesi) vardır ama pano (statik üye) tek tanedir ve herkes aynı panoyu görür."
+          }
+        ],
+        "dailyLife": [
+          {
+            "concept": "Sınıf ve nesne",
+            "example": "Kimlik kartı şablonu bir sınıftır; sizin adınız, numaranız ve fotoğrafınızla basılmış kart bir nesnedir."
+          },
+          {
+            "concept": "private",
+            "example": "Banka hesabınızın şifresi yalnızca sizde (sınıf içinde) bulunur; başkası doğrudan göremez."
+          },
+          {
+            "concept": "Yapıcı metot",
+            "example": "Yeni bir telefon ilk açıldığında dil, saat ve Wi-Fi ayarlarını isteyen kurulum ekranı."
+          },
+          {
+            "concept": "Kopyalayıcı yapıcı",
+            "example": "Bir belgenin fotokopisini çekmek: aynı bilgilere sahip ama ayrı bir kâğıt elde edersiniz."
+          },
+          {
+            "concept": "Statik metot",
+            "example": "Hesap makinesinin karekök tuşu: kullanmak için ayrı bir \"hesap makinesi nesnesi\" oluşturmazsınız, doğrudan kullanırsınız (Math.Sqrt)."
+          }
+        ],
+        "fillBlanks": [
+          {
+            "text": "C#'ta sınıflar ___ anahtar sözcüğü ile tanımlanır.",
+            "answer": "class",
+            "options": [
+              "class",
+              "new",
+              "struct",
+              "object"
+            ],
+            "explanation": "Sınıf bildirimi class ile başlar."
+          },
+          {
+            "text": "Erişim belirleyici yazılmayan üyeler ___ kabul edilir.",
+            "answer": "private",
+            "options": [
+              "private",
+              "public",
+              "protected",
+              "internal"
+            ]
+          },
+          {
+            "text": "Bir sınıftan nesne oluşturmak için ___ anahtar sözcüğü kullanılır.",
+            "answer": "new",
+            "options": [
+              "new",
+              "class",
+              "this",
+              "static"
+            ]
+          },
+          {
+            "text": "Aynı adlı parametre ile üye değişkeni ayırt etmek için ___ anahtar sözcüğü kullanılır.",
+            "answer": "this",
+            "options": [
+              "this",
+              "base",
+              "value",
+              "new"
+            ]
+          },
+          {
+            "text": "set bloğunda atanan değere ___ anahtar sözcüğüyle erişilir.",
+            "answer": "value",
+            "options": [
+              "value",
+              "this",
+              "get",
+              "set"
+            ]
+          },
+          {
+            "text": "Yıkıcı metotlar sınıf adının önüne ___ işareti konarak yazılır.",
+            "answer": "~",
+            "options": [
+              "~",
+              "#",
+              "!",
+              "@"
+            ]
+          },
+          {
+            "text": "Parametre olarak kendi sınıfından nesne alan yapıcı metoda ___ yapıcı denir.",
+            "answer": "kopyalayıcı",
+            "options": [
+              "kopyalayıcı",
+              "varsayılan",
+              "statik",
+              "yıkıcı"
+            ]
+          },
+          {
+            "text": "Çöp toplayıcıyı istenen anda çalıştırmaya zorlamak için `GC.___()` kullanılır.",
+            "answer": "Collect",
+            "options": [
+              "Collect",
+              "Delete",
+              "Clear",
+              "Dispose"
+            ]
+          },
+          {
+            "text": "Statik üyelere `___.Uye` şeklinde erişilir.",
+            "answer": "SinifAdi",
+            "options": [
+              "SinifAdi",
+              "NesneAdi",
+              "this",
+              "base"
+            ]
+          },
+          {
+            "text": "Hem aynı programdan hem de türetilen sınıflardan erişime izin veren belirleyici ___ belirleyicisidir.",
+            "answer": "protected internal",
+            "options": [
+              "protected internal",
+              "private",
+              "internal",
+              "public static"
+            ]
+          }
+        ],
+        "trueFalse": [
+          {
+            "statement": "Sınıf somut bir varlık, nesne ise soyut bir kavramdır.",
+            "answer": false,
+            "explanation": "Tam tersi: sınıf soyut kavram, nesne somut varlıktır."
+          },
+          {
+            "statement": "Erişim belirleyici yazılmayan metotlar private kabul edilir.",
+            "answer": true
+          },
+          {
+            "statement": "protected üyelere yalnızca tanımlandığı sınıftan erişilebilir.",
+            "answer": false,
+            "explanation": "Türetilen sınıflar da erişebilir."
+          },
+          {
+            "statement": "Kodda Main'den önce yazılan metot, program başladığında Main'den önce çalışır.",
+            "answer": false,
+            "explanation": "Program Main'den başlar; diğer metotlar çağrılınca çalışır."
+          },
+          {
+            "statement": "this anahtar sözcüğü içinde bulunulan nesnenin referansını verir.",
+            "answer": true
+          },
+          {
+            "statement": "Yalnızca get bloğu yazılan bir özellik salt okunur olur.",
+            "answer": true
+          },
+          {
+            "statement": "Yapıcı metotların dönüş tipi void olarak yazılır.",
+            "answer": false,
+            "explanation": "Yapıcıların dönüş tipi yoktur; void de yazılmaz."
+          },
+          {
+            "statement": "Varsayılan yapıcı bool türündeki üyelere false değerini atar.",
+            "answer": true
+          },
+          {
+            "statement": "Kendi yapıcı metodumuzu tanımladıktan sonra varsayılan yapıcı da çalışmaya devam eder.",
+            "answer": false,
+            "explanation": "Kendi yapıcımız tanımlanınca varsayılan yapıcı kullanılmaz."
+          },
+          {
+            "statement": "Bir sınıfın birden fazla yıkıcı metodu olabilir.",
+            "answer": false,
+            "explanation": "Yalnızca bir tane olabilir."
+          },
+          {
+            "statement": "Yıkıcı metotlara public veya private erişim belirleyicisi yazılmaz.",
+            "answer": true
+          },
+          {
+            "statement": "Statik sınıftan new ile nesne oluşturulabilir.",
+            "answer": false
+          },
+          {
+            "statement": "Statik bir metodun içinden statik olmayan bir metot doğrudan çağrılamaz.",
+            "answer": true
+          },
+          {
+            "statement": "Statik sınıflardan yeni sınıflar türetilebilir.",
+            "answer": false,
+            "explanation": "Statik sınıflar türetmeyi desteklemez."
+          }
+        ],
+        "matching": [
+          {
+            "left": "class",
+            "right": "Sınıf tanımlar"
+          },
+          {
+            "left": "new",
+            "right": "Nesne oluşturur"
+          },
+          {
+            "left": "private",
+            "right": "Yalnızca sınıf içi erişim"
+          },
+          {
+            "left": "public",
+            "right": "Her yerden erişim"
+          },
+          {
+            "left": "this",
+            "right": "O anki nesnenin referansı"
+          },
+          {
+            "left": "value",
+            "right": "set'e atanan değer"
+          },
+          {
+            "left": "~Yikici()",
+            "right": "Yıkıcı metot"
+          },
+          {
+            "left": "static",
+            "right": "Sınıfa ait üye"
+          }
+        ],
+        "shortAnswer": [
+          {
+            "question": "Sınıf ve nesne kavramlarını cep telefonu örneğiyle açıklayınız.",
+            "answer": "\"Cep telefonu\" ortak özellikleri (ekran, bellek, işlemci) olan varlıkları tanımlayan soyut bir kavramdır, yani sınıftır. Arkadaşınızın elindeki belirli bir telefon ise bu sınıfa ait somut bir varlıktır, yani nesnedir; özelliklerinin değerleri bu nesneye özgüdür."
+          },
+          {
+            "question": "C#'taki beş erişim belirleyiciyi kısaca açıklayınız.",
+            "answer": "private: yalnızca sınıf içinden; public: her yerden; protected: sınıf ve türetilen sınıflardan; internal: aynı programdan; protected internal: aynı programdan veya türetilen sınıflardan erişim."
+          },
+          {
+            "question": "this anahtar sözcüğü ne zaman ve neden kullanılır? Örnek veriniz.",
+            "answer": "Metot parametresi ile sınıfın üye değişkeni aynı adı taşıdığında üye değişkeni belirtmek için kullanılır. Örn. `public void SayiTopla(int topla) { this.topla += topla; }` — this.topla nesnenin değişkeni, topla parametredir."
+          },
+          {
+            "question": "Negatif değer atanmasını engelleyen bir özellik (set/get) yazınız.",
+            "answer": "`int sayi; public int Sayi { set { if (value < 0) sayi = 0; else sayi = value; } get { return sayi; } }`"
+          },
+          {
+            "question": "Yapıcı metotların temel özelliklerini yazınız.",
+            "answer": "Adı sınıf adıyla aynıdır, dönüş tipi yoktur (void de yazılmaz), nesne new ile oluşturulurken otomatik çalışır, genellikle public tanımlanır; kendi yapıcımız tanımlanınca varsayılan yapıcı kullanılmaz."
+          },
+          {
+            "question": "Yıkıcı metotların özelliklerini yazınız ve ne zaman çalıştıklarını açıklayınız.",
+            "answer": "~SinifAdi() biçiminde yazılır; parametresi, dönüş değeri ve erişim belirleyicisi yoktur; sınıfta yalnızca bir tane olabilir. Nesne erişilemez hâle geldikten sonra çöp toplayıcı onu bellekten silerken çalışır; zamanı programcı tarafından belirlenmez."
+          },
+          {
+            "question": "Statik sınıfların özelliklerini yazınız.",
+            "answer": "Yalnızca statik üye içerir, nesnesi oluşturulamaz, türetilemez, nesne yapıcısı yoktur; üyelerine SınıfAdı.Üye şeklinde nesne oluşturmadan erişilir."
+          }
+        ],
+        "comparison": [
+          {
+            "title": "Yapıcı, kopyalayıcı ve yıkıcı metotlar",
+            "subjects": [
+              "Yapıcı",
+              "Kopyalayıcı",
+              "Yıkıcı"
+            ],
+            "rows": [
+              {
+                "criterion": "Yazımı",
+                "values": [
+                  "`public Toplam(int a, int b)`",
+                  "`public Toplam(Toplam t)`",
+                  "`~Toplam()`"
+                ]
+              },
+              {
+                "criterion": "Ne zaman çalışır?",
+                "values": [
+                  "Nesne oluşturulurken (new)",
+                  "Var olan nesneden yeni nesne oluşturulurken",
+                  "Çöp toplayıcı nesneyi silerken"
+                ]
+              },
+              {
+                "criterion": "Parametre",
+                "values": [
+                  "Alabilir",
+                  "Kendi sınıfından bir nesne",
+                  "Alamaz"
+                ]
+              },
+              {
+                "criterion": "Erişim belirleyici",
+                "values": [
+                  "Genellikle public",
+                  "Genellikle public",
+                  "Yazılmaz"
+                ]
+              },
+              {
+                "criterion": "Sayısı",
+                "values": [
+                  "Birden çok (aşırı yükleme)",
+                  "Genellikle bir",
+                  "Yalnızca bir"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Erişim belirleyiciler",
+            "subjects": [
+              "private",
+              "protected",
+              "internal",
+              "public"
+            ],
+            "rows": [
+              {
+                "criterion": "Aynı sınıf",
+                "values": [
+                  "Erişir",
+                  "Erişir",
+                  "Erişir",
+                  "Erişir"
+                ]
+              },
+              {
+                "criterion": "Türetilen sınıf",
+                "values": [
+                  "Erişemez",
+                  "Erişir",
+                  "Aynı programdaysa",
+                  "Erişir"
+                ]
+              },
+              {
+                "criterion": "Aynı programdaki başka sınıf",
+                "values": [
+                  "Erişemez",
+                  "Erişemez",
+                  "Erişir",
+                  "Erişir"
+                ]
+              },
+              {
+                "criterion": "Başka program",
+                "values": [
+                  "Erişemez",
+                  "Yalnızca türetilmişse",
+                  "Erişemez",
+                  "Erişir"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Statik ve normal (nesne) üyeler",
+            "subjects": [
+              "Statik üye",
+              "Normal üye"
+            ],
+            "rows": [
+              {
+                "criterion": "Kime ait?",
+                "values": [
+                  "Sınıfa",
+                  "Nesneye"
+                ]
+              },
+              {
+                "criterion": "Erişim",
+                "values": [
+                  "SınıfAdı.Üye",
+                  "nesne.Üye"
+                ]
+              },
+              {
+                "criterion": "Bellekte kopya",
+                "values": [
+                  "Tek kopya",
+                  "Her nesne için ayrı"
+                ]
+              },
+              {
+                "criterion": "this kullanımı",
+                "values": [
+                  "Yok",
+                  "Var"
+                ]
+              }
+            ]
+          }
+        ],
+        "prosCons": [
+          {
+            "topic": "Verilere set/get (özellik) üzerinden erişmek",
+            "pros": [
+              "Atama sırasında doğrulama yapılabilir",
+              "Salt okunur/salt yazılır üyeler oluşturulabilir",
+              "Sınıfın iç yapısı değişse de dışarıdaki kod etkilenmez"
+            ],
+            "cons": [
+              "Basit durumlarda ek kod yazmayı gerektirir",
+              "get içinde değeri değiştirmek (örn. /100) kullanan kişiyi şaşırtabilir"
+            ]
+          },
+          {
+            "topic": "Statik üyeler kullanmak",
+            "pros": [
+              "Nesne oluşturmadan kullanılır",
+              "Tüm nesnelerin paylaştığı ortak bilgi tek yerde tutulur",
+              "Yardımcı işlemler için pratiktir (Math)"
+            ],
+            "cons": [
+              "Nesneye özgü veriye erişemez",
+              "Her yerden değiştirilebilen ortak veri hatalara açıktır",
+              "Aşırı kullanımı nesne tabanlı tasarımdan uzaklaştırır"
+            ]
+          }
+        ],
+        "discussion": [
+          {
+            "question": "Ticari projelerde sınıfların ayrı dosyalara yazılmasının ekip çalışmasına katkısı nedir?",
+            "points": [
+              "Farklı kişilerin aynı anda çalışabilmesi",
+              "Kodun bulunması ve bakımının kolaylaşması",
+              "Yeniden kullanılabilirlik"
+            ]
+          },
+          {
+            "question": "Bir öğrenci otomasyonunda Öğrenci sınıfının hangi üyeleri private, hangileri public olmalıdır? Neden?",
+            "points": [
+              "Not ve TC kimlik gibi hassas veriler",
+              "Ad ve bölüm bilgisi",
+              "set ile doğrulama"
+            ]
+          },
+          {
+            "question": "Yıkıcı metotların çalışma zamanının belirsiz olması hangi sorunlara yol açabilir? Kaynak temizliği nasıl yapılmalıdır?",
+            "points": [
+              "Dosyaların açık kalması",
+              "Çöp toplayıcının zamanlaması",
+              "IDisposable ve using"
+            ]
+          },
+          {
+            "question": "Main metodunun static olmasının gerekçesini kendi cümlelerinizle tartışınız.",
+            "points": [
+              "Program başladığında nesne olmaması",
+              "Static metotların nesneye ihtiyaç duymaması",
+              "Main içinden nesne oluşturma"
+            ]
+          }
+        ],
+        "criticalThinking": [
+          {
+            "scenario": "Bir öğrenci Program_9 örneğini (yıkıcı metot) Visual Studio 2022 ve .NET 8 ile çalıştırıyor. Kitapta \"Ana Program...\" satırından sonra \"Yıkıcı metot çalıştı...\" yazdığı görülüyor, ama kendi ekranında yalnızca \"Ana Program...\" çıkıyor.",
+            "question": "Kitap mı hatalı, kod mu? Bu farkın sebebi nedir ve nesne silinirken yapılması gereken temizlik işleri nasıl güvenilir hâle getirilir?",
+            "guidance": "İkisi de \"hatalı\" değil; davranış platforma bağlıdır. Kitaptaki çıktı eski .NET Framework'e aittir; güncel .NET'te program kapanırken yıkıcılar çalıştırılmaz ve çöp toplayıcının zamanlaması garanti değildir. Güvenilir temizlik için sınıf IDisposable arayüzünü uygulamalı, Dispose içinde temizlik yapılmalı ve nesne using ile kullanılmalıdır."
+          },
+          {
+            "scenario": "Bir geliştirici `class Ogrenci { public int Not; }` tanımlıyor. Programın farklı yerlerinde nota 150 ve -20 gibi değerler atanmış ve ortalamalar bozulmuş.",
+            "question": "Bu ünitede öğrendiklerinizle sınıfı nasıl yeniden tasarlarsınız?",
+            "guidance": "Not alanı private yapılmalı ve dışarıya set/get içeren bir özellikle açılmalıdır. set bloğunda `value` 0–100 aralığında değilse değer reddedilmeli (hata fırlatılmalı veya sınıra çekilmeli). Ayrıca öğrencinin geçerli değerlerle başlaması için yapıcı metot kullanılabilir."
+          },
+          {
+            "scenario": "Bir sınıfta `public static int ToplamOgrenci;` ve `public string Ad;` var. Geliştirici statik bir `Yazdir()` metodunda `Console.WriteLine(Ad);` yazıyor ve derleme hatası alıyor.",
+            "question": "Hatanın sebebi nedir? İki farklı çözüm öneriniz.",
+            "guidance": "Statik metodun this referansı yoktur; hangi nesnenin Ad'ını yazacağını bilemez. Çözüm 1: Yazdir metodunu statik olmaktan çıkarıp nesne üzerinden çağırmak (ogrenci.Yazdir()). Çözüm 2: Metodun parametre olarak bir Ogrenci nesnesi alması (static void Yazdir(Ogrenci o) => Console.WriteLine(o.Ad)). ToplamOgrenci ise statik olduğu için her iki tür metottan da kullanılabilir."
+          }
+        ]
+      }
+    }
+  ]
+}

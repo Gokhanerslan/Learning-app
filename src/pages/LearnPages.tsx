@@ -74,20 +74,24 @@ export function CoursePage() {
       }
     >
       {showInfo && course.description && <div className="card">{course.description}</div>}
-      {finalOnly.length > 0 && (
+      {finalOnly.length > 0 && midterm.length > 0 && (
         <div className="card legend">
           <span><i className="dot green" /> Tüm sınavlar</span>
           <span><i className="dot orange" /> Vize hariç</span>
         </div>
       )}
-      <div className="group-head">
-        <span className="tile-icon green"><ListChecks size={22} /></span>
-        <div>
-          <h2>{finalOnly.length ? 'Tüm sınavlarda' : 'Üniteler'}</h2>
-          <p className="muted small">{range(midterm)}{finalOnly.length ? ' · Vize dahil her sınavda sorulur' : ''}</p>
-        </div>
-      </div>
-      {grid(midterm, 'green')}
+      {midterm.length > 0 && (
+        <>
+          <div className="group-head">
+            <span className="tile-icon green"><ListChecks size={22} /></span>
+            <div>
+              <h2>{finalOnly.length ? 'Tüm sınavlarda' : 'Üniteler'}</h2>
+              <p className="muted small">{range(midterm)}{finalOnly.length ? ' · Vize dahil her sınavda sorulur' : ''}</p>
+            </div>
+          </div>
+          {grid(midterm, 'green')}
+        </>
+      )}
       {finalOnly.length > 0 && (
         <>
           <div className="group-head">

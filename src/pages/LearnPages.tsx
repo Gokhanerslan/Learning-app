@@ -1,0 +1,144 @@
+import { BookOpenText, ClipboardCheck, Info, ListChecks, PlusCircle } from 'lucide-react'
+import { useState } from 'react'
+import { Link, useParams } from 'react-router-dom'
+import { ACTIVITIES, SECTIONS, hasContent } from '../activities/registry'
+import { Page } from '../components/Layout'
+import { BackHeader, Empty, Tile } from '../components/ui'
+import { examScopeLabel, findUnit, useCourse, useCourses } from '../store/courses'
+import { progressStore } from '../store/progress'
+import type { Course } from '../types'
+
+export function CourseList({ courses }: { courses: Course[] }) {
+  return (
+    <div className="stack">
+      {courses.map((c) => (
+        <Link key={c.id} to={`/ders/${c.id}`} className="list-item">
+          <span className="tile-icon"><BookOpenText size={24} /></span>
+          <span className="grow">
+            <span className="li-title">{c.title}</span>
+            <span className="li-sub">{c.units.length} ünite{c.source === 'builtin' ? ' · örnek ders' : ''}</span>
+          </span>
+          <span className="chev">›</span>
+        </Link>
+      ))}
+    </div>
+  )
+}
+
+export function LearnPage() {
+  const courses = useCourses()
+  return (
+    <Page header={<div className="plain-header"><h1>Öğrenme</h1></div>}>
+      <h2 className="section-title">Derslerim</h2>
+      <CourseList courses={courses} />
+      <Link to="/profil" className="list-item dashed">
+        <span className="tile-icon"><PlusCircle size={24} /></span>
+        <span className="grow">
+          <span className="li-title">Ders ekle</span>
+          <span className="li-sub">Hazırladığınız ders dosyasını (JSON) içe aktarın</span>
+        </span>
+      </Link>
+    </Page>
+  )
+}
+
+export function CoursePage() {
+  const { courseId } = useParams()
+  const course = useCourse(courseId)
+  const [showInfo, setShowInfo] = useState(false)
+  if (!course) return <Page header={<BackHeader title="Ders bulunamadı" to="/ogrenme" />}><Empty>Bu ders yok.</Empty></Page>
+
+  const midterm = course.units.filter((u) => u.examScope !== 'final')
+  const finalOnly = course.units.filter((u) => u.examScope === 'final')
+  const range = (a: typeof midterm) =>
+    a.length === 0 ? '' : a.length === 1 ? `Ünite ${a[0].number}` : `Ünite ${a[0].number}–${a[a.length - 1].number}`
+
+  const grid = (units: typeof midterm, tone: 'green' | 'orange') => (
+    <div className="grid four">
+      {units.map((u) => (
+        <Link key={u.id} to={`/ders/${course.id}/unite/${u.id}`} className={`unit-tile ${tone}`}>
+          <span className="tile-icon"><BookOpenText size={22} /></span>
+          <span className="muted small">Ünite</span>
+          <span className="unit-num">{u.number}</span>
+        </Link>
+      ))}
+    </div>
+  )
+
+  return (
+    <Page
+      header={
+        <BackHeader
+          title={course.title}
+          subtitle={examScopeLabel(course)}
+          to="/ogrenme"
+          right={<button className="icon-btn" aria-label="Bilgi" onClick={() => setShowInfo(!showInfo)}><Info size={24} /></button>}
+        />
+      }
+    >
+      {showInfo && course.description && <div className="card">{course.description}</div>}
+      {finalOnly.length > 0 && (
+        <div className="card legend">
+          <span><i className="dot green" /> Tüm sınavlar</span>
+          <span><i className="dot orange" /> Vize hariç</span>
+        </div>
+      )}
+      <div className="group-head">
+        <span className="tile-icon green"><ListChecks size={22} /></span>
+        <div>
+          <h2>{finalOnly.length ? 'Tüm sınavlarda' : 'Üniteler'}</h2>
+          <p className="muted small">{range(midterm)}{finalOnly.length ? ' · Vize dahil her sınavda sorulur' : ''}</p>
+        </div>
+      </div>
+      {grid(midterm, 'green')}
+      {finalOnly.length > 0 && (
+        <>
+          <div className="group-head">
+            <span className="tile-icon orange"><ClipboardCheck size={22} /></span>
+            <div>
+              <h2>Vize hariç tüm sınavlarda</h2>
+              <p className="muted small">{range(finalOnly)} · Final, Bütünleme, Yaz Okulu</p>
+            </div>
+          </div>
+          {grid(finalOnly, 'orange')}
+        </>
+      )}
+    </Page>
+  )
+}
+
+export function UnitPage() {
+  const { courseId, unitId } = useParams()
+  const course = useCourse(courseId)
+  const unit = findUnit(course, unitId)
+  const { visited } = progressStore.use()
+  if (!course || !unit) return <Page header={<BackHeader title="Ünite bulunamadı" />}><Empty>Bu ünite yok.</Empty></Page>
+
+  const available = ACTIVITIES.filter((a) => hasContent(unit.content, a.key))
+  return (
+    <Page header={<BackHeader badge={unit.number} title={`Ünite ${unit.number}`} subtitle={course.title} to={`/ders/${course.id}`} />}>
+      <p className="unit-title">{unit.title}</p>
+      {available.length === 0 && <Empty>Bu ünite için henüz içerik eklenmemiş.</Empty>}
+      {SECTIONS.map((section) => {
+        const items = available.filter((a) => a.section === section)
+        if (!items.length) return null
+        return (
+          <section key={section}>
+            <h2 className="section-title">{section}</h2>
+            <div className="grid three">
+              {items.map((a) => (
+                <Tile
+                  key={a.key}
+                  to={`/ders/${course.id}/unite/${unit.id}/${a.key}`}
+                  icon={a.icon}
+                  title={a.title}
+                  done={Boolean(visited[`${course.id}|${unit.id}|${a.key}`])}
+                />
+              ))}
+            </div>
+          </section>
+        )
+      })}
+    </Page>
+  )
+}

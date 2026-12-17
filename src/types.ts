@@ -1,0 +1,80 @@
+// İçerik modeli. Elle yazılan dersler, içe aktarılan JSON dosyaları ve ileride
+// PDF'ten otomatik üretilecek içerik aynı yapıyı kullanır (bkz. docs/ICERIK_FORMATI.md).
+
+/** "all": vize dahil her sınavda sorulur. "final": vize hariç (final, bütünleme...). */
+export type ExamScope = 'all' | 'final'
+
+export interface Course {
+  id: string
+  title: string
+  description?: string
+  /** Uygulamayla gelen örnek ders mi, kullanıcının eklediği ders mi */
+  source?: 'builtin' | 'imported'
+  units: Unit[]
+}
+
+export interface Unit {
+  id: string
+  number: number
+  title: string
+  examScope?: ExamScope
+  content: UnitContent
+}
+
+export interface GlossaryItem { term: string; definition: string }
+export interface PodcastLine { speaker: string; text: string }
+export interface Flashcard { front: string; back: string }
+export interface CauseEffect { cause: string; effect: string; explanation?: string }
+export interface Metaphor { concept: string; metaphor: string; explanation: string }
+export interface DailyLifeExample { concept: string; example: string }
+export interface FillBlank {
+  /** Boşluk "___" ile gösterilir */
+  text: string
+  answer: string
+  options?: string[]
+  explanation?: string
+}
+export interface TrueFalse { statement: string; answer: boolean; explanation?: string }
+export interface MatchPair { left: string; right: string }
+export interface ShortAnswer { question: string; answer: string }
+export interface Comparison {
+  title: string
+  subjects: string[]
+  rows: { criterion: string; values: string[] }[]
+}
+export interface ProsCons { topic: string; pros: string[]; cons: string[] }
+export interface Discussion { question: string; points?: string[] }
+export interface CriticalThinking { scenario: string; question: string; guidance?: string }
+
+export interface UnitContent {
+  /** url: PDF bağlantısı. text: okunabilir konu anlatımı (## başlık, - madde, ``` kod) */
+  reading?: { url?: string; text?: string }
+  video?: { url?: string; summary?: string }
+  glossary?: GlossaryItem[]
+  keyPoints?: string[]
+  podcast?: { audioUrl?: string; script?: PodcastLine[] }
+  flashcards?: Flashcard[]
+  causeEffect?: CauseEffect[]
+  metaphors?: Metaphor[]
+  dailyLife?: DailyLifeExample[]
+  fillBlanks?: FillBlank[]
+  trueFalse?: TrueFalse[]
+  matching?: MatchPair[]
+  shortAnswer?: ShortAnswer[]
+  comparison?: Comparison[]
+  prosCons?: ProsCons[]
+  discussion?: Discussion[]
+  criticalThinking?: CriticalThinking[]
+}
+
+export type ActivityKey = keyof UnitContent
+
+/** Sınav ve tekrar modlarında kullanılabilen soru türleri */
+export type QuestionKind = 'trueFalse' | 'fillBlanks' | 'shortAnswer'
+
+export interface QuestionRef {
+  courseId: string
+  unitId: string
+  kind: QuestionKind
+  index: number
+}

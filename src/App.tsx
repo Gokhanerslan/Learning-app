@@ -1,0 +1,32 @@
+import { HashRouter, Navigate, Route, Routes } from 'react-router-dom'
+import { Layout } from './components/Layout'
+import { ActivityPage } from './pages/ActivityPage'
+import { ExamRunPage, ExamsPage } from './pages/ExamPages'
+import { HomePage, QuickReviewPage, SearchPage, SummaryPage } from './pages/HomePages'
+import { CoursePage, LearnPage, UnitPage } from './pages/LearnPages'
+import { ProfilePage } from './pages/ProfilePage'
+import { ScrollToTop } from './components/ScrollToTop'
+
+export default function App() {
+  return (
+    <HashRouter>
+      <ScrollToTop />
+      <Routes>
+        <Route element={<Layout />}>
+          <Route index element={<HomePage />} />
+          <Route path="tekrar" element={<QuickReviewPage />} />
+          <Route path="ozet" element={<SummaryPage />} />
+          <Route path="ara" element={<SearchPage />} />
+          <Route path="ogrenme" element={<LearnPage />} />
+          <Route path="ders/:courseId" element={<CoursePage />} />
+          <Route path="ders/:courseId/unite/:unitId" element={<UnitPage />} />
+          <Route path="ders/:courseId/unite/:unitId/:activity" element={<ActivityPage />} />
+          <Route path="sinavlar" element={<ExamsPage />} />
+          <Route path="sinav/:courseId/:type" element={<ExamRunPage />} />
+          <Route path="profil" element={<ProfilePage />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Route>
+      </Routes>
+    </HashRouter>
+  )
+}

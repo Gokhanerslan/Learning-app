@@ -1,6 +1,6 @@
 import { useMemo } from 'react'
-import { normalizeCourse } from '../content/sanitize'
-import type { Course, Unit, UnitContent } from '../types'
+import { deriveLanguageContent, normalizeCourse } from '../content/sanitize'
+import type { Course, LanguageUnit, Unit, UnitContent } from '../types'
 import { createStore } from './storage'
 
 /**
@@ -60,6 +60,17 @@ export function mergeUnitContent(courseId: string, unitId: string, content: Unit
   saveImportedCourse({
     ...course,
     units: course.units.map((u) => (u.id === unitId ? { ...u, content: { ...u.content, ...content } } : u)),
+  })
+}
+
+/** Bir ünitenin dil içeriğini kaydeder ve etkinlikleri (sözlük, kartlar...) yeniden türetir. */
+export function setUnitLanguage(courseId: string, unitId: string, lang: LanguageUnit, language?: Course['language']) {
+  const course = findCourseById(courseId)
+  if (!course) return
+  saveImportedCourse({
+    ...course,
+    language: course.language ?? language ?? { code: 'en-US', name: 'İngilizce' },
+    units: course.units.map((u) => (u.id === unitId ? { ...u, lang, content: deriveLanguageContent(lang, u.content) } : u)),
   })
 }
 

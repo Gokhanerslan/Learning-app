@@ -4,9 +4,9 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import { ACTIVITIES, hasContent } from '../activities/registry'
 import { Page } from '../components/Layout'
 import { BackHeader, Empty } from '../components/ui'
-import { outlineChatPrompt, unitChatPrompt, type UnitPart } from '../content/chatPrompts'
-import { extractJson, findUnitContent, normalizeCourse, sanitizeContent } from '../content/sanitize'
-import { findCourseById, mergeUnitContent, saveImportedCourse, useCourse, useCourses } from '../store/courses'
+import { languageUnitChatPrompt, outlineChatPrompt, unitChatPrompt, type UnitPart } from '../content/chatPrompts'
+import { extractJson, findUnitContent, normalizeCourse, sanitizeContent, sanitizeLanguageUnit } from '../content/sanitize'
+import { findCourseById, mergeUnitContent, saveImportedCourse, setUnitLanguage, useCourse, useCourses } from '../store/courses'
 import type { Course, Unit } from '../types'
 import { copyText } from '../util'
 
@@ -110,7 +110,8 @@ function UnitStep({ course, index, open, onOpen, onSaved }: {
   course: Course; index: number; open: boolean; onOpen: () => void; onSaved: () => void
 }) {
   const unit = course.units[index]
-  const [part, setPart] = useState<UnitPart>('all')
+  const isLang = !!course.language
+  const [part, setPart] = useState<UnitPart | 'lang'>(isLang ? 'lang' : 'all')
   const [paste, setPaste] = useState('')
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null)
   const n = filled(unit)
@@ -118,6 +119,15 @@ function UnitStep({ course, index, open, onOpen, onSaved }: {
   const save = () => {
     try {
       const stats = { dropped: 0 }
+      if (part === 'lang') {
+        const data = extractJson(paste) as Record<string, unknown>
+        const lang = sanitizeLanguageUnit(data && typeof data === 'object' && 'lang' in data ? data.lang : data, stats)
+        if (!lang || !lang.vocab.length) throw new Error('Cevapta kelime listesi ("vocab") bulunamadı. Dil talimatının tamamını gönderdiğinizden emin olun.')
+        setUnitLanguage(course.id, unit.id, lang)
+        setPaste('')
+        setMsg({ ok: true, text: `${lang.vocab.length} kelime ve ${lang.sentences.length} cümle kaydedildi. Dil Antrenmanı hazır.` + (stats.dropped ? ` ${stats.dropped} madde atlandı.` : '') })
+        return
+      }
       const content = sanitizeContent(findUnitContent(extractJson(paste)), stats)
       const count = Object.keys(content).length
       if (count === 0) throw new Error('Cevapta bu uygulamanın tanıdığı bir etkinlik bulunamadı. Talimatın tamamını gönderdiğinizden emin olun.')
@@ -142,18 +152,20 @@ function UnitStep({ course, index, open, onOpen, onSaved }: {
       {open && (
         <>
           <div className="row gap wrap">
-            {(['all', 'part1', 'part2'] as const).map((p) => (
-              <button key={p} className={`btn small ${part === p ? '' : 'ghost'}`} onClick={() => setPart(p)}>
-                {p === 'all' ? 'Tamamı' : p === 'part1' ? '1. kısım' : '2. kısım'}
+            {([...(isLang ? ['lang'] : []), 'all', 'part1', 'part2'] as const).map((p) => (
+              <button key={p} className={`btn small ${part === p ? '' : 'ghost'}`} onClick={() => setPart(p as UnitPart | 'lang')}>
+                {p === 'lang' ? 'Dil antrenmanı' : p === 'all' ? 'Tamamı' : p === 'part1' ? '1. kısım' : '2. kısım'}
               </button>
             ))}
           </div>
           <p className="small muted">
-            {part === 'all'
+            {part === 'lang'
+              ? 'Kelimeler (emoji, örnek cümle), cümle kurma alıştırmaları ve dilbilgisi notu. Sözlük, kartlar ve eşleştirme bunlardan otomatik oluşur.'
+              : part === 'all'
               ? 'Cevap yarıda kesilirse (özellikle ChatGPT/Gemini) iki kısım hâlinde isteyin.'
               : part === 'part1' ? 'Anlatım, sözlük, podcast, kartlar ve alıştırmalar.' : 'Sorular ve yansıtıcı etkinlikler.'}
           </p>
-          <CopyButton text={unitChatPrompt(course, index, part)} label={`Ünite ${unit.number} talimatını kopyala`} />
+          <CopyButton text={part === 'lang' ? languageUnitChatPrompt(course, index) : unitChatPrompt(course, index, part)} label={`Ünite ${unit.number} talimatını kopyala`} />
           <textarea className="input mono" rows={5} value={paste} onChange={(e) => { setPaste(e.target.value); setMsg(null) }}
             placeholder="Cevabı buraya yapıştırın…" />
           <button className="btn" disabled={!paste.trim()} onClick={save}>Kaydet</button>

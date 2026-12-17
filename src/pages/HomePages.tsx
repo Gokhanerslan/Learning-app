@@ -10,6 +10,7 @@ import { progressStore, recordSession, startOfWeek } from '../store/progress'
 import { applyTheme, settingsStore } from '../store/settings'
 import type { QuestionKind, QuestionRef } from '../types'
 import { percent, shuffle } from '../util'
+import { LanguageHomeCard } from './LanguagePages'
 import { CourseList } from './LearnPages'
 
 function greeting() {
@@ -62,6 +63,7 @@ export function HomePage() {
           <span className="pill">{weekCount ? `Bu hafta ${weekCount}` : 'Bu hafta'}</span>
         </Link>
       </div>
+      <LanguageHomeCard />
       <h2 className="section-title">Derslerim</h2>
       <CourseList courses={courses} />
     </Page>
@@ -151,7 +153,7 @@ export function SummaryPage() {
           {[...week].reverse().slice(0, 15).map((e, i) => (
             <li key={i}>
               <span className="grow">
-                {e.activity === 'exam' ? 'Deneme sınavı' : e.activity === 'review' ? 'Hızlı tekrar' : activityMeta(e.activity)?.title}
+                {e.activity === 'exam' ? 'Deneme sınavı' : e.activity === 'review' ? 'Hızlı tekrar' : e.activity === 'lesson' ? 'Dil antrenmanı' : activityMeta(e.activity)?.title}
                 <span className="muted small"> · {title(e.courseId)}</span>
               </span>
               <b>{e.correct}/{e.total}</b>

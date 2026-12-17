@@ -24,6 +24,12 @@ for (const f of files) {
     if (raw.id && raw.id !== course.id) console.log(`  ! id "${raw.id}" → "${course.id}" olarak kullanılacak (küçük harf, tireli olmalı)`)
     if (stats.dropped) console.log(`  ! ${stats.dropped} madde eksik/hatalı olduğu için atlanacak`)
     for (const u of course.units) {
+      if (u.lang) {
+        // Dil ünitesi: etkinlikler kelime/cümlelerden türetilir; asıl içerik bunlardır
+        if (u.lang.vocab.length < 6) console.log(`  ! Ünite ${u.number}: en az 6 kelime önerilir (${u.lang.vocab.length})`)
+        if (u.lang.sentences.length < 4) console.log(`  ! Ünite ${u.number}: en az 4 cümle önerilir (${u.lang.sentences.length})`)
+        continue
+      }
       const missing = ACTIVITIES.filter((k) => !(k in u.content))
       if (missing.length) console.log(`  ! Ünite ${u.number} (${u.title}): eksik etkinlikler: ${missing.join(', ')}`)
     }

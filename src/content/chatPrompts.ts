@@ -46,10 +46,13 @@ const OUTLINE_SHAPE = `{
   "id": "kisa-ders-kimligi",
   "title": "Ders adı",
   "description": "Dersin 1-2 cümlelik tanımı",
+  "language": null,
   "units": [
     { "number": 1, "title": "Ünite başlığı", "examScope": "all", "focus": "Kapsadığı konular ve PDF'teki yeri (bölüm / sayfa aralığı)" }
   ]
-}`
+}
+
+Not: Bu bir yabancı dil dersiyse (örn. İngilizce) "language" alanına { "code": "en-US", "name": "İngilizce" } yaz; değilse null bırak.`
 
 const note = (extra: string) => (extra.trim() ? `\nNotum: ${extra.trim()}\n` : '')
 
@@ -81,6 +84,30 @@ ${note(extra)}
 ${RULES}
 
 ${contentSpec(keys)}`
+}
+
+/** Yabancı dil dersleri için: Dil Antrenmanı modunun kullandığı kelime, cümle ve dilbilgisi içeriği */
+export function languageUnitChatPrompt(course: Course, unitIndex: number, extra = '') {
+  const u = course.units[unitIndex]
+  const langName = course.language?.name ?? 'yabancı dil'
+  return `Ders: ${course.title}
+Ekteki PDF'e göre ${u.number}. ünite ("${u.title}") için ${langName} öğrenme içeriği hazırla.
+${u.focus ? `Kapsam: ${u.focus}\n` : ''}${note(extra)}
+Kurallar:
+- vocab: Ünitedeki en önemli 12-15 kelime veya kalıp. "en" alanı ${langName} kelime/ifade, "tr" Türkçesi.
+  Somut kelimelere anlamı net gösteren bir emoji ekle; aynı emojiyi iki kelimede kullanma, uygun emoji yoksa "emoji" alanını hiç yazma.
+  Her kelimeye kısa ve doğal bir örnek cümle ("example") ve Türkçesini ("exampleTr") ekle.
+  Kabul edilebilir başka yazımlar varsa "alt" listesine yaz (örn. "thank you" için ["thanks"]).
+- sentences: Ünitenin dilbilgisini ve kelimelerini kullanan 8-10 kısa cümle (3-8 kelime). Öğrenci bunları kelime kartlarından kuracak.
+- grammar: Ünitenin dilbilgisi konusunu Türkçe, kısa başlıklar (##), maddeler (-) ve örneklerle anlat; Türklerin sık yaptığı hataları belirt.
+- Bilgiler PDF'e dayansın. Cevabın YALNIZCA geçerli bir JSON olsun.
+
+JSON yapısı:
+{
+  "vocab": [{ "en": "hello", "tr": "merhaba", "emoji": "👋", "example": "Hello, I am Mert.", "exampleTr": "Merhaba, ben Mert." }],
+  "sentences": [{ "en": "What is your name?", "tr": "Senin adın ne?" }],
+  "grammar": "## Başlık\\n- madde"
+}`
 }
 
 /** Küçük PDF'ler için tek seferde bütün ders */

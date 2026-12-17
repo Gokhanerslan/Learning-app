@@ -23,3 +23,5 @@ sunucu yok; ilerleme tarayıcıda (localStorage) saklanır. Arayüz ve içerik d
 - `src/pages/` ekranlar, `src/activities/` etkinlik bileşenleri ve soru motoru (`QuizRunner`)
 - `src/content/chatPrompts.ts` herhangi bir yapay zekâ sohbeti için talimatlar (Sohbetle ders oluştur ekranı)
 - `src/ai/` Claude API ile otomatik üretim (isteğe bağlı, kullanıcının kendi API anahtarıyla)
+- `src/lang/` Dil Antrenmanı: aralıklı tekrar (Leitner) ve XP (`store.ts`), oturum üretimi (`session.ts`),
+  alıştırma ekranları (`LessonPlayer.tsx`), seslendirme/konuşma tanıma (`speech.ts`)

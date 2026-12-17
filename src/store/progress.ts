@@ -6,7 +6,7 @@ export interface StudyEvent {
   at: string
   courseId: string
   unitId?: string
-  activity: ActivityKey | 'exam' | 'review'
+  activity: ActivityKey | 'exam' | 'review' | 'lesson'
   correct: number
   total: number
 }

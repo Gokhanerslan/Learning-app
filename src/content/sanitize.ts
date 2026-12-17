@@ -1,7 +1,7 @@
 // Farklı yapay zekâlardan (Claude, ChatGPT, Gemini...) veya elle yazılmış dosyalardan gelen
 // içeriği uygulamanın formatına getirir. Yalnızca "import type" kullanır; böylece Node ile
 // doğrudan çalıştırılabilir (scripts/validate-courses.ts).
-import type { Course, ExamScope, Unit, UnitContent } from '../types'
+import type { Course, ExamScope, LanguageUnit, Unit, UnitContent } from '../types'
 
 type Any = Record<string, unknown>
 
@@ -195,6 +195,66 @@ function slug(s: string) {
   )
 }
 
+/** Dil ünitesini temizler: kelimeler (en, tr zorunlu), cümleler ve dilbilgisi notu */
+export function sanitizeLanguageUnit(input: unknown, stats: Stats = { dropped: 0 }): LanguageUnit | undefined {
+  if (!isObj(input)) return undefined
+  const vocab = list(input.vocab, (x) => {
+    const en = str(x.en), tr = str(x.tr)
+    if (!en || !tr) return null
+    const emoji = str(x.emoji), example = str(x.example), exampleTr = str(x.exampleTr), alt = strList(x.alt)
+    return { en, tr, ...(emoji && { emoji }), ...(alt.length && { alt }), ...(example && { example }), ...(exampleTr && { exampleTr }) }
+  }, stats) ?? []
+  const sentences = list(input.sentences, (x) => {
+    const en = str(x.en), tr = str(x.tr)
+    return en && tr ? { en, tr } : null
+  }, stats) ?? []
+  const grammar = str(input.grammar)
+  if (!vocab.length && !sentences.length && !grammar) return undefined
+  return { vocab, sentences, ...(grammar && { grammar }) }
+}
+
+const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+
+/**
+ * Dil ünitesinin kelime ve cümlelerinden standart etkinlikleri üretir (yalnızca içerikte o alan yoksa):
+ * konu anlatımı, kavram sözlüğü, hafıza kartları, eşleştirme ve boşluk doldurma.
+ */
+export function deriveLanguageContent(lang: LanguageUnit, content: UnitContent): UnitContent {
+  const out: UnitContent = { ...content }
+  const { vocab, sentences, grammar } = lang
+  if (!out.reading && (grammar || vocab.length)) {
+    const words = vocab.map((v) => `- ${v.emoji ? v.emoji + ' ' : ''}**${v.en}** — ${v.tr}${v.example ? ` · ${v.example}` : ''}`)
+    out.reading = { text: [grammar ?? '', vocab.length ? '## Kelimeler\n' + words.join('\n') : ''].filter(Boolean).join('\n\n') }
+  }
+  if (!out.glossary && vocab.length)
+    out.glossary = vocab.map((v) => ({ term: v.en, definition: v.tr + (v.example ? ` — ${v.example}${v.exampleTr ? ` (${v.exampleTr})` : ''}` : '') }))
+  if (!out.flashcards && vocab.length)
+    out.flashcards = vocab.map((v) => ({ front: `${v.emoji ? v.emoji + ' ' : ''}${v.en}`, back: v.tr + (v.example ? `\n${v.example}` : '') }))
+  if (!out.matching && vocab.length >= 2) {
+    const seenL = new Set<string>(), seenR = new Set<string>()
+    out.matching = vocab.filter((v) => !seenL.has(v.en) && !seenR.has(v.tr) && seenL.add(v.en) && seenR.add(v.tr))
+      .slice(0, 8).map((v) => ({ left: v.en, right: v.tr }))
+  }
+  if (!out.fillBlanks && sentences.length && vocab.length >= 4) {
+    const fills: NonNullable<UnitContent['fillBlanks']> = []
+    for (const s of sentences) {
+      const hit = vocab.find((v) => !v.en.includes(' ') && new RegExp(`\\b${escapeRe(v.en)}\\b`, 'i').test(s.en))
+      if (!hit) continue
+      const others = vocab.filter((v) => v.en !== hit.en && !v.en.includes(' ')).map((v) => v.en)
+      const opts = [hit.en, ...others.sort(() => 0.5 - Math.random()).slice(0, 3)]
+      if (opts.length < 2) continue
+      fills.push({
+        // Türkçesi de verilir ki boşluğa birden çok seçenek uymasın
+        text: `${s.en.replace(new RegExp(`\\b${escapeRe(hit.en)}\\b`, 'i'), '___')} (${s.tr})`,
+        answer: hit.en,
+        options: opts,
+      })
+    }
+    if (fills.length) out.fillBlanks = fills
+  }
+  return out
+}
+
 /** Ders JSON'unu doğrular ve temizler. Ders kullanılamayacak durumdaysa açıklayıcı hata fırlatır. */
 export function normalizeCourse(input: unknown, stats: Stats = { dropped: 0 }): Course {
   if (!isObj(input)) throw new Error('Dosya bir ders nesnesi içermiyor.')
@@ -206,13 +266,16 @@ export function normalizeCourse(input: unknown, stats: Stats = { dropped: 0 }): 
     if (!isObj(u)) throw new Error(`${i + 1}. ünite geçersiz.`)
     const number = typeof u.number === 'number' ? u.number : Number(u.number) || i + 1
     const focus = str(u.focus)
+    const lang = sanitizeLanguageUnit(u.lang, stats)
+    const content = sanitizeContent(u.content, stats)
     return {
       id: str(u.id) || `u${number}`,
       number,
       title: str(u.title) || `Ünite ${number}`,
       examScope: (u.examScope === 'final' ? 'final' : 'all') as ExamScope,
       ...(focus && { focus }),
-      content: sanitizeContent(u.content, stats),
+      content: lang ? deriveLanguageContent(lang, content) : content,
+      ...(lang && { lang }),
     }
   })
   const ids = new Set<string>()
@@ -220,10 +283,14 @@ export function normalizeCourse(input: unknown, stats: Stats = { dropped: 0 }): 
     if (ids.has(u.id)) u.id = `u${u.number}-${ids.size}`
     ids.add(u.id)
   }
+  const language = isObj(input.language) && str(input.language.code)
+    ? { code: str(input.language.code), name: str(input.language.name) || str(input.language.code) }
+    : undefined
   return {
     id: slug(str(input.id) || title),
     title,
     ...(str(input.description) && { description: str(input.description) }),
+    ...(language && { language }),
     units,
   }
 }

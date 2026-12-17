@@ -10,6 +10,8 @@ export interface Course {
   description?: string
   /** repo: depodaki dersler/ klasöründen gelir. imported: kullanıcının bu cihazda eklediği ders */
   source?: 'repo' | 'imported'
+  /** Dil dersiyse öğretilen dil (seslendirme için), örn. { code: 'en-US', name: 'İngilizce' } */
+  language?: { code: string; name: string }
   units: Unit[]
 }
 
@@ -21,6 +23,30 @@ export interface Unit {
   /** Ünitenin kapsamı (konular, PDF'teki sayfa aralığı). Yapay zekâ talimatlarında kullanılır. */
   focus?: string
   content: UnitContent
+  /** Dil dersi ünitesi: kelimeler, cümleler ve dilbilgisi notu (Dil Antrenmanı modu bunları kullanır) */
+  lang?: LanguageUnit
+}
+
+export interface VocabItem {
+  /** Öğrenilen dildeki kelime/ifade */
+  en: string
+  /** Türkçe karşılığı */
+  tr: string
+  /** Görsel ipucu (emoji) */
+  emoji?: string
+  /** Kabul edilen diğer yazımlar */
+  alt?: string[]
+  example?: string
+  exampleTr?: string
+}
+
+export interface SentenceItem { en: string; tr: string }
+
+export interface LanguageUnit {
+  vocab: VocabItem[]
+  sentences: SentenceItem[]
+  /** Dilbilgisi notu (## başlık, - madde, `kod` biçiminde) */
+  grammar?: string
 }
 
 export interface GlossaryItem { term: string; definition: string }

@@ -1,5 +1,6 @@
 import { BookOpenText, ClipboardCheck, Info, ListChecks, Sparkles } from 'lucide-react'
 import { AddCourseLinks } from '../components/AddCourseLinks'
+import { LanguageUnitHero } from './LanguagePages'
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { ACTIVITIES, SECTIONS, hasContent } from '../activities/registry'
@@ -122,6 +123,7 @@ export function UnitPage() {
   return (
     <Page header={<BackHeader badge={unit.number} title={`Ünite ${unit.number}`} subtitle={course.title} to={`/ders/${course.id}`} />}>
       <p className="unit-title">{unit.title}</p>
+      <LanguageUnitHero course={course} unitId={unit.id} />
       {available.length === 0 && (
         <Empty>
           Bu ünite için henüz içerik eklenmemiş.{' '}

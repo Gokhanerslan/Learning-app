@@ -49,3 +49,39 @@ Metinlerde `` `kod` `` ve `**kalın**` kullanılabilir.
 Yapay zekâ talimatları: `src/content/chatPrompts.ts` (sohbet), `src/ai/` (Claude API),
 `.claude/skills/pdf-ders/SKILL.md` (Claude Code). Farklı yapay zekâlardan gelen küçük biçim farkları
 (`"answer": "Doğru"`, `____`, sondaki virgüller, kod blokları) `src/content/sanitize.ts` tarafından düzeltilir.
+
+## Dil dersleri (Dil Antrenmanı modu)
+
+Yabancı dil derslerinde derse `language`, ünitelere `lang` alanı eklenir. Örnek: `dersler/ingilizce-a1.json`.
+
+```json
+{
+  "id": "ingilizce-a1",
+  "title": "Yabancı Dil I – İngilizce (A1)",
+  "language": { "code": "en-US", "name": "İngilizce" },
+  "units": [
+    {
+      "number": 1,
+      "title": "Hello!",
+      "examScope": "all",
+      "lang": {
+        "vocab": [
+          { "en": "hello", "tr": "merhaba", "emoji": "👋", "alt": ["hi"], "example": "Hello, I am Mert.", "exampleTr": "Merhaba, ben Mert." }
+        ],
+        "sentences": [{ "en": "What is your name?", "tr": "Senin adın ne?" }],
+        "grammar": "## Selamlaşma\n- **Hello** → Merhaba"
+      },
+      "content": { "keyPoints": ["..."], "trueFalse": [] }
+    }
+  ]
+}
+```
+
+- `language.code`: seslendirme dili (`en-US`, `de-DE`, `fr-FR`...).
+- `vocab`: 12–15 kelime/kalıp. `emoji` resimden bulma alıştırmasında kullanılır; aynı emoji iki kelimede olmamalı.
+  `alt`: yazma alıştırmasında kabul edilen diğer yazımlar.
+- `sentences`: 8–10 kısa cümle; cümle kurma, dinleyip kurma ve konuşma alıştırmalarında kullanılır.
+- `grammar`: Türkçe dilbilgisi notu.
+- İçerik (konu anlatımı), kavram sözlüğü, hafıza kartları, eşleştirme ve boşluk doldurma etkinlikleri `lang`'dan
+  otomatik türetilir; `content` içinde aynı alan verilirse o kullanılır.
+- Kelime ilerlemesi (aralıklı tekrar) kelimenin `en` değerine göre tutulur; bir derste aynı kelime iki kez olmamalı.

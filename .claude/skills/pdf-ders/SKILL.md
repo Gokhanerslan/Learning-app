@@ -62,4 +62,16 @@ Uygulama bu klasördeki her .json dosyasını derleme sırasında kendiliğinden
 | discussion | 3-4 |
 | criticalThinking | 2-3 |
 
-Örnek tam ders: `dersler/cpp-temelleri.json`.
+Örnek tam ders: `dersler/cpp-temelleri.json` (14 üniteli örnek: `dersler/csharp-programlama.json`).
+
+## Yabancı dil PDF'leri (İngilizce vb.)
+
+Ders bir yabancı dil dersiyse derse `"language": { "code": "en-US", "name": "İngilizce" }` ekle ve her ünitede
+`lang` alanını doldur (format: `docs/ICERIK_FORMATI.md` → "Dil dersleri", örnek: `dersler/ingilizce-a1.json`):
+
+- `vocab`: ünitenin 12–15 temel kelimesi/kalıbı; somut kelimelere anlamı net gösteren, derste tekrar etmeyen bir emoji;
+  her kelimeye kısa örnek cümle ve Türkçesi. Aynı kelime (`en`) derste iki kez geçmesin.
+- `sentences`: ünitenin dilbilgisini kullanan 8–10 kısa cümle (3–8 kelime).
+- `grammar`: Türkçe dilbilgisi notu; Türklerin sık yaptığı hataları belirt.
+- `content` içine en az `keyPoints` ve dilbilgisini ölçen 6 `trueFalse` ekle. Sözlük, kartlar, eşleştirme, boşluk
+  doldurma ve konu anlatımı `lang`'dan otomatik türetilir.

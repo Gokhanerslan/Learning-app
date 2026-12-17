@@ -5,6 +5,7 @@ import { ActivityPage } from './pages/ActivityPage'
 import { ExamRunPage, ExamsPage } from './pages/ExamPages'
 import { HomePage, QuickReviewPage, SearchPage, SummaryPage } from './pages/HomePages'
 import { CoursePage, LearnPage, UnitPage } from './pages/LearnPages'
+import { LanguageLessonPage, LanguageReviewPage } from './pages/LanguagePages'
 import { ProfilePage } from './pages/ProfilePage'
 import { WizardCoursePage, WizardStartPage } from './pages/WizardPage'
 import { ScrollToTop } from './components/ScrollToTop'
@@ -17,6 +18,8 @@ export default function App() {
     <HashRouter>
       <ScrollToTop />
       <Routes>
+        <Route path="dil/:courseId/tekrar" element={<LanguageReviewPage />} />
+        <Route path="dil/:courseId/:unitId" element={<LanguageLessonPage />} />
         <Route element={<Layout />}>
           <Route index element={<HomePage />} />
           <Route path="tekrar" element={<QuickReviewPage />} />

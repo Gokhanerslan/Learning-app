@@ -1,0 +1,2547 @@
+{
+  "id": "ingilizce-a1",
+  "title": "Yabancı Dil I – İngilizce (A1)",
+  "description": "Başlangıç seviyesi (A1) İngilizce: selamlaşmadan geniş ve şimdiki zamana, alışverişten yol tarifine. Her ünitede emojili kelimeler, sesli telaffuz, cümle kurma ve aralıklı tekrar içeren \"Dil Antrenmanı\" bulunur. Ünite 1–7 vize dahil, 8–14 vize hariç sınavlar için. Açık öğretim İngilizce I konularına paralel hazırlanmıştır; üniversitenin resmî ders kitabı değildir.",
+  "language": {
+    "code": "en-US",
+    "name": "İngilizce"
+  },
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Hello! – Selamlaşma ve Tanışma",
+      "examScope": "all",
+      "focus": "Selamlaşma, vedalaşma, kendini tanıtma, hâl hatır sorma, nezaket ifadeleri",
+      "lang": {
+        "grammar": "## Selamlaşma\n- **Hello / Hi** → Merhaba (Hi daha samimidir).\n- **Good morning** (sabah), **Good afternoon** (öğleden sonra), **Good evening** (akşam) → Günaydın / İyi günler / İyi akşamlar.\n- **Good night** yalnızca vedalaşırken ya da yatmadan önce söylenir: \"İyi geceler\".\n- **Goodbye / Bye / See you** → Hoşça kal / Görüşürüz.\n\n## Tanışma\n- `What's your name?` → Adın ne? (`What's` = `What is`)\n- `My name is Ayşe.` veya `I'm Ayşe.` → Benim adım Ayşe.\n- `Nice to meet you.` → Tanıştığıma memnun oldum. Cevap: `Nice to meet you, too.`\n\n## Hâl hatır\n- `How are you?` → Nasılsın?\n- `I'm fine, thank you. And you?` → İyiyim, teşekkür ederim. Ya sen?\n\n## Nezaket\n- **please** (lütfen), **thank you / thanks** (teşekkürler), **sorry** (özür dilerim), **excuse me** (affedersiniz, dikkat çekmek için).",
+        "vocab": [
+          {
+            "en": "hello",
+            "tr": "merhaba",
+            "emoji": "👋",
+            "example": "Hello, I am Mert.",
+            "exampleTr": "Merhaba, ben Mert."
+          },
+          {
+            "en": "goodbye",
+            "tr": "hoşça kal",
+            "emoji": "✋",
+            "example": "Goodbye, see you tomorrow.",
+            "exampleTr": "Hoşça kal, yarın görüşürüz."
+          },
+          {
+            "en": "good morning",
+            "tr": "günaydın",
+            "emoji": "🌅",
+            "example": "Good morning, teacher!",
+            "exampleTr": "Günaydın öğretmenim!"
+          },
+          {
+            "en": "good evening",
+            "tr": "iyi akşamlar",
+            "emoji": "🌆",
+            "example": "Good evening, everyone.",
+            "exampleTr": "Herkese iyi akşamlar."
+          },
+          {
+            "en": "good night",
+            "tr": "iyi geceler",
+            "emoji": "🌙",
+            "example": "Good night, mom.",
+            "exampleTr": "İyi geceler anne."
+          },
+          {
+            "en": "name",
+            "tr": "isim, ad",
+            "emoji": "🏷️",
+            "example": "My name is Zeynep.",
+            "exampleTr": "Benim adım Zeynep."
+          },
+          {
+            "en": "nice",
+            "tr": "hoş, güzel",
+            "emoji": "😊",
+            "example": "Nice to meet you.",
+            "exampleTr": "Tanıştığıma memnun oldum."
+          },
+          {
+            "en": "fine",
+            "tr": "iyi",
+            "emoji": "👍",
+            "example": "I am fine, thanks.",
+            "exampleTr": "İyiyim, teşekkürler."
+          },
+          {
+            "en": "thank you",
+            "tr": "teşekkür ederim",
+            "emoji": "🙏",
+            "alt": [
+              "thanks"
+            ],
+            "example": "Thank you very much.",
+            "exampleTr": "Çok teşekkür ederim."
+          },
+          {
+            "en": "please",
+            "tr": "lütfen",
+            "emoji": "🥺",
+            "example": "A tea, please.",
+            "exampleTr": "Bir çay lütfen."
+          },
+          {
+            "en": "sorry",
+            "tr": "özür dilerim",
+            "emoji": "😔",
+            "example": "Sorry, I am late.",
+            "exampleTr": "Özür dilerim, geciktim."
+          },
+          {
+            "en": "friend",
+            "tr": "arkadaş",
+            "emoji": "🧑‍🤝‍🧑",
+            "example": "This is my friend Can.",
+            "exampleTr": "Bu benim arkadaşım Can."
+          },
+          {
+            "en": "yes",
+            "tr": "evet",
+            "emoji": "✅",
+            "example": "Yes, I am a student.",
+            "exampleTr": "Evet, ben bir öğrenciyim."
+          },
+          {
+            "en": "no",
+            "tr": "hayır",
+            "emoji": "❌",
+            "example": "No, thank you.",
+            "exampleTr": "Hayır, teşekkürler."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "Hello, my name is Ayşe.",
+            "tr": "Merhaba, benim adım Ayşe."
+          },
+          {
+            "en": "What is your name?",
+            "tr": "Senin adın ne?"
+          },
+          {
+            "en": "Nice to meet you.",
+            "tr": "Tanıştığıma memnun oldum."
+          },
+          {
+            "en": "How are you?",
+            "tr": "Nasılsın?"
+          },
+          {
+            "en": "I am fine, thank you.",
+            "tr": "İyiyim, teşekkür ederim."
+          },
+          {
+            "en": "Good morning, teacher.",
+            "tr": "Günaydın öğretmenim."
+          },
+          {
+            "en": "See you tomorrow.",
+            "tr": "Yarın görüşürüz."
+          },
+          {
+            "en": "This is my friend.",
+            "tr": "Bu benim arkadaşım."
+          }
+        ]
+      },
+      "content": {
+        "keyPoints": [
+          "\"Good night\" selamlaşma değil vedalaşma ifadesidir.",
+          "\"What's your name?\" sorusuna \"My name is ...\" veya \"I'm ...\" ile cevap verilir.",
+          "\"Nice to meet you\" yalnızca ilk tanışmada söylenir; cevabı \"Nice to meet you, too\".",
+          "\"How are you?\" sorusuna genellikle \"I'm fine, thanks. And you?\" denir.",
+          "\"Excuse me\" dikkat çekmek için, \"Sorry\" özür dilemek için kullanılır."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"Good night\" akşam karşılaştığımız birini selamlamak için kullanılır.",
+            "answer": false,
+            "explanation": "Selamlamak için \"Good evening\"; \"Good night\" vedalaşırken söylenir."
+          },
+          {
+            "statement": "\"What's\" ifadesi \"What is\" kelimelerinin kısaltmasıdır.",
+            "answer": true
+          },
+          {
+            "statement": "\"Nice to meet you\" sorusuna \"Nice to meet you, too\" diye cevap verilebilir.",
+            "answer": true
+          },
+          {
+            "statement": "\"Excuse me\" ve \"Sorry\" her durumda aynı anlamda kullanılır.",
+            "answer": false,
+            "explanation": "\"Excuse me\" dikkat çekmek/izin istemek, \"Sorry\" özür dilemek içindir."
+          },
+          {
+            "statement": "\"Hi\", \"Hello\" kelimesinden daha samimi bir selamlaşmadır.",
+            "answer": true
+          },
+          {
+            "statement": "\"How are you?\" sorusu \"Kaç yaşındasın?\" anlamına gelir.",
+            "answer": false,
+            "explanation": "\"Nasılsın?\" anlamındadır."
+          }
+        ]
+      }
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Am / Is / Are – \"To Be\" Fiili ve Şahıs Zamirleri",
+      "examScope": "all",
+      "focus": "Şahıs zamirleri (I, you, he, she, it, we, they), to be fiili (am/is/are), olumlu, olumsuz ve soru cümleleri, kısa cevaplar, kısaltmalar",
+      "lang": {
+        "grammar": "## Şahıs zamirleri\n- **I** ben · **you** sen/siz · **he** o (erkek) · **she** o (kadın) · **it** o (hayvan, nesne)\n- **we** biz · **they** onlar\nNot: **I** her zaman büyük harfle yazılır.\n\n## \"To be\" fiili: am / is / are\nTürkçedeki \"-im, -sin, -dir\" eklerinin karşılığıdır.\n- `I am` (I'm) a student. → Ben öğrenciyim.\n- `He / She / It is` (he's, she's, it's) → O ...dır.\n- `You / We / They are` (you're, we're, they're)\n\n## Olumsuz: not\n- `I am not tired.` (I'm not) → Yorgun değilim.\n- `She is not` = `She isn't` · `They are not` = `They aren't`\n\n## Soru: fiil başa gelir\n- `Are you a teacher?` → Öğretmen misin?\n- Kısa cevaplar: `Yes, I am.` / `No, I'm not.` · `Is he happy?` → `Yes, he is.` / `No, he isn't.`\nDikkat: Olumlu kısa cevapta kısaltma yapılmaz: \"Yes, I'm.\" yanlış; değil, `Yes, I am.`",
+        "vocab": [
+          {
+            "en": "I",
+            "tr": "ben",
+            "emoji": "🙋",
+            "example": "I am a student.",
+            "exampleTr": "Ben bir öğrenciyim."
+          },
+          {
+            "en": "you",
+            "tr": "sen / siz",
+            "emoji": "👉",
+            "example": "You are my friend.",
+            "exampleTr": "Sen benim arkadaşımsın."
+          },
+          {
+            "en": "he",
+            "tr": "o (erkek)",
+            "emoji": "👨",
+            "example": "He is a doctor.",
+            "exampleTr": "O bir doktor."
+          },
+          {
+            "en": "she",
+            "tr": "o (kadın)",
+            "emoji": "👩",
+            "example": "She is happy.",
+            "exampleTr": "O mutlu."
+          },
+          {
+            "en": "it",
+            "tr": "o (nesne/hayvan)",
+            "emoji": "🐱",
+            "example": "It is a cat.",
+            "exampleTr": "O bir kedi."
+          },
+          {
+            "en": "we",
+            "tr": "biz",
+            "emoji": "👨‍👩‍👧",
+            "example": "We are students.",
+            "exampleTr": "Biz öğrenciyiz."
+          },
+          {
+            "en": "they",
+            "tr": "onlar",
+            "emoji": "👥",
+            "example": "They are at home.",
+            "exampleTr": "Onlar evde."
+          },
+          {
+            "en": "student",
+            "tr": "öğrenci",
+            "emoji": "🧑‍🎓",
+            "example": "Are you a student?",
+            "exampleTr": "Öğrenci misin?"
+          },
+          {
+            "en": "teacher",
+            "tr": "öğretmen",
+            "emoji": "🧑‍🏫",
+            "example": "She is a teacher.",
+            "exampleTr": "O bir öğretmen."
+          },
+          {
+            "en": "doctor",
+            "tr": "doktor",
+            "emoji": "🧑‍⚕️",
+            "example": "He is not a doctor.",
+            "exampleTr": "O doktor değil."
+          },
+          {
+            "en": "happy",
+            "tr": "mutlu",
+            "emoji": "😀",
+            "example": "We are happy.",
+            "exampleTr": "Biz mutluyuz."
+          },
+          {
+            "en": "tired",
+            "tr": "yorgun",
+            "emoji": "😩",
+            "example": "I am tired today.",
+            "exampleTr": "Bugün yorgunum."
+          },
+          {
+            "en": "busy",
+            "tr": "meşgul",
+            "emoji": "📞",
+            "example": "Are they busy?",
+            "exampleTr": "Onlar meşgul mü?"
+          },
+          {
+            "en": "engineer",
+            "tr": "mühendis",
+            "emoji": "👷",
+            "example": "My father is an engineer.",
+            "exampleTr": "Babam bir mühendis."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "I am a student.",
+            "tr": "Ben bir öğrenciyim."
+          },
+          {
+            "en": "She is a teacher.",
+            "tr": "O bir öğretmen."
+          },
+          {
+            "en": "They are happy.",
+            "tr": "Onlar mutlu."
+          },
+          {
+            "en": "He is not tired.",
+            "tr": "O yorgun değil."
+          },
+          {
+            "en": "Are you busy?",
+            "tr": "Meşgul müsün?"
+          },
+          {
+            "en": "We are friends.",
+            "tr": "Biz arkadaşız."
+          },
+          {
+            "en": "It is a cat.",
+            "tr": "O bir kedi."
+          },
+          {
+            "en": "Is he a doctor?",
+            "tr": "O bir doktor mu?"
+          }
+        ]
+      },
+      "content": {
+        "keyPoints": [
+          "I → am; he/she/it → is; you/we/they → are.",
+          "Olumsuz cümlede fiilden sonra \"not\" gelir: She is not (isn't) busy.",
+          "Soru cümlesinde am/is/are cümlenin başına geçer: Are you happy?",
+          "Olumlu kısa cevapta kısaltma yapılmaz: \"Yes, I am.\" (Yes, I'm değil).",
+          "\"I\" zamiri her zaman büyük harfle yazılır."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"She are a teacher.\" doğru bir cümledir.",
+            "answer": false,
+            "explanation": "She ile \"is\" kullanılır: She is a teacher."
+          },
+          {
+            "statement": "\"We are students.\" cümlesi doğrudur.",
+            "answer": true
+          },
+          {
+            "statement": "\"It\" zamiri insanlar için kullanılır.",
+            "answer": false,
+            "explanation": "Nesne ve hayvanlar için kullanılır."
+          },
+          {
+            "statement": "\"Are you tired?\" sorusuna \"Yes, I'm.\" diye kısa cevap verilir.",
+            "answer": false,
+            "explanation": "Doğrusu \"Yes, I am.\""
+          },
+          {
+            "statement": "\"isn't\", \"is not\" ifadesinin kısaltmasıdır.",
+            "answer": true
+          },
+          {
+            "statement": "İngilizcede \"I\" zamiri cümle ortasında da büyük harfle yazılır.",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "Numbers – Sayılar, Yaş ve Telefon",
+      "examScope": "all",
+      "focus": "0–100 arası sayılar, yaş sorma ve söyleme, telefon numarası, How many / How old soruları",
+      "lang": {
+        "grammar": "## Sayılar\n- 1 one · 2 two · 3 three · 4 four · 5 five · 6 six · 7 seven · 8 eight · 9 nine · 10 ten\n- 11 eleven · 12 twelve · 13 thirteen · 14 fourteen · 15 fifteen · 20 twenty\n- 30 thirty · 40 **forty** (fourty değil!) · 50 fifty · 100 one hundred\n- 21 → twenty-one (onlar ve birler tire ile yazılır)\n- -teen ile -ty karışmasın: **thirteen** (13) / **thirty** (30). Telaffuzda -teen vurguludur.\n\n## Yaş\n- `How old are you?` → Kaç yaşındasın?\n- `I am twenty years old.` veya kısaca `I am twenty.`\nDikkat: Türkçedeki gibi \"have\" kullanılmaz: \"I have twenty years.\" yanlış; yanlıştır.\n\n## Telefon numarası\n- `What's your phone number?` → Telefon numaran ne?\n- Rakamlar tek tek söylenir; **0** genelde \"oh\" ya da \"zero\" diye okunur.\n\n## How many?\n- `How many students are there?` → Kaç öğrenci var? (sayılabilen isimlerle)",
+        "vocab": [
+          {
+            "en": "one",
+            "tr": "bir",
+            "emoji": "1️⃣"
+          },
+          {
+            "en": "two",
+            "tr": "iki",
+            "emoji": "2️⃣"
+          },
+          {
+            "en": "three",
+            "tr": "üç",
+            "emoji": "3️⃣"
+          },
+          {
+            "en": "five",
+            "tr": "beş",
+            "emoji": "5️⃣"
+          },
+          {
+            "en": "eight",
+            "tr": "sekiz",
+            "emoji": "8️⃣"
+          },
+          {
+            "en": "ten",
+            "tr": "on",
+            "emoji": "🔟"
+          },
+          {
+            "en": "twelve",
+            "tr": "on iki",
+            "emoji": "🕛"
+          },
+          {
+            "en": "thirteen",
+            "tr": "on üç",
+            "emoji": "1️⃣3️⃣"
+          },
+          {
+            "en": "twenty",
+            "tr": "yirmi",
+            "emoji": "2️⃣0️⃣"
+          },
+          {
+            "en": "thirty",
+            "tr": "otuz",
+            "emoji": "3️⃣0️⃣"
+          },
+          {
+            "en": "forty",
+            "tr": "kırk",
+            "emoji": "4️⃣0️⃣"
+          },
+          {
+            "en": "hundred",
+            "tr": "yüz",
+            "emoji": "💯"
+          },
+          {
+            "en": "old",
+            "tr": "yaşında / yaşlı",
+            "emoji": "🎂",
+            "example": "I am nineteen years old.",
+            "exampleTr": "On dokuz yaşındayım."
+          },
+          {
+            "en": "phone",
+            "tr": "telefon",
+            "emoji": "📱",
+            "example": "What is your phone number?",
+            "exampleTr": "Telefon numaran ne?"
+          },
+          {
+            "en": "number",
+            "tr": "numara, sayı",
+            "emoji": "🔢",
+            "example": "My number is five five five.",
+            "exampleTr": "Numaram beş beş beş."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "How old are you?",
+            "tr": "Kaç yaşındasın?"
+          },
+          {
+            "en": "I am twenty years old.",
+            "tr": "Ben yirmi yaşındayım."
+          },
+          {
+            "en": "What is your phone number?",
+            "tr": "Telefon numaran ne?"
+          },
+          {
+            "en": "She is thirteen.",
+            "tr": "O on üç yaşında."
+          },
+          {
+            "en": "My father is forty.",
+            "tr": "Babam kırk yaşında."
+          },
+          {
+            "en": "I have two phones.",
+            "tr": "İki telefonum var."
+          },
+          {
+            "en": "There are thirty students.",
+            "tr": "Otuz öğrenci var."
+          }
+        ]
+      },
+      "content": {
+        "keyPoints": [
+          "40 \"forty\" yazılır (fourty değil).",
+          "13–19 arası \"-teen\", 20, 30, 40... \"-ty\" ile biter.",
+          "Yaş \"be\" ile söylenir: I am twenty (years old). \"I have twenty years\" yanlıştır.",
+          "Bileşik sayılar tire ile yazılır: twenty-one, forty-five."
+        ],
+        "trueFalse": [
+          {
+            "statement": "40 sayısı İngilizcede \"fourty\" diye yazılır.",
+            "answer": false,
+            "explanation": "Doğrusu \"forty\"."
+          },
+          {
+            "statement": "\"I am twenty years old.\" doğru bir cümledir.",
+            "answer": true
+          },
+          {
+            "statement": "\"I have twenty years.\" cümlesi yaşımızı doğru şekilde söyler.",
+            "answer": false
+          },
+          {
+            "statement": "\"thirteen\" 30 sayısıdır.",
+            "answer": false,
+            "explanation": "thirteen = 13, thirty = 30."
+          },
+          {
+            "statement": "\"How old are you?\" yaş sormak için kullanılır.",
+            "answer": true
+          },
+          {
+            "statement": "35 sayısı \"thirty-five\" şeklinde yazılır.",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "Where Are You From? – Ülkeler ve Milliyetler",
+      "examScope": "all",
+      "focus": "Ülke ve milliyet adları, nereli olduğunu sorma, from, şehirler, büyük harf kuralı, dil adları",
+      "lang": {
+        "grammar": "## Nerelisin?\n- `Where are you from?` → Nerelisin?\n- `I am from Turkey.` / `I'm from Erzurum.` → Türkiye'denim / Erzurumluyum.\n- `Where is she from?` → `She is from Germany.`\n\n## Ülke – milliyet – dil\n- Turkey (Türkiye) → **Turkish** (Türk / Türkçe)\n- England (İngiltere) → **English** (İngiliz / İngilizce)\n- Germany (Almanya) → **German** (Alman / Almanca)\n- France (Fransa) → **French** (Fransız / Fransızca)\n- Spain (İspanya) → **Spanish** (İspanyol / İspanyolca)\n- the USA (ABD) → **American** (Amerikalı)\n- Japan (Japonya) → **Japanese** (Japon / Japonca)\n\n## Büyük harf kuralı\nTürkçenin aksine İngilizcede ülke, milliyet ve **dil adları her zaman büyük harfle** başlar: `I speak Turkish and English.`\n\n## Milliyet + be\n- `I am Turkish.` → Ben Türküm. (milliyet sıfat gibi kullanılır, \"a\" almaz)",
+        "vocab": [
+          {
+            "en": "Turkey",
+            "tr": "Türkiye",
+            "emoji": "🇹🇷",
+            "example": "I am from Turkey.",
+            "exampleTr": "Türkiye'denim."
+          },
+          {
+            "en": "Turkish",
+            "tr": "Türk, Türkçe",
+            "emoji": "🗣️",
+            "example": "We speak Turkish.",
+            "exampleTr": "Türkçe konuşuruz."
+          },
+          {
+            "en": "England",
+            "tr": "İngiltere",
+            "emoji": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+            "example": "London is in England.",
+            "exampleTr": "Londra İngiltere'dedir."
+          },
+          {
+            "en": "English",
+            "tr": "İngiliz, İngilizce",
+            "emoji": "📘",
+            "example": "I am learning English.",
+            "exampleTr": "İngilizce öğreniyorum."
+          },
+          {
+            "en": "Germany",
+            "tr": "Almanya",
+            "emoji": "🇩🇪",
+            "example": "He is from Germany.",
+            "exampleTr": "O Almanya'dan."
+          },
+          {
+            "en": "German",
+            "tr": "Alman, Almanca",
+            "emoji": "🥨",
+            "example": "She is German.",
+            "exampleTr": "O Alman."
+          },
+          {
+            "en": "France",
+            "tr": "Fransa",
+            "emoji": "🇫🇷",
+            "example": "Paris is in France.",
+            "exampleTr": "Paris Fransa'dadır."
+          },
+          {
+            "en": "French",
+            "tr": "Fransız, Fransızca",
+            "emoji": "🥐",
+            "example": "Do you speak French?",
+            "exampleTr": "Fransızca konuşur musun?"
+          },
+          {
+            "en": "Japan",
+            "tr": "Japonya",
+            "emoji": "🇯🇵",
+            "example": "Tokyo is in Japan.",
+            "exampleTr": "Tokyo Japonya'dadır."
+          },
+          {
+            "en": "American",
+            "tr": "Amerikalı",
+            "emoji": "🇺🇸",
+            "example": "They are American.",
+            "exampleTr": "Onlar Amerikalı."
+          },
+          {
+            "en": "country",
+            "tr": "ülke",
+            "emoji": "🗺️",
+            "example": "Turkey is a big country.",
+            "exampleTr": "Türkiye büyük bir ülke."
+          },
+          {
+            "en": "city",
+            "tr": "şehir",
+            "emoji": "🏙️",
+            "example": "Erzurum is a cold city.",
+            "exampleTr": "Erzurum soğuk bir şehir."
+          },
+          {
+            "en": "from",
+            "tr": "-den, -dan",
+            "emoji": "📍",
+            "example": "Where are you from?",
+            "exampleTr": "Nerelisin?"
+          },
+          {
+            "en": "speak",
+            "tr": "konuşmak",
+            "emoji": "💬",
+            "example": "I speak two languages.",
+            "exampleTr": "İki dil konuşurum."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "Where are you from?",
+            "tr": "Nerelisin?"
+          },
+          {
+            "en": "I am from Turkey.",
+            "tr": "Ben Türkiye'denim."
+          },
+          {
+            "en": "She is from Germany.",
+            "tr": "O Almanya'dan."
+          },
+          {
+            "en": "We are Turkish.",
+            "tr": "Biz Türk'üz."
+          },
+          {
+            "en": "Erzurum is a beautiful city.",
+            "tr": "Erzurum güzel bir şehir."
+          },
+          {
+            "en": "I speak Turkish and English.",
+            "tr": "Türkçe ve İngilizce konuşurum."
+          },
+          {
+            "en": "Is he American?",
+            "tr": "O Amerikalı mı?"
+          },
+          {
+            "en": "Paris is in France.",
+            "tr": "Paris Fransa'dadır."
+          }
+        ]
+      },
+      "content": {
+        "keyPoints": [
+          "Nereli olduğu \"Where are you from?\" ile sorulur, \"I am from ...\" ile cevaplanır.",
+          "Ülke, milliyet ve dil adları İngilizcede her zaman büyük harfle başlar.",
+          "Milliyet bildirirken \"a\" kullanılmaz: I am Turkish.",
+          "Turkish hem \"Türk\" hem \"Türkçe\" anlamına gelir; ülke adı Turkey'dir."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"I speak english.\" yazımı doğrudur.",
+            "answer": false,
+            "explanation": "Dil adları büyük harfle yazılır: English."
+          },
+          {
+            "statement": "\"Turkish\" kelimesi hem Türk hem Türkçe anlamına gelir.",
+            "answer": true
+          },
+          {
+            "statement": "\"I am a Turkish.\" milliyet bildirmenin doğru yoludur.",
+            "answer": false,
+            "explanation": "Doğrusu \"I am Turkish.\""
+          },
+          {
+            "statement": "\"Where are you from?\" sorusu nereli olduğumuzu sorar.",
+            "answer": true
+          },
+          {
+            "statement": "Almanya'nın İngilizcesi \"German\"dır.",
+            "answer": false,
+            "explanation": "Ülke Germany, milliyet/dil German."
+          },
+          {
+            "statement": "\"She is from Japan.\" cümlesinde \"from\" kökeni belirtir.",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "My Family – Aile ve İyelik",
+      "examScope": "all",
+      "focus": "Aile üyeleri, iyelik sıfatları (my, your, his, her, our, their), iyelik 's, have got / has got",
+      "lang": {
+        "grammar": "## İyelik sıfatları\n- **my** benim · **your** senin/sizin · **his** onun (erkek) · **her** onun (kadın) · **its** onun (nesne)\n- **our** bizim · **their** onların\n`This is my mother.` → Bu benim annem. `Her name is Elif.` → Onun adı Elif.\nDikkat: Türkçede \"onun\" tektir ama İngilizcede erkek için **his**, kadın için **her** kullanılır.\n\n## İyelik 's\nBir kişiye ait olanı göstermek için isme **'s** eklenir:\n- `Ali's car` → Ali'nin arabası · `my sister's name` → kız kardeşimin adı\n\n## have got / has got (sahip olmak)\n- `I have got a brother.` (I've got) → Bir erkek kardeşim var.\n- `She has got two sons.` (she's got) → İki oğlu var. (he/she/it → **has**)\n- Soru: `Have you got a sister?` → `Yes, I have.` / `No, I haven't.`\nNot: Amerikan İngilizcesinde daha çok `I have a brother.` / `Do you have a sister?` kullanılır.\n\n## Çoğullar\n- child → **children** (çocuklar) · man → men · woman → women (düzensiz çoğullar)",
+        "vocab": [
+          {
+            "en": "family",
+            "tr": "aile",
+            "emoji": "👨‍👩‍👧‍👦",
+            "example": "I love my family.",
+            "exampleTr": "Ailemi seviyorum."
+          },
+          {
+            "en": "mother",
+            "tr": "anne",
+            "emoji": "🤱",
+            "example": "My mother is a nurse.",
+            "exampleTr": "Annem bir hemşire."
+          },
+          {
+            "en": "father",
+            "tr": "baba",
+            "emoji": "👨‍🍼",
+            "example": "His father is a farmer.",
+            "exampleTr": "Onun babası bir çiftçi."
+          },
+          {
+            "en": "sister",
+            "tr": "kız kardeş",
+            "emoji": "👧",
+            "example": "I have got a sister.",
+            "exampleTr": "Bir kız kardeşim var."
+          },
+          {
+            "en": "brother",
+            "tr": "erkek kardeş",
+            "emoji": "👦",
+            "example": "My brother is ten.",
+            "exampleTr": "Erkek kardeşim on yaşında."
+          },
+          {
+            "en": "son",
+            "tr": "oğul",
+            "emoji": "👶",
+            "example": "They have got a son.",
+            "exampleTr": "Onların bir oğlu var."
+          },
+          {
+            "en": "daughter",
+            "tr": "kız evlat",
+            "emoji": "👩‍👧",
+            "example": "Her daughter is a student.",
+            "exampleTr": "Onun kızı öğrenci."
+          },
+          {
+            "en": "wife",
+            "tr": "eş (kadın)",
+            "emoji": "👰",
+            "example": "His wife is a teacher.",
+            "exampleTr": "Onun eşi öğretmen."
+          },
+          {
+            "en": "husband",
+            "tr": "eş (erkek), koca",
+            "emoji": "🤵",
+            "example": "Her husband is an engineer.",
+            "exampleTr": "Onun eşi mühendis."
+          },
+          {
+            "en": "grandmother",
+            "tr": "büyükanne",
+            "emoji": "👵",
+            "example": "My grandmother lives in Kars.",
+            "exampleTr": "Büyükannem Kars'ta yaşıyor."
+          },
+          {
+            "en": "grandfather",
+            "tr": "büyükbaba",
+            "emoji": "👴",
+            "example": "My grandfather is eighty.",
+            "exampleTr": "Büyükbabam seksen yaşında."
+          },
+          {
+            "en": "children",
+            "tr": "çocuklar",
+            "emoji": "🧒",
+            "example": "They have got three children.",
+            "exampleTr": "Onların üç çocuğu var."
+          },
+          {
+            "en": "parents",
+            "tr": "ebeveynler, anne-baba",
+            "emoji": "👫",
+            "example": "My parents are at home.",
+            "exampleTr": "Annemle babam evde."
+          },
+          {
+            "en": "married",
+            "tr": "evli",
+            "emoji": "💍",
+            "example": "Are you married?",
+            "exampleTr": "Evli misin?"
+          }
+        ],
+        "sentences": [
+          {
+            "en": "This is my mother.",
+            "tr": "Bu benim annem."
+          },
+          {
+            "en": "Her name is Elif.",
+            "tr": "Onun adı Elif."
+          },
+          {
+            "en": "I have got a brother.",
+            "tr": "Bir erkek kardeşim var."
+          },
+          {
+            "en": "She has got two daughters.",
+            "tr": "Onun iki kızı var."
+          },
+          {
+            "en": "His father is a doctor.",
+            "tr": "Onun babası bir doktor."
+          },
+          {
+            "en": "Have you got a sister?",
+            "tr": "Kız kardeşin var mı?"
+          },
+          {
+            "en": "Our family is big.",
+            "tr": "Bizim ailemiz büyük."
+          },
+          {
+            "en": "My parents are married.",
+            "tr": "Annemle babam evli."
+          }
+        ]
+      },
+      "content": {
+        "keyPoints": [
+          "İyelik sıfatları: my, your, his, her, its, our, their.",
+          "Erkeğe ait için \"his\", kadına ait için \"her\" kullanılır.",
+          "Bir kişiye aitlik 's ile gösterilir: Ali's book.",
+          "he/she/it ile \"has got\", diğerleriyle \"have got\" kullanılır.",
+          "child kelimesinin çoğulu children'dır."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"She has got a brother.\" doğru bir cümledir.",
+            "answer": true
+          },
+          {
+            "statement": "Bir kadından bahsederken \"his name\" denir.",
+            "answer": false,
+            "explanation": "Kadın için \"her name\"."
+          },
+          {
+            "statement": "\"child\" kelimesinin çoğulu \"childs\"tır.",
+            "answer": false,
+            "explanation": "Düzensiz çoğul: children."
+          },
+          {
+            "statement": "\"Ali's car\" Ali'nin arabası demektir.",
+            "answer": true
+          },
+          {
+            "statement": "\"They has got a son.\" cümlesi doğrudur.",
+            "answer": false,
+            "explanation": "They ile \"have got\" kullanılır."
+          },
+          {
+            "statement": "\"our\" kelimesi \"bizim\" anlamına gelir.",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "This Is My Bag – Nesneler, This/That ve Çoğullar",
+      "examScope": "all",
+      "focus": "Günlük nesneler, a / an, this / that / these / those, çoğul yapma kuralları, What is this?",
+      "lang": {
+        "grammar": "## a / an\nTekil ve sayılabilen isimlerden önce \"bir\" anlamında:\n- Ünsüz **sesle** başlayan kelimeden önce **a**: `a book, a pen, a university` (university \"yu\" sesiyle başlar)\n- Ünlü **sesle** başlayan kelimeden önce **an**: `an apple, an umbrella, an hour` (hour'da h okunmaz)\n\n## this / that / these / those\n- **this** bu (yakın, tekil) · **that** şu/o (uzak, tekil)\n- **these** bunlar (yakın, çoğul) · **those** şunlar (uzak, çoğul)\n`This is my bag.` · `Those are your keys.`\n\n## Soru\n- `What is this?` → `It's a pen.` · `What are these?` → `They're keys.`\n\n## Çoğul yapma\n- Çoğu isme **-s**: book → books, key → keys\n- -s, -sh, -ch, -x ile bitenlere **-es**: bus → buses, watch → watches, box → boxes\n- Ünsüz + y → **-ies**: city → cities (ama key → keys, çünkü önünde ünlü var)\n- Düzensiz: man → men, woman → women, child → children, person → people",
+        "vocab": [
+          {
+            "en": "book",
+            "tr": "kitap",
+            "emoji": "📕",
+            "example": "This is my book.",
+            "exampleTr": "Bu benim kitabım."
+          },
+          {
+            "en": "pen",
+            "tr": "tükenmez kalem",
+            "emoji": "🖊️",
+            "example": "Is that your pen?",
+            "exampleTr": "Şu senin kalemin mi?"
+          },
+          {
+            "en": "pencil",
+            "tr": "kurşun kalem",
+            "emoji": "✏️",
+            "example": "I need a pencil.",
+            "exampleTr": "Bir kurşun kaleme ihtiyacım var."
+          },
+          {
+            "en": "bag",
+            "tr": "çanta",
+            "emoji": "🎒",
+            "example": "My bag is blue.",
+            "exampleTr": "Çantam mavi."
+          },
+          {
+            "en": "key",
+            "tr": "anahtar",
+            "emoji": "🔑",
+            "example": "These are my keys.",
+            "exampleTr": "Bunlar benim anahtarlarım."
+          },
+          {
+            "en": "computer",
+            "tr": "bilgisayar",
+            "emoji": "💻",
+            "example": "That is a new computer.",
+            "exampleTr": "Şu yeni bir bilgisayar."
+          },
+          {
+            "en": "table",
+            "tr": "masa",
+            "example": "The book is on the table.",
+            "exampleTr": "Kitap masanın üstünde."
+          },
+          {
+            "en": "chair",
+            "tr": "sandalye",
+            "emoji": "🪑",
+            "example": "Those chairs are old.",
+            "exampleTr": "Şu sandalyeler eski."
+          },
+          {
+            "en": "window",
+            "tr": "pencere",
+            "emoji": "🪟",
+            "example": "Open the window, please.",
+            "exampleTr": "Pencereyi aç lütfen."
+          },
+          {
+            "en": "door",
+            "tr": "kapı",
+            "emoji": "🚪",
+            "example": "Close the door.",
+            "exampleTr": "Kapıyı kapat."
+          },
+          {
+            "en": "umbrella",
+            "tr": "şemsiye",
+            "emoji": "☂️",
+            "example": "This is an umbrella.",
+            "exampleTr": "Bu bir şemsiye."
+          },
+          {
+            "en": "watch",
+            "tr": "kol saati",
+            "emoji": "⌚",
+            "example": "I have got two watches.",
+            "exampleTr": "İki saatim var."
+          },
+          {
+            "en": "this",
+            "tr": "bu",
+            "emoji": "👇",
+            "example": "What is this?",
+            "exampleTr": "Bu ne?"
+          },
+          {
+            "en": "those",
+            "tr": "şunlar",
+            "emoji": "↗️",
+            "example": "Those are books.",
+            "exampleTr": "Şunlar kitap."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "What is this?",
+            "tr": "Bu ne?"
+          },
+          {
+            "en": "This is my bag.",
+            "tr": "Bu benim çantam."
+          },
+          {
+            "en": "That is an umbrella.",
+            "tr": "Şu bir şemsiye."
+          },
+          {
+            "en": "These are my keys.",
+            "tr": "Bunlar benim anahtarlarım."
+          },
+          {
+            "en": "Those books are new.",
+            "tr": "Şu kitaplar yeni."
+          },
+          {
+            "en": "Is this your pen?",
+            "tr": "Bu senin kalemin mi?"
+          },
+          {
+            "en": "I have got a computer.",
+            "tr": "Bir bilgisayarım var."
+          },
+          {
+            "en": "Open the window, please.",
+            "tr": "Pencereyi aç lütfen."
+          }
+        ]
+      },
+      "content": {
+        "keyPoints": [
+          "\"a\" ünsüz sesle, \"an\" ünlü sesle başlayan kelimelerden önce gelir (an apple, a university).",
+          "this/these yakındakiler, that/those uzaktakiler için; these ve those çoğuldur.",
+          "Çoğul genelde -s ile yapılır; -s, -sh, -ch, -x ile bitenlere -es eklenir.",
+          "Ünsüz + y ile biten isimler -ies alır: city → cities.",
+          "Düzensiz çoğullar: men, women, children, people."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"an apple\" doğru bir kullanımdır.",
+            "answer": true
+          },
+          {
+            "statement": "\"an university\" doğru bir kullanımdır.",
+            "answer": false,
+            "explanation": "university \"yu\" sesiyle başlar: a university."
+          },
+          {
+            "statement": "\"These\" çoğul ve yakındaki nesneler için kullanılır.",
+            "answer": true
+          },
+          {
+            "statement": "\"box\" kelimesinin çoğulu \"boxs\"tur.",
+            "answer": false,
+            "explanation": "-x ile bittiği için boxes."
+          },
+          {
+            "statement": "\"city\" kelimesinin çoğulu \"cities\"tir.",
+            "answer": true
+          },
+          {
+            "statement": "\"That are my keys.\" doğru bir cümledir.",
+            "answer": false,
+            "explanation": "Çoğul için \"Those are my keys.\""
+          }
+        ]
+      }
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "Colours and Adjectives – Renkler ve Sıfatlar",
+      "examScope": "all",
+      "focus": "Renkler, sık kullanılan sıfatlar ve zıt anlamlıları, sıfatların yeri, very, What colour is it?",
+      "lang": {
+        "grammar": "## Sıfatların yeri\nİngilizcede sıfat **isimden önce** gelir ve **çoğul eki almaz**:\n- `a red car` (kırmızı bir araba) · `two big houses` (iki büyük ev) — \"bigs\" yanlış; yanlış\n- \"be\" fiilinden sonra da kullanılabilir: `The car is red.`\n\n## very\nSıfatı güçlendirir: `very cold` (çok soğuk), `very expensive` (çok pahalı)\n\n## Renk sorma\n- `What colour is your bag?` → Çantan ne renk? `It's black.`\n- Amerikan yazımı: **color**\n\n## Zıt anlamlılar\n- big ↔ small · new ↔ old · cheap ↔ expensive · hot ↔ cold · long ↔ short · beautiful ↔ ugly\nDikkat: **old** hem \"eski\" (nesne) hem \"yaşlı\" (insan) demektir; insan için zıttı **young**, nesne için **new**.",
+        "vocab": [
+          {
+            "en": "red",
+            "tr": "kırmızı",
+            "emoji": "🔴",
+            "example": "I have got a red car.",
+            "exampleTr": "Kırmızı bir arabam var."
+          },
+          {
+            "en": "blue",
+            "tr": "mavi",
+            "emoji": "🔵",
+            "example": "The sky is blue.",
+            "exampleTr": "Gökyüzü mavi."
+          },
+          {
+            "en": "green",
+            "tr": "yeşil",
+            "emoji": "🟢",
+            "example": "Green apples are sour.",
+            "exampleTr": "Yeşil elmalar ekşidir."
+          },
+          {
+            "en": "yellow",
+            "tr": "sarı",
+            "emoji": "🟡",
+            "example": "Bananas are yellow.",
+            "exampleTr": "Muzlar sarıdır."
+          },
+          {
+            "en": "black",
+            "tr": "siyah",
+            "emoji": "⚫",
+            "example": "My bag is black.",
+            "exampleTr": "Çantam siyah."
+          },
+          {
+            "en": "white",
+            "tr": "beyaz",
+            "emoji": "⚪",
+            "example": "Snow is white.",
+            "exampleTr": "Kar beyazdır."
+          },
+          {
+            "en": "big",
+            "tr": "büyük",
+            "emoji": "🐘",
+            "example": "It is a big house.",
+            "exampleTr": "Büyük bir ev."
+          },
+          {
+            "en": "small",
+            "tr": "küçük",
+            "emoji": "🐭",
+            "example": "My room is small.",
+            "exampleTr": "Odam küçük."
+          },
+          {
+            "en": "new",
+            "tr": "yeni",
+            "emoji": "✨",
+            "example": "This phone is new.",
+            "exampleTr": "Bu telefon yeni."
+          },
+          {
+            "en": "cheap",
+            "tr": "ucuz",
+            "emoji": "🪙",
+            "example": "These shoes are cheap.",
+            "exampleTr": "Bu ayakkabılar ucuz."
+          },
+          {
+            "en": "expensive",
+            "tr": "pahalı",
+            "emoji": "💎",
+            "example": "That watch is very expensive.",
+            "exampleTr": "Şu saat çok pahalı."
+          },
+          {
+            "en": "beautiful",
+            "tr": "güzel",
+            "emoji": "🌸",
+            "example": "What a beautiful day!",
+            "exampleTr": "Ne güzel bir gün!"
+          },
+          {
+            "en": "cold",
+            "tr": "soğuk",
+            "emoji": "🥶",
+            "example": "Erzurum is very cold in winter.",
+            "exampleTr": "Erzurum kışın çok soğuktur."
+          },
+          {
+            "en": "hot",
+            "tr": "sıcak",
+            "emoji": "🔥",
+            "example": "The tea is hot.",
+            "exampleTr": "Çay sıcak."
+          },
+          {
+            "en": "young",
+            "tr": "genç",
+            "emoji": "🧑",
+            "example": "My teacher is young.",
+            "exampleTr": "Öğretmenim genç."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "I have got a red car.",
+            "tr": "Kırmızı bir arabam var."
+          },
+          {
+            "en": "What colour is your bag?",
+            "tr": "Çantan ne renk?"
+          },
+          {
+            "en": "My bag is black.",
+            "tr": "Çantam siyah."
+          },
+          {
+            "en": "This is a big house.",
+            "tr": "Bu büyük bir ev."
+          },
+          {
+            "en": "The tea is very hot.",
+            "tr": "Çay çok sıcak."
+          },
+          {
+            "en": "That watch is expensive.",
+            "tr": "Şu saat pahalı."
+          },
+          {
+            "en": "Erzurum is very cold.",
+            "tr": "Erzurum çok soğuk."
+          },
+          {
+            "en": "They are young and happy.",
+            "tr": "Onlar genç ve mutlu."
+          }
+        ]
+      },
+      "content": {
+        "keyPoints": [
+          "Sıfat isimden önce gelir: a red car (a car red değil).",
+          "Sıfatlar çoğul eki almaz: two big houses.",
+          "\"very\" sıfatı güçlendirir: very cold.",
+          "\"old\" insan için \"yaşlı\" (zıttı young), nesne için \"eski\" (zıttı new) demektir."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"a car red\" doğru bir söz dizimidir.",
+            "answer": false,
+            "explanation": "Sıfat isimden önce gelir: a red car."
+          },
+          {
+            "statement": "\"two bigs houses\" doğrudur.",
+            "answer": false,
+            "explanation": "Sıfatlar çoğul eki almaz: two big houses."
+          },
+          {
+            "statement": "\"expensive\" kelimesinin zıt anlamlısı \"cheap\"tir.",
+            "answer": true
+          },
+          {
+            "statement": "\"What colour is it?\" ile renk sorulur.",
+            "answer": true
+          },
+          {
+            "statement": "Bir insan için \"yaşlı\"nın zıttı \"new\"dur.",
+            "answer": false,
+            "explanation": "İnsan için young; new nesneler için kullanılır."
+          },
+          {
+            "statement": "\"very cold\" çok soğuk anlamına gelir.",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "My House – Ev, There Is / There Are ve Yer Edatları",
+      "examScope": "final",
+      "focus": "Evin bölümleri ve eşyalar, there is / there are (olumlu, olumsuz, soru), some / any, yer edatları (in, on, under, next to, between, behind, in front of)",
+      "lang": {
+        "grammar": "## There is / There are\n\"... var\" demek için kullanılır.\n- Tekil: `There is a sofa in the living room.` (There's) → Oturma odasında bir kanepe var.\n- Çoğul: `There are two bedrooms.` → İki yatak odası var.\n- Olumsuz: `There isn't a garden.` · `There aren't any chairs.`\n- Soru: `Is there a lamp?` → `Yes, there is.` / `No, there isn't.` · `Are there any windows?`\n\n## some / any\n- Olumlu çoğul cümlede **some**: `There are some books on the table.`\n- Olumsuz ve soru cümlelerinde **any**: `Are there any eggs?` · `There aren't any eggs.`\n\n## Yer edatları\n- **in** içinde: `in the kitchen`\n- **on** üstünde: `on the table`\n- **under** altında: `under the bed`\n- **next to** yanında: `next to the door`\n- **between** arasında: `between the sofa and the window`\n- **behind** arkasında · **in front of** önünde\n\n## Nerede?\n- `Where is the cat?` → `It's under the table.`",
+        "vocab": [
+          {
+            "en": "house",
+            "tr": "ev",
+            "emoji": "🏠",
+            "example": "Our house is small.",
+            "exampleTr": "Evimiz küçük."
+          },
+          {
+            "en": "room",
+            "tr": "oda",
+            "example": "There are four rooms.",
+            "exampleTr": "Dört oda var."
+          },
+          {
+            "en": "kitchen",
+            "tr": "mutfak",
+            "emoji": "🍽️",
+            "example": "Mom is in the kitchen.",
+            "exampleTr": "Annem mutfakta."
+          },
+          {
+            "en": "bedroom",
+            "tr": "yatak odası",
+            "emoji": "🛏️",
+            "example": "My bedroom is upstairs.",
+            "exampleTr": "Yatak odam üst katta."
+          },
+          {
+            "en": "bathroom",
+            "tr": "banyo",
+            "emoji": "🛁",
+            "example": "Where is the bathroom?",
+            "exampleTr": "Banyo nerede?"
+          },
+          {
+            "en": "living room",
+            "tr": "oturma odası",
+            "emoji": "🛋️",
+            "example": "The TV is in the living room.",
+            "exampleTr": "Televizyon oturma odasında."
+          },
+          {
+            "en": "garden",
+            "tr": "bahçe",
+            "emoji": "🌳",
+            "example": "There is a garden behind the house.",
+            "exampleTr": "Evin arkasında bir bahçe var."
+          },
+          {
+            "en": "bed",
+            "tr": "yatak",
+            "emoji": "🛌",
+            "example": "The cat is under the bed.",
+            "exampleTr": "Kedi yatağın altında."
+          },
+          {
+            "en": "lamp",
+            "tr": "lamba",
+            "emoji": "💡",
+            "example": "Is there a lamp on the table?",
+            "exampleTr": "Masanın üstünde lamba var mı?"
+          },
+          {
+            "en": "in",
+            "tr": "içinde",
+            "emoji": "📥",
+            "example": "The keys are in my bag.",
+            "exampleTr": "Anahtarlar çantamın içinde."
+          },
+          {
+            "en": "on",
+            "tr": "üstünde",
+            "emoji": "⬆️",
+            "example": "The phone is on the sofa.",
+            "exampleTr": "Telefon kanepenin üstünde."
+          },
+          {
+            "en": "under",
+            "tr": "altında",
+            "emoji": "⬇️",
+            "example": "The shoes are under the chair.",
+            "exampleTr": "Ayakkabılar sandalyenin altında."
+          },
+          {
+            "en": "next to",
+            "tr": "yanında",
+            "emoji": "↔️",
+            "example": "The bank is next to the school.",
+            "exampleTr": "Banka okulun yanında."
+          },
+          {
+            "en": "behind",
+            "tr": "arkasında",
+            "emoji": "🔙",
+            "example": "The car is behind the house.",
+            "exampleTr": "Araba evin arkasında."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "There is a garden behind the house.",
+            "tr": "Evin arkasında bir bahçe var."
+          },
+          {
+            "en": "There are two bedrooms.",
+            "tr": "İki yatak odası var."
+          },
+          {
+            "en": "Is there a lamp in the room?",
+            "tr": "Odada lamba var mı?"
+          },
+          {
+            "en": "The cat is under the bed.",
+            "tr": "Kedi yatağın altında."
+          },
+          {
+            "en": "The book is on the table.",
+            "tr": "Kitap masanın üstünde."
+          },
+          {
+            "en": "Mom is in the kitchen.",
+            "tr": "Annem mutfakta."
+          },
+          {
+            "en": "There are not any chairs.",
+            "tr": "Hiç sandalye yok."
+          },
+          {
+            "en": "Where is the bathroom?",
+            "tr": "Banyo nerede?"
+          }
+        ]
+      },
+      "content": {
+        "keyPoints": [
+          "Tekil için \"There is\", çoğul için \"There are\" kullanılır.",
+          "Soru: Is there ...? / Are there ...?; olumsuz: There isn't / There aren't.",
+          "Olumlu çoğul cümlede \"some\", olumsuz ve soruda \"any\".",
+          "in (içinde), on (üstünde), under (altında), next to (yanında), behind (arkasında)."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"There are a sofa in the room.\" doğrudur.",
+            "answer": false,
+            "explanation": "Tekil için \"There is a sofa\"."
+          },
+          {
+            "statement": "\"Are there any eggs?\" doğru bir sorudur.",
+            "answer": true
+          },
+          {
+            "statement": "Olumsuz cümlelerde genellikle \"some\" kullanılır.",
+            "answer": false,
+            "explanation": "Olumsuz ve soruda \"any\"."
+          },
+          {
+            "statement": "\"under the table\" masanın altında demektir.",
+            "answer": true
+          },
+          {
+            "statement": "\"next to\" arasında anlamına gelir.",
+            "answer": false,
+            "explanation": "\"yanında\" demektir; arasında = between."
+          },
+          {
+            "statement": "\"There's\" ifadesi \"There is\" kısaltmasıdır.",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Daily Routines – Geniş Zaman (Present Simple)",
+      "examScope": "final",
+      "focus": "Günlük işler, present simple olumlu/olumsuz/soru, he/she/it ile -s takısı, do/does, sıklık zarfları (always, usually, sometimes, never)",
+      "lang": {
+        "grammar": "## Present Simple (geniş zaman)\nAlışkanlıklar, rutinler ve genel gerçekler için: \"her gün işe giderim\", \"su 100 derecede kaynar\".\n- `I / You / We / They work.`\n- `He / She / It works.` → he/she/it ile fiile **-s** eklenir.\n- -s, -sh, -ch, -o ile bitenlere **-es**: go → goes, watch → watches · ünsüz + y → **-ies**: study → studies · have → **has**\n\n## Olumsuz: don't / doesn't\n- `I don't drink coffee.` · `She doesn't drink coffee.` (doesn't'tan sonra fiil **-s almaz**: \"doesn't drinks\" yanlış;)\n\n## Soru: Do / Does\n- `Do you work on Saturdays?` → `Yes, I do.` / `No, I don't.`\n- `Does he live in Erzurum?` → `Yes, he does.`\n- Soru kelimesiyle: `What time do you get up?`\n\n## Sıklık zarfları\n**always** (her zaman) · **usually** (genellikle) · **often** (sık sık) · **sometimes** (bazen) · **never** (asla)\n- Asıl fiilden **önce**, \"be\" fiilinden **sonra** gelir: `I always get up early.` · `She is never late.`",
+        "vocab": [
+          {
+            "en": "get up",
+            "tr": "kalkmak",
+            "emoji": "⏰",
+            "example": "I get up at seven.",
+            "exampleTr": "Yedide kalkarım."
+          },
+          {
+            "en": "have breakfast",
+            "tr": "kahvaltı yapmak",
+            "emoji": "🍳",
+            "example": "We have breakfast together.",
+            "exampleTr": "Birlikte kahvaltı yaparız."
+          },
+          {
+            "en": "go",
+            "tr": "gitmek",
+            "emoji": "🚶",
+            "example": "She goes to work by bus.",
+            "exampleTr": "İşe otobüsle gider."
+          },
+          {
+            "en": "work",
+            "tr": "çalışmak",
+            "emoji": "💼",
+            "example": "My father works in a factory.",
+            "exampleTr": "Babam bir fabrikada çalışır."
+          },
+          {
+            "en": "study",
+            "tr": "ders çalışmak",
+            "emoji": "📚",
+            "example": "He studies every evening.",
+            "exampleTr": "O her akşam ders çalışır."
+          },
+          {
+            "en": "watch TV",
+            "tr": "televizyon izlemek",
+            "emoji": "📺",
+            "example": "They watch TV after dinner.",
+            "exampleTr": "Akşam yemeğinden sonra televizyon izlerler."
+          },
+          {
+            "en": "read",
+            "tr": "okumak",
+            "emoji": "📖",
+            "example": "I read before bed.",
+            "exampleTr": "Yatmadan önce okurum."
+          },
+          {
+            "en": "sleep",
+            "tr": "uyumak",
+            "emoji": "😴",
+            "example": "Babies sleep a lot.",
+            "exampleTr": "Bebekler çok uyur."
+          },
+          {
+            "en": "live",
+            "tr": "yaşamak, oturmak",
+            "emoji": "🏡",
+            "example": "Do you live in Ankara?",
+            "exampleTr": "Ankara'da mı yaşıyorsun?"
+          },
+          {
+            "en": "drink",
+            "tr": "içmek",
+            "emoji": "🥤",
+            "example": "She doesn't drink coffee.",
+            "exampleTr": "O kahve içmez."
+          },
+          {
+            "en": "always",
+            "tr": "her zaman",
+            "emoji": "♾️",
+            "example": "I always walk to school.",
+            "exampleTr": "Okula her zaman yürürüm."
+          },
+          {
+            "en": "usually",
+            "tr": "genellikle",
+            "emoji": "🔁",
+            "example": "We usually eat at home.",
+            "exampleTr": "Genellikle evde yeriz."
+          },
+          {
+            "en": "sometimes",
+            "tr": "bazen",
+            "emoji": "🎲",
+            "example": "He sometimes cooks.",
+            "exampleTr": "O bazen yemek yapar."
+          },
+          {
+            "en": "never",
+            "tr": "asla, hiç",
+            "emoji": "🚫",
+            "example": "She is never late.",
+            "exampleTr": "O asla geç kalmaz."
+          },
+          {
+            "en": "every day",
+            "tr": "her gün",
+            "emoji": "📅",
+            "example": "I study English every day.",
+            "exampleTr": "Her gün İngilizce çalışırım."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "I get up at seven every day.",
+            "tr": "Her gün yedide kalkarım."
+          },
+          {
+            "en": "She goes to work by bus.",
+            "tr": "O işe otobüsle gider."
+          },
+          {
+            "en": "He does not drink coffee.",
+            "tr": "O kahve içmez."
+          },
+          {
+            "en": "Do you live in Erzurum?",
+            "tr": "Erzurum'da mı yaşıyorsun?"
+          },
+          {
+            "en": "We usually have breakfast at home.",
+            "tr": "Genellikle evde kahvaltı yaparız."
+          },
+          {
+            "en": "My mother always reads books.",
+            "tr": "Annem her zaman kitap okur."
+          },
+          {
+            "en": "They never watch TV.",
+            "tr": "Onlar asla televizyon izlemez."
+          },
+          {
+            "en": "Does she study every evening?",
+            "tr": "O her akşam ders çalışır mı?"
+          }
+        ]
+      },
+      "content": {
+        "keyPoints": [
+          "Geniş zaman alışkanlık ve rutinler için kullanılır.",
+          "he/she/it ile fiil -s alır: she works, he goes, it has.",
+          "Olumsuz: don't / doesn't + yalın fiil; soru: Do / Does + özne + yalın fiil.",
+          "\"doesn't\" ve \"does\" ile kullanılan fiil -s almaz: Does she work?",
+          "Sıklık zarfları asıl fiilden önce, \"be\" fiilinden sonra gelir."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"She work in a bank.\" doğru bir cümledir.",
+            "answer": false,
+            "explanation": "he/she/it ile -s: She works."
+          },
+          {
+            "statement": "\"Does he lives here?\" doğru bir sorudur.",
+            "answer": false,
+            "explanation": "Does ile fiil yalın kalır: Does he live here?"
+          },
+          {
+            "statement": "\"I always get up early.\" cümlesinde zarfın yeri doğrudur.",
+            "answer": true
+          },
+          {
+            "statement": "\"go\" fiili he/she/it ile \"goes\" olur.",
+            "answer": true
+          },
+          {
+            "statement": "\"She is never late.\" cümlesinde \"never\" be fiilinden sonra gelmiştir.",
+            "answer": true
+          },
+          {
+            "statement": "\"study\" fiili he ile \"studys\" olur.",
+            "answer": false,
+            "explanation": "Ünsüz + y → studies."
+          }
+        ]
+      }
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Time and Days – Saat, Günler ve Zaman İfadeleri",
+      "examScope": "final",
+      "focus": "Saat sorma ve söyleme (o'clock, half past, quarter past/to), haftanın günleri, günün bölümleri, zaman edatları (at, on, in)",
+      "lang": {
+        "grammar": "## Saat\n- `What time is it?` → Saat kaç?\n- `It's seven o'clock.` → Saat yedi (tam).\n- `It's half past seven.` → Yedi buçuk (7:30).\n- `It's quarter past seven.` → Yediyi çeyrek geçiyor (7:15).\n- `It's quarter to eight.` → Sekize çeyrek var (7:45).\n- Dijital söyleyiş de yaygındır: 7:20 → \"seven twenty\".\n- **a.m.** öğleden önce, **p.m.** öğleden sonra: `9 p.m.` = akşam 9.\n\n## Haftanın günleri (büyük harfle!)\nMonday (Pazartesi), Tuesday (Salı), Wednesday (Çarşamba), Thursday (Perşembe), Friday (Cuma), Saturday (Cumartesi), Sunday (Pazar)\n\n## Zaman edatları: at / on / in\n- **at** + saat: `at 8 o'clock`, `at night`, `at the weekend` (İngiliz kullanımı)\n- **on** + gün/tarih: `on Monday`, `on 29 October`\n- **in** + ay, yıl, mevsim, günün bölümleri: `in May`, `in 2025`, `in winter`, `in the morning`",
+        "vocab": [
+          {
+            "en": "Monday",
+            "tr": "Pazartesi",
+            "example": "I have English on Monday.",
+            "exampleTr": "Pazartesi İngilizce dersim var."
+          },
+          {
+            "en": "Tuesday",
+            "tr": "Salı"
+          },
+          {
+            "en": "Wednesday",
+            "tr": "Çarşamba"
+          },
+          {
+            "en": "Thursday",
+            "tr": "Perşembe"
+          },
+          {
+            "en": "Friday",
+            "tr": "Cuma"
+          },
+          {
+            "en": "Saturday",
+            "tr": "Cumartesi"
+          },
+          {
+            "en": "Sunday",
+            "tr": "Pazar",
+            "example": "We relax on Sunday.",
+            "exampleTr": "Pazar günü dinleniriz."
+          },
+          {
+            "en": "weekend",
+            "tr": "hafta sonu",
+            "emoji": "🏖️",
+            "example": "What do you do at the weekend?",
+            "exampleTr": "Hafta sonu ne yaparsın?"
+          },
+          {
+            "en": "morning",
+            "tr": "sabah",
+            "emoji": "🌄",
+            "example": "I study in the morning.",
+            "exampleTr": "Sabahları ders çalışırım."
+          },
+          {
+            "en": "afternoon",
+            "tr": "öğleden sonra",
+            "emoji": "🌤️",
+            "example": "The shop opens in the afternoon.",
+            "exampleTr": "Dükkan öğleden sonra açılır."
+          },
+          {
+            "en": "night",
+            "tr": "gece",
+            "emoji": "🌃",
+            "example": "I sleep at night.",
+            "exampleTr": "Geceleri uyurum."
+          },
+          {
+            "en": "o'clock",
+            "tr": "saat (tam)",
+            "emoji": "🕗",
+            "example": "It's eight o'clock.",
+            "exampleTr": "Saat sekiz."
+          },
+          {
+            "en": "half past",
+            "tr": "buçuk",
+            "emoji": "🕢",
+            "example": "It's half past seven.",
+            "exampleTr": "Saat yedi buçuk."
+          },
+          {
+            "en": "quarter",
+            "tr": "çeyrek",
+            "emoji": "🕒",
+            "example": "It's quarter past three.",
+            "exampleTr": "Saat üçü çeyrek geçiyor."
+          },
+          {
+            "en": "today",
+            "tr": "bugün",
+            "emoji": "📆",
+            "example": "Today is Friday.",
+            "exampleTr": "Bugün Cuma."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "What time is it?",
+            "tr": "Saat kaç?"
+          },
+          {
+            "en": "It's half past seven.",
+            "tr": "Saat yedi buçuk."
+          },
+          {
+            "en": "I have English on Monday.",
+            "tr": "Pazartesi İngilizce dersim var."
+          },
+          {
+            "en": "The exam is at ten o'clock.",
+            "tr": "Sınav saat onda."
+          },
+          {
+            "en": "We study in the morning.",
+            "tr": "Sabahları ders çalışırız."
+          },
+          {
+            "en": "Today is Friday.",
+            "tr": "Bugün Cuma."
+          },
+          {
+            "en": "What do you do at the weekend?",
+            "tr": "Hafta sonu ne yaparsın?"
+          },
+          {
+            "en": "My birthday is in May.",
+            "tr": "Doğum günüm Mayıs'ta."
+          }
+        ]
+      },
+      "content": {
+        "keyPoints": [
+          "Saat \"What time is it?\" ile sorulur; tam saatler \"o'clock\" ile söylenir.",
+          "half past = buçuk, quarter past = çeyrek geçiyor, quarter to = çeyrek var.",
+          "Gün adları İngilizcede büyük harfle yazılır.",
+          "at + saat, on + gün/tarih, in + ay/yıl/mevsim/günün bölümü."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"half past six\" 6:30 demektir.",
+            "answer": true
+          },
+          {
+            "statement": "\"quarter to nine\" 9:15 demektir.",
+            "answer": false,
+            "explanation": "8:45 demektir; 9:15 = quarter past nine."
+          },
+          {
+            "statement": "\"on Monday\" doğru bir kullanımdır.",
+            "answer": true
+          },
+          {
+            "statement": "\"in 8 o'clock\" doğru bir kullanımdır.",
+            "answer": false,
+            "explanation": "Saatlerle \"at\" kullanılır."
+          },
+          {
+            "statement": "İngilizcede gün adları küçük harfle başlar.",
+            "answer": false,
+            "explanation": "Büyük harfle başlar: Monday."
+          },
+          {
+            "statement": "\"in the morning\" sabahleyin anlamına gelir.",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Food and Drink – Yiyecek, İçecek ve Like",
+      "examScope": "final",
+      "focus": "Yiyecek ve içecekler, sayılabilen / sayılamayan isimler, like / love / hate + isim/-ing, would like, some / any, How much / How many, restoranda sipariş",
+      "lang": {
+        "grammar": "## Sayılabilen / sayılamayan isimler\n- **Sayılabilen**: an apple, two eggs → çoğul olur, a/an alır.\n- **Sayılamayan**: water, milk, bread, rice, cheese → çoğul olmaz, a/an almaz. Miktar için: `a glass of water`, `a cup of tea`, `a piece of cake`, `a kilo of rice`.\n- `How many apples?` (sayılabilen) · `How much milk?` (sayılamayan)\n\n## like / love / hate\n- `I like tea.` · `She loves chocolate.` · `They don't like fish.`\n- Eylem için **-ing**: `I like cooking.` (yemek yapmayı severim)\n\n## would like (kibar istek)\n- `I'd like a cup of coffee, please.` → Bir fincan kahve rica ediyorum.\n- `Would you like some tea?` → Biraz çay ister misiniz? → `Yes, please.` / `No, thank you.`\nDikkat: \"I like coffee\" genel olarak sevmeyi, \"I'd like a coffee\" şu an istemeyi anlatır.\n\n## hungry / thirsty\n- `I'm hungry.` (açım) · `I'm thirsty.` (susadım) — \"be\" ile kullanılır.",
+        "vocab": [
+          {
+            "en": "bread",
+            "tr": "ekmek",
+            "emoji": "🍞",
+            "example": "We eat bread every day.",
+            "exampleTr": "Her gün ekmek yeriz."
+          },
+          {
+            "en": "cheese",
+            "tr": "peynir",
+            "emoji": "🧀",
+            "example": "I like white cheese.",
+            "exampleTr": "Beyaz peynir severim."
+          },
+          {
+            "en": "egg",
+            "tr": "yumurta",
+            "emoji": "🥚",
+            "example": "There are six eggs.",
+            "exampleTr": "Altı yumurta var."
+          },
+          {
+            "en": "water",
+            "tr": "su",
+            "emoji": "💧",
+            "example": "A glass of water, please.",
+            "exampleTr": "Bir bardak su lütfen."
+          },
+          {
+            "en": "tea",
+            "tr": "çay",
+            "emoji": "🍵",
+            "example": "Turkish people love tea.",
+            "exampleTr": "Türkler çayı çok sever."
+          },
+          {
+            "en": "coffee",
+            "tr": "kahve",
+            "emoji": "☕",
+            "example": "I'd like a coffee, please.",
+            "exampleTr": "Bir kahve rica ediyorum."
+          },
+          {
+            "en": "milk",
+            "tr": "süt",
+            "emoji": "🥛",
+            "example": "How much milk do we need?",
+            "exampleTr": "Ne kadar süte ihtiyacımız var?"
+          },
+          {
+            "en": "apple",
+            "tr": "elma",
+            "emoji": "🍎",
+            "example": "An apple a day keeps the doctor away.",
+            "exampleTr": "Günde bir elma doktoru uzak tutar."
+          },
+          {
+            "en": "rice",
+            "tr": "pirinç, pilav",
+            "emoji": "🍚",
+            "example": "She is cooking rice.",
+            "exampleTr": "O pilav pişiriyor."
+          },
+          {
+            "en": "chicken",
+            "tr": "tavuk",
+            "emoji": "🍗",
+            "example": "I like chicken.",
+            "exampleTr": "Tavuk severim."
+          },
+          {
+            "en": "fish",
+            "tr": "balık",
+            "emoji": "🐟",
+            "example": "They don't like fish.",
+            "exampleTr": "Onlar balık sevmez."
+          },
+          {
+            "en": "soup",
+            "tr": "çorba",
+            "emoji": "🍲",
+            "example": "The soup is hot.",
+            "exampleTr": "Çorba sıcak."
+          },
+          {
+            "en": "hungry",
+            "tr": "aç",
+            "emoji": "😋",
+            "example": "I'm very hungry.",
+            "exampleTr": "Çok açım."
+          },
+          {
+            "en": "thirsty",
+            "tr": "susamış",
+            "emoji": "🥵",
+            "example": "Are you thirsty?",
+            "exampleTr": "Susadın mı?"
+          },
+          {
+            "en": "like",
+            "tr": "sevmek, hoşlanmak",
+            "emoji": "❤️",
+            "example": "Do you like tea?",
+            "exampleTr": "Çay sever misin?"
+          }
+        ],
+        "sentences": [
+          {
+            "en": "I like tea and cheese.",
+            "tr": "Çay ve peynir severim."
+          },
+          {
+            "en": "She does not like fish.",
+            "tr": "O balık sevmez."
+          },
+          {
+            "en": "I'd like a glass of water, please.",
+            "tr": "Bir bardak su rica ediyorum."
+          },
+          {
+            "en": "Would you like some coffee?",
+            "tr": "Biraz kahve ister misin?"
+          },
+          {
+            "en": "How many eggs are there?",
+            "tr": "Kaç yumurta var?"
+          },
+          {
+            "en": "How much milk do we need?",
+            "tr": "Ne kadar süte ihtiyacımız var?"
+          },
+          {
+            "en": "I am hungry and thirsty.",
+            "tr": "Açım ve susadım."
+          },
+          {
+            "en": "We love cooking chicken soup.",
+            "tr": "Tavuk çorbası yapmayı severiz."
+          }
+        ]
+      },
+      "content": {
+        "keyPoints": [
+          "Sayılamayan isimler (water, milk, bread) çoğul olmaz ve a/an almaz; a glass of water gibi ölçülerle sayılır.",
+          "How many sayılabilen, How much sayılamayan isimlerle kullanılır.",
+          "like/love/hate sonrasında eylem -ing alır: I like cooking.",
+          "\"I'd like\" (would like) kibar istek bildirir; \"I like\" genel sevmeyi.",
+          "Açlık ve susuzluk \"be\" ile söylenir: I'm hungry."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"a water\" doğru bir kullanımdır.",
+            "answer": false,
+            "explanation": "Sayılamayan isim: a glass of water."
+          },
+          {
+            "statement": "\"How many apples?\" doğru bir sorudur.",
+            "answer": true
+          },
+          {
+            "statement": "\"How much eggs?\" doğru bir sorudur.",
+            "answer": false,
+            "explanation": "Sayılabilen: How many eggs?"
+          },
+          {
+            "statement": "\"I'd like a tea, please.\" kibar bir istek cümlesidir.",
+            "answer": true
+          },
+          {
+            "statement": "\"I have hungry.\" açım demenin doğru yoludur.",
+            "answer": false,
+            "explanation": "Doğrusu \"I am hungry.\""
+          },
+          {
+            "statement": "\"I like cooking.\" cümlesinde like'tan sonra fiil -ing almıştır.",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "I Can Swim – Yetenekler: Can / Can't",
+      "examScope": "final",
+      "focus": "can / can't ile yetenek ve izin, soru ve kısa cevaplar, well / very well / at all, spor ve hobi fiilleri, play / go / do",
+      "lang": {
+        "grammar": "## can / can't\nYetenek (\"-ebilmek\") ve izin bildirir. **Tüm şahıslarda aynıdır**, -s almaz; ardından **yalın fiil** gelir.\n- `I can swim.` · `She can speak English.` (\"cans\" yanlış; / \"can speaks\" yanlış; yanlış)\n- Olumsuz: `He can't (cannot) drive.`\n- Soru: `Can you cook?` → `Yes, I can.` / `No, I can't.`\n- İzin: `Can I open the window?` → Pencereyi açabilir miyim?\n\n## Ne kadar iyi?\n- `I can swim very well.` (çok iyi) · `I can't sing at all.` (hiç)\n\n## play / go / do\n- **play** + top oyunları ve müzik aletleri: `play football`, `play the guitar`\n- **go** + -ing etkinlikleri: `go swimming`, `go skiing` (Palandöken!)\n- **do** + bazı sporlar: `do yoga`, `do karate`",
+        "vocab": [
+          {
+            "en": "can",
+            "tr": "-ebilmek",
+            "emoji": "💪",
+            "example": "I can swim.",
+            "exampleTr": "Yüzebilirim."
+          },
+          {
+            "en": "can't",
+            "tr": "-emez",
+            "emoji": "🙅",
+            "alt": [
+              "cannot"
+            ],
+            "example": "He can't drive.",
+            "exampleTr": "O araba kullanamaz."
+          },
+          {
+            "en": "swim",
+            "tr": "yüzmek",
+            "emoji": "🏊",
+            "example": "Can you swim?",
+            "exampleTr": "Yüzebilir misin?"
+          },
+          {
+            "en": "drive",
+            "tr": "araba sürmek",
+            "emoji": "🚗",
+            "example": "My sister can drive.",
+            "exampleTr": "Kız kardeşim araba sürebilir."
+          },
+          {
+            "en": "cook",
+            "tr": "yemek yapmak",
+            "emoji": "👩‍🍳",
+            "example": "He can cook very well.",
+            "exampleTr": "O çok iyi yemek yapabilir."
+          },
+          {
+            "en": "sing",
+            "tr": "şarkı söylemek",
+            "emoji": "🎤",
+            "example": "I can't sing at all.",
+            "exampleTr": "Hiç şarkı söyleyemem."
+          },
+          {
+            "en": "dance",
+            "tr": "dans etmek",
+            "emoji": "💃",
+            "example": "Can she dance?",
+            "exampleTr": "O dans edebilir mi?"
+          },
+          {
+            "en": "ski",
+            "tr": "kayak yapmak",
+            "emoji": "⛷️",
+            "example": "We go skiing in Palandöken.",
+            "exampleTr": "Palandöken'de kayak yaparız."
+          },
+          {
+            "en": "ride a bike",
+            "tr": "bisiklete binmek",
+            "emoji": "🚲",
+            "example": "Children can ride a bike.",
+            "exampleTr": "Çocuklar bisiklete binebilir."
+          },
+          {
+            "en": "play",
+            "tr": "oynamak, çalmak",
+            "emoji": "⚽",
+            "example": "They play football on Sundays.",
+            "exampleTr": "Pazar günleri futbol oynarlar."
+          },
+          {
+            "en": "guitar",
+            "tr": "gitar",
+            "emoji": "🎸",
+            "example": "Can you play the guitar?",
+            "exampleTr": "Gitar çalabilir misin?"
+          },
+          {
+            "en": "draw",
+            "tr": "resim çizmek",
+            "emoji": "🎨",
+            "example": "She can draw very well.",
+            "exampleTr": "O çok iyi resim çizebilir."
+          },
+          {
+            "en": "well",
+            "tr": "iyi (zarf)",
+            "emoji": "🌟",
+            "example": "He speaks English well.",
+            "exampleTr": "İngilizceyi iyi konuşur."
+          },
+          {
+            "en": "help",
+            "tr": "yardım etmek",
+            "emoji": "🤝",
+            "example": "Can you help me?",
+            "exampleTr": "Bana yardım edebilir misin?"
+          }
+        ],
+        "sentences": [
+          {
+            "en": "I can swim very well.",
+            "tr": "Çok iyi yüzebilirim."
+          },
+          {
+            "en": "He cannot drive a car.",
+            "tr": "O araba kullanamaz."
+          },
+          {
+            "en": "Can you play the guitar?",
+            "tr": "Gitar çalabilir misin?"
+          },
+          {
+            "en": "She can speak English and German.",
+            "tr": "O İngilizce ve Almanca konuşabilir."
+          },
+          {
+            "en": "Can I open the window?",
+            "tr": "Pencereyi açabilir miyim?"
+          },
+          {
+            "en": "We go skiing in winter.",
+            "tr": "Kışın kayağa gideriz."
+          },
+          {
+            "en": "Can you help me, please?",
+            "tr": "Bana yardım edebilir misin lütfen?"
+          },
+          {
+            "en": "They play football on Sundays.",
+            "tr": "Pazar günleri futbol oynarlar."
+          }
+        ]
+      },
+      "content": {
+        "keyPoints": [
+          "can tüm şahıslarda aynıdır ve -s almaz: she can.",
+          "can'dan sonra yalın fiil gelir: can swim (can to swim / can swims değil).",
+          "Olumsuz: can't / cannot; soru: Can you ...? → Yes, I can. / No, I can't.",
+          "can izin istemek için de kullanılır: Can I go out?",
+          "play + oyun/çalgı, go + -ing etkinlik, do + bazı sporlar."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"She cans swim.\" doğru bir cümledir.",
+            "answer": false,
+            "explanation": "can -s almaz: She can swim."
+          },
+          {
+            "statement": "\"He can speaks English.\" doğrudur.",
+            "answer": false,
+            "explanation": "can'dan sonra yalın fiil: can speak."
+          },
+          {
+            "statement": "\"Can I open the window?\" izin istemektir.",
+            "answer": true
+          },
+          {
+            "statement": "\"cannot\" kelimesi bitişik yazılır.",
+            "answer": true
+          },
+          {
+            "statement": "\"I play swimming.\" doğru bir ifadedir.",
+            "answer": false,
+            "explanation": "-ing etkinlikler \"go\" ile: go swimming."
+          },
+          {
+            "statement": "\"Can you cook?\" sorusuna \"Yes, I can.\" denir.",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "What Are You Doing? – Şimdiki Zaman (Present Continuous)",
+      "examScope": "final",
+      "focus": "Present continuous yapısı (am/is/are + -ing), olumsuz ve soru, -ing yazım kuralları, now / at the moment, present simple ile karşılaştırma",
+      "lang": {
+        "grammar": "## Present Continuous (şimdiki zaman)\nŞu anda olan eylemler için: \"şu an ders çalışıyorum\".\n**am / is / are + fiil-ing**\n- `I am studying now.` (I'm studying)\n- `She is cooking.` · `They are watching TV.`\n- Olumsuz: `He isn't sleeping.` · `We aren't working.`\n- Soru: `Are you listening?` → `Yes, I am.` · `What are you doing?` → Ne yapıyorsun?\n\n## -ing yazım kuralları\n- Çoğu fiile -ing: read → reading\n- Sondaki -e düşer: write → writing, come → coming\n- Tek heceli, ünsüz-ünlü-ünsüz bitenlerde son harf iki kez: run → running, swim → swimming, sit → sitting\n\n## Present simple mı, continuous mı?\n- Alışkanlık: `I drink tea every morning.` (her sabah)\n- Şu an: `I am drinking tea now.` (şu anda)\n- İpucu kelimeler: **now**, **right now**, **at the moment**, **Look!**, **Listen!** → continuous; every day, usually, always → simple.\nDikkat: like, love, know, want gibi durum fiilleri genellikle -ing almaz: \"I am knowing\" yanlış; → `I know.`",
+        "vocab": [
+          {
+            "en": "now",
+            "tr": "şimdi",
+            "emoji": "⏱️",
+            "example": "I am busy now.",
+            "exampleTr": "Şu an meşgulüm."
+          },
+          {
+            "en": "at the moment",
+            "tr": "şu anda",
+            "emoji": "📸",
+            "example": "She is working at the moment.",
+            "exampleTr": "O şu anda çalışıyor."
+          },
+          {
+            "en": "listen",
+            "tr": "dinlemek",
+            "emoji": "🎧",
+            "example": "Are you listening to me?",
+            "exampleTr": "Beni dinliyor musun?"
+          },
+          {
+            "en": "write",
+            "tr": "yazmak",
+            "emoji": "✍️",
+            "example": "He is writing an email.",
+            "exampleTr": "O bir e-posta yazıyor."
+          },
+          {
+            "en": "run",
+            "tr": "koşmak",
+            "emoji": "🏃",
+            "example": "The children are running.",
+            "exampleTr": "Çocuklar koşuyor."
+          },
+          {
+            "en": "rain",
+            "tr": "yağmur yağmak",
+            "emoji": "🌧️",
+            "example": "It is raining now.",
+            "exampleTr": "Şimdi yağmur yağıyor."
+          },
+          {
+            "en": "snow",
+            "tr": "kar yağmak",
+            "emoji": "❄️",
+            "example": "It is snowing in Erzurum.",
+            "exampleTr": "Erzurum'da kar yağıyor."
+          },
+          {
+            "en": "wait",
+            "tr": "beklemek",
+            "emoji": "⌛",
+            "example": "I am waiting for the bus.",
+            "exampleTr": "Otobüsü bekliyorum."
+          },
+          {
+            "en": "talk",
+            "tr": "konuşmak",
+            "emoji": "🗨️",
+            "example": "They are talking on the phone.",
+            "exampleTr": "Telefonda konuşuyorlar."
+          },
+          {
+            "en": "wear",
+            "tr": "giymek",
+            "emoji": "🧥",
+            "example": "She is wearing a red coat.",
+            "exampleTr": "Kırmızı bir mont giyiyor."
+          },
+          {
+            "en": "sit",
+            "tr": "oturmak",
+            "emoji": "🧘",
+            "example": "We are sitting in the garden.",
+            "exampleTr": "Bahçede oturuyoruz."
+          },
+          {
+            "en": "look",
+            "tr": "bakmak",
+            "emoji": "👀",
+            "example": "Look! The bus is coming.",
+            "exampleTr": "Bak! Otobüs geliyor."
+          },
+          {
+            "en": "learn",
+            "tr": "öğrenmek",
+            "emoji": "🧠",
+            "example": "I am learning English.",
+            "exampleTr": "İngilizce öğreniyorum."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "What are you doing now?",
+            "tr": "Şimdi ne yapıyorsun?"
+          },
+          {
+            "en": "I am learning English.",
+            "tr": "İngilizce öğreniyorum."
+          },
+          {
+            "en": "It is snowing in Erzurum.",
+            "tr": "Erzurum'da kar yağıyor."
+          },
+          {
+            "en": "She is not sleeping.",
+            "tr": "O uyumuyor."
+          },
+          {
+            "en": "Are they watching TV?",
+            "tr": "Onlar televizyon mu izliyor?"
+          },
+          {
+            "en": "We are waiting for the bus.",
+            "tr": "Otobüsü bekliyoruz."
+          },
+          {
+            "en": "He is writing an email at the moment.",
+            "tr": "O şu anda bir e-posta yazıyor."
+          },
+          {
+            "en": "Look, the children are running.",
+            "tr": "Bak, çocuklar koşuyor."
+          }
+        ]
+      },
+      "content": {
+        "keyPoints": [
+          "Şimdiki zaman: am/is/are + fiil-ing (I am reading).",
+          "Sonu -e ile bitenlerde e düşer (writing); kısa fiillerde son ünsüz ikilenir (running, swimming).",
+          "now, at the moment, Look!, Listen! şimdiki zaman ipuçlarıdır.",
+          "Alışkanlıklar için present simple, şu an olanlar için present continuous kullanılır.",
+          "know, like, want gibi durum fiilleri genellikle -ing almaz."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"She is cooking now.\" doğru bir cümledir.",
+            "answer": true
+          },
+          {
+            "statement": "\"write\" fiilinin -ing hâli \"writeing\"dir.",
+            "answer": false,
+            "explanation": "Sondaki e düşer: writing."
+          },
+          {
+            "statement": "\"swim\" fiilinin -ing hâli \"swimming\"dir.",
+            "answer": true
+          },
+          {
+            "statement": "\"I am knowing the answer.\" doğal bir İngilizce cümledir.",
+            "answer": false,
+            "explanation": "Durum fiili: I know the answer."
+          },
+          {
+            "statement": "\"I drink tea every morning.\" alışkanlık bildirir.",
+            "answer": true
+          },
+          {
+            "statement": "\"They watching TV.\" doğru bir cümledir.",
+            "answer": false,
+            "explanation": "\"are\" eksik: They are watching TV."
+          }
+        ]
+      }
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "In the City – Alışveriş, Yol Tarifi ve Geçmişe Giriş",
+      "examScope": "final",
+      "focus": "Şehirde yerler, alışveriş (How much is it?, fiyatlar), yol tarifi (turn left/right, go straight), emir cümleleri, was/were ile geçmiş zamana giriş",
+      "lang": {
+        "grammar": "## Alışveriş\n- `How much is this jacket?` → Bu ceket ne kadar? → `It's 500 liras.`\n- `How much are these shoes?` (çoğul)\n- `Can I try it on?` → Deneyebilir miyim? · `I'll take it.` → Alıyorum.\n\n## Yol tarifi (emir cümleleri)\nEmir cümleleri **yalın fiille** başlar; olumsuzu **Don't** ile:\n- `Go straight.` → Düz git. · `Turn left / right.` → Sola / sağa dön.\n- `Take the second street on the right.` → Sağdaki ikinci sokağa gir.\n- `Don't cross the road here.` → Yolu buradan geçme.\n- Soru: `Excuse me, where is the post office?` · `Is it near here?` → `It's next to the bank.` · `It's far.`\n\n## Geçmişe giriş: was / were\n\"To be\" fiilinin geçmiş hâli:\n- `I / He / She / It was` · `You / We / They were`\n- `I was at home yesterday.` → Dün evdeydim.\n- Olumsuz: `She wasn't tired.` · Soru: `Were you at school?` → `Yes, I was.`\n- Zaman ifadeleri: **yesterday** (dün), **last week** (geçen hafta), **two days ago** (iki gün önce)",
+        "vocab": [
+          {
+            "en": "shop",
+            "tr": "dükkan, mağaza",
+            "emoji": "🏪",
+            "example": "The shop opens at nine.",
+            "exampleTr": "Dükkan dokuzda açılır."
+          },
+          {
+            "en": "market",
+            "tr": "pazar, market",
+            "emoji": "🛒",
+            "example": "I buy fruit at the market.",
+            "exampleTr": "Meyveyi pazardan alırım."
+          },
+          {
+            "en": "buy",
+            "tr": "satın almak",
+            "emoji": "🛍️",
+            "example": "I want to buy a coat.",
+            "exampleTr": "Bir mont almak istiyorum."
+          },
+          {
+            "en": "money",
+            "tr": "para",
+            "emoji": "💵",
+            "example": "I don't have any money.",
+            "exampleTr": "Hiç param yok."
+          },
+          {
+            "en": "how much",
+            "tr": "ne kadar (fiyat)",
+            "emoji": "💰",
+            "example": "How much is it?",
+            "exampleTr": "Bu ne kadar?"
+          },
+          {
+            "en": "bank",
+            "tr": "banka",
+            "emoji": "🏦",
+            "example": "The bank is next to the hotel.",
+            "exampleTr": "Banka otelin yanında."
+          },
+          {
+            "en": "hospital",
+            "tr": "hastane",
+            "emoji": "🏥",
+            "example": "Is the hospital far?",
+            "exampleTr": "Hastane uzak mı?"
+          },
+          {
+            "en": "street",
+            "tr": "sokak, cadde",
+            "emoji": "🛣️",
+            "example": "Take the first street on the left.",
+            "exampleTr": "Soldaki ilk sokağa gir."
+          },
+          {
+            "en": "left",
+            "tr": "sol",
+            "emoji": "⬅️",
+            "example": "Turn left at the bank.",
+            "exampleTr": "Bankadan sola dön."
+          },
+          {
+            "en": "right",
+            "tr": "sağ",
+            "emoji": "➡️",
+            "example": "The school is on the right.",
+            "exampleTr": "Okul sağda."
+          },
+          {
+            "en": "straight",
+            "tr": "düz",
+            "emoji": "🛤️",
+            "example": "Go straight on.",
+            "exampleTr": "Dümdüz git."
+          },
+          {
+            "en": "near",
+            "tr": "yakın",
+            "emoji": "🤏",
+            "example": "Is there a pharmacy near here?",
+            "exampleTr": "Buralarda eczane var mı?"
+          },
+          {
+            "en": "far",
+            "tr": "uzak",
+            "emoji": "🔭",
+            "example": "The airport is far from the city.",
+            "exampleTr": "Havalimanı şehirden uzak."
+          },
+          {
+            "en": "yesterday",
+            "tr": "dün",
+            "emoji": "⏪",
+            "example": "I was at the market yesterday.",
+            "exampleTr": "Dün pazardaydım."
+          },
+          {
+            "en": "was",
+            "tr": "idi (I/he/she/it)",
+            "emoji": "🕰️",
+            "example": "It was cold yesterday.",
+            "exampleTr": "Dün hava soğuktu."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "How much is this jacket?",
+            "tr": "Bu ceket ne kadar?"
+          },
+          {
+            "en": "Excuse me, where is the bank?",
+            "tr": "Affedersiniz, banka nerede?"
+          },
+          {
+            "en": "Go straight and turn left.",
+            "tr": "Düz git ve sola dön."
+          },
+          {
+            "en": "The hospital is not far.",
+            "tr": "Hastane uzak değil."
+          },
+          {
+            "en": "Is there a market near here?",
+            "tr": "Buralarda bir market var mı?"
+          },
+          {
+            "en": "I was at home yesterday.",
+            "tr": "Dün evdeydim."
+          },
+          {
+            "en": "Were you at school last week?",
+            "tr": "Geçen hafta okulda mıydın?"
+          },
+          {
+            "en": "They were very happy.",
+            "tr": "Onlar çok mutluydu."
+          }
+        ]
+      },
+      "content": {
+        "keyPoints": [
+          "Fiyat sorma: How much is it? (tekil) / How much are they? (çoğul).",
+          "Emir cümleleri yalın fiille başlar (Turn left), olumsuzu Don't ile (Don't turn).",
+          "Yol tarifi: go straight, turn left/right, on the left/right, next to, near, far.",
+          "be fiilinin geçmişi: I/he/she/it was, you/we/they were.",
+          "yesterday, last week, ... ago geçmiş zaman ipuçlarıdır."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"How much are these shoes?\" doğru bir sorudur.",
+            "answer": true
+          },
+          {
+            "statement": "\"Turn left\" bir emir cümlesidir.",
+            "answer": true
+          },
+          {
+            "statement": "\"They was at home.\" doğru bir cümledir.",
+            "answer": false,
+            "explanation": "They ile \"were\": They were at home."
+          },
+          {
+            "statement": "\"I were tired yesterday.\" doğrudur.",
+            "answer": false,
+            "explanation": "I ile \"was\": I was tired."
+          },
+          {
+            "statement": "\"far\" yakın anlamına gelir.",
+            "answer": false,
+            "explanation": "far = uzak, near = yakın."
+          },
+          {
+            "statement": "\"Don't cross the road.\" olumsuz bir emir cümlesidir.",
+            "answer": true
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -19,6 +19,16 @@ Herhangi bir PDF'i (C++, PLC vb.) yapay zekâya hazırlatıp derse dönüştüre
   - Değerlendirme: Boşluk Doldurma, Doğru/Yanlış, Eşleştirme, Kısa Cevap
   - Yansıtıcı: Karşılaştırma, Artılar ve Eksiler, Tartışma Soruları, Eleştirel Düşünme
 - **Sınavlar:** Vize ve Final/Bütünleme kapsamına göre rastgele 20 soruluk deneme
+- **Dil Antrenmanı (yabancı dil dersleri):** Kısa dersler; yeni kelime kartı (emoji + ses + örnek cümle),
+  anlam seçme, resimden bulma, dinleyip seçme, yazma, kelime kartlarıyla cümle kurma, dinleyip cümle kurma,
+  eşleştirme ve sesli söyleme (mikrofon). Kelimeler aralıklı tekrarla (1-3-7-14-30 gün) yeniden sorulur;
+  günlük XP hedefi ve seri (streak) takibi. PC'de 1–4 tuşları ve Enter ile kullanılabilir.
+
+## Hazır dersler
+
+- **C# ile Programlama (Baştan Sona)** — 14 ünite (vize: 1–7), her ünitede 17 etkinlik
+- **Yabancı Dil I – İngilizce (A1)** — 14 ünite (vize: 1–7), 201 kelime, 111 cümle, Dil Antrenmanı
+- **C++ Programlamaya Giriş** — 3 ünitelik örnek ders
 - **Profil:** İsim, koyu/açık tema, ders içe/dışa aktarma, ilerlemeyi sıfırlama
 
 ## PDF'ten ders oluşturmanın üç yolu
@@ -37,7 +47,7 @@ Adımlar: `.claude/skills/pdf-ders/SKILL.md`.
 
 ### 2. Herhangi bir yapay zekâ sohbetiyle (claude.ai, ChatGPT, Gemini…)
 
-Uygulamada **Öğrenme → Sohbetle ders oluştur**:
+Uygulamada **Öğrenme → Sohbetle ders oluştur** (yabancı dil derslerinde "Dil antrenmanı" talimatı da çıkar):
 1. Talimatı kopyalayın, PDF ile birlikte sohbete gönderin, gelen ünite planını yapıştırın.
 2. Her ünite için talimatı kopyalayın, cevabı yapıştırın. Cevap yarıda kesilirse ("1. kısım / 2. kısım").
 
@@ -73,6 +83,7 @@ pc/                    Bilgisayar için tek dosyalık sürüm
 src/types.ts           İçerik modeli
 src/content/           Yapay zekâ talimatları ve gelen cevapları temizleme
 src/ai/                Claude API ile otomatik üretim
+src/lang/              Dil Antrenmanı (aralıklı tekrar, alıştırmalar, seslendirme)
 src/activities/        Etkinlik bileşenleri ve soru motoru
 src/pages/             Ekranlar
 src/store/             localStorage tabanlı durum (dersler, ilerleme, ayarlar)

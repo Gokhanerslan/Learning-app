@@ -15,7 +15,184 @@
       "title": "What Is Your Name?",
       "examScope": "all",
       "focus": "What Is Your Name?",
-      "content": {}
+      "content": {
+        "keyPoints": [
+          "Ad sorma: \"What is your name?\" → \"My name is ...\" / \"I'm ...\".",
+          "I → am; he/she/it → is; you/we/they → are.",
+          "Soru cümlesinde am/is/are başa gelir: Are you a student?",
+          "Olumlu kısa cevapta kısaltma yapılmaz: \"Yes, I am.\"",
+          "Erkek için his, kadın için her kullanılır."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"What's your name?\" sorusu \"Nerelisin?\" anlamına gelir.",
+            "answer": false,
+            "explanation": "\"Adın ne?\" demektir; nerelisin = Where are you from?"
+          },
+          {
+            "statement": "\"She are a student.\" doğru bir cümledir.",
+            "answer": false,
+            "explanation": "She ile \"is\": She is a student."
+          },
+          {
+            "statement": "\"Are you a teacher?\" sorusuna \"Yes, I am.\" diye cevap verilir.",
+            "answer": true
+          },
+          {
+            "statement": "Bir kadının adından söz ederken \"her name\" denir.",
+            "answer": true
+          },
+          {
+            "statement": "\"Yes, I'm.\" doğru bir kısa cevaptır.",
+            "answer": false,
+            "explanation": "Olumlu kısa cevapta kısaltma yapılmaz: Yes, I am."
+          },
+          {
+            "statement": "\"Nice to meet you\" ilk tanışmada söylenir.",
+            "answer": true
+          }
+        ]
+      },
+      "lang": {
+        "grammar": "## Konu: Tanışma, \"to be\" (am / is / are) ve iyelik sıfatları\n## Tanışma kalıpları\n- `What is your name?` / `What's your name?` → Adın ne?\n- `My name is Elif.` / `I'm Elif.` → Benim adım Elif.\n- `Nice to meet you.` → `Nice to meet you, too.`\n- `How are you?` → `I'm fine, thanks. And you?`\n- `Where are you from?` → `I'm from Erzurum, Turkey.`\n\n## to be: am / is / are\n- `I am` (I'm) · `he / she / it is` (he's, she's, it's) · `you / we / they are` (you're, we're, they're)\n- Olumsuz: `I'm not`, `she isn't`, `they aren't`\n- Soru: `Are you a student?` → `Yes, I am.` / `No, I'm not.` (Olumlu kısa cevapta kısaltma yapılmaz.)\n\n## İyelik sıfatları\n**my** (benim), **your** (senin), **his** (onun – erkek), **her** (onun – kadın), **its**, **our**, **their**\n- `His name is Can. Her name is Elif.`\nSık hata: Türkçede \"onun\" tek kelimedir; İngilizcede erkek için **his**, kadın için **her** kullanılır.",
+        "vocab": [
+          {
+            "en": "name",
+            "tr": "ad, isim",
+            "emoji": "🏷️",
+            "example": "What is your name?",
+            "exampleTr": "Adın ne?"
+          },
+          {
+            "en": "surname",
+            "tr": "soyadı",
+            "emoji": "🪪",
+            "example": "My surname is Yılmaz.",
+            "exampleTr": "Soyadım Yılmaz."
+          },
+          {
+            "en": "hello",
+            "tr": "merhaba",
+            "emoji": "👋",
+            "example": "Hello, I am Mert.",
+            "exampleTr": "Merhaba, ben Mert."
+          },
+          {
+            "en": "nice to meet you",
+            "tr": "tanıştığıma memnun oldum",
+            "emoji": "🤝",
+            "example": "Nice to meet you, Elif.",
+            "exampleTr": "Tanıştığıma memnun oldum Elif."
+          },
+          {
+            "en": "student",
+            "tr": "öğrenci",
+            "emoji": "🧑‍🎓",
+            "example": "I am a student.",
+            "exampleTr": "Ben öğrenciyim."
+          },
+          {
+            "en": "teacher",
+            "tr": "öğretmen",
+            "emoji": "🧑‍🏫",
+            "example": "She is a teacher.",
+            "exampleTr": "O bir öğretmen."
+          },
+          {
+            "en": "from",
+            "tr": "-den, -dan (nereli)",
+            "emoji": "📍",
+            "example": "I am from Erzurum.",
+            "exampleTr": "Erzurumluyum."
+          },
+          {
+            "en": "my",
+            "tr": "benim",
+            "emoji": "🙋",
+            "example": "My name is Ali.",
+            "exampleTr": "Benim adım Ali."
+          },
+          {
+            "en": "your",
+            "tr": "senin",
+            "emoji": "👉",
+            "example": "Is this your book?",
+            "exampleTr": "Bu senin kitabın mı?"
+          },
+          {
+            "en": "his",
+            "tr": "onun (erkek)",
+            "emoji": "👨",
+            "example": "His name is Can.",
+            "exampleTr": "Onun adı Can."
+          },
+          {
+            "en": "her",
+            "tr": "onun (kadın)",
+            "emoji": "👩",
+            "example": "Her name is Zeynep.",
+            "exampleTr": "Onun adı Zeynep."
+          },
+          {
+            "en": "friend",
+            "tr": "arkadaş",
+            "emoji": "🧑‍🤝‍🧑",
+            "example": "This is my friend.",
+            "exampleTr": "Bu benim arkadaşım."
+          },
+          {
+            "en": "fine",
+            "tr": "iyi",
+            "emoji": "👍",
+            "example": "I'm fine, thanks.",
+            "exampleTr": "İyiyim, teşekkürler."
+          },
+          {
+            "en": "goodbye",
+            "tr": "hoşça kal",
+            "emoji": "✋",
+            "alt": [
+              "bye"
+            ],
+            "example": "Goodbye, see you tomorrow.",
+            "exampleTr": "Hoşça kal, yarın görüşürüz."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "What is your name?",
+            "tr": "Adın ne?"
+          },
+          {
+            "en": "My name is Elif.",
+            "tr": "Benim adım Elif."
+          },
+          {
+            "en": "Nice to meet you.",
+            "tr": "Tanıştığıma memnun oldum."
+          },
+          {
+            "en": "Where are you from?",
+            "tr": "Nerelisin?"
+          },
+          {
+            "en": "I am from Erzurum.",
+            "tr": "Erzurumluyum."
+          },
+          {
+            "en": "Are you a student?",
+            "tr": "Öğrenci misin?"
+          },
+          {
+            "en": "His name is Can.",
+            "tr": "Onun adı Can."
+          },
+          {
+            "en": "She is not a teacher.",
+            "tr": "O öğretmen değil."
+          }
+        ]
+      }
     },
     {
       "id": "u2",
@@ -23,7 +200,181 @@
       "title": "What Do You Do In Your Free Time?",
       "examScope": "all",
       "focus": "What Do You Do In Your Free Time?",
-      "content": {}
+      "content": {
+        "keyPoints": [
+          "Geniş zaman alışkanlıklar için: I play, she plays.",
+          "Olumsuz: don't / doesn't + yalın fiil.",
+          "Soru: Do / Does + özne + yalın fiil.",
+          "like / love / enjoy / hate sonrasında fiil -ing alır.",
+          "Sıklık zarfları asıl fiilden önce, be fiilinden sonra gelir."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"She play tennis.\" doğru bir cümledir.",
+            "answer": false,
+            "explanation": "he/she/it ile -s: She plays tennis."
+          },
+          {
+            "statement": "\"Does he likes music?\" doğru bir sorudur.",
+            "answer": false,
+            "explanation": "Does ile fiil yalın: Does he like music?"
+          },
+          {
+            "statement": "\"I like swimming.\" cümlesinde like'tan sonra fiil -ing almıştır.",
+            "answer": true
+          },
+          {
+            "statement": "\"He is always busy.\" cümlesinde zarfın yeri doğrudur.",
+            "answer": true
+          },
+          {
+            "statement": "\"How often\" sorusu sıklık sorar.",
+            "answer": true
+          },
+          {
+            "statement": "\"I watch usually TV.\" doğru bir söz dizimidir.",
+            "answer": false,
+            "explanation": "Zarf asıl fiilden önce: I usually watch TV."
+          }
+        ]
+      },
+      "lang": {
+        "grammar": "## Konu: Geniş zaman (Present Simple), boş zaman etkinlikleri ve sıklık zarfları\n## Present Simple\nAlışkanlıklar ve rutinler için kullanılır.\n- `I / You / We / They play football.`\n- `He / She / It plays football.` → he/she/it ile fiile **-s** eklenir (watch → watches, go → goes, study → studies, have → has).\n- Olumsuz: `I don't watch TV.` · `She doesn't watch TV.` (doesn't'tan sonra fiil -s almaz)\n- Soru: `What do you do in your free time?` · `Does he play chess?` → `Yes, he does.`\n\n## like / love / enjoy / hate + -ing\n- `I like reading.` · `She enjoys swimming.` · `They hate cooking.`\n\n## Sıklık zarfları\n**always** (her zaman) · **usually** (genellikle) · **often** (sık sık) · **sometimes** (bazen) · **rarely** (nadiren) · **never** (asla)\n- Asıl fiilden önce gelir: `I usually go to the cinema on Fridays.`\n- be fiilinden sonra gelir: `He is always busy.`\n- Sıklık sorusu: `How often do you swim?` → `Twice a week.`",
+        "vocab": [
+          {
+            "en": "free time",
+            "tr": "boş zaman",
+            "emoji": "🕹️",
+            "example": "What do you do in your free time?",
+            "exampleTr": "Boş zamanında ne yaparsın?"
+          },
+          {
+            "en": "read",
+            "tr": "okumak",
+            "emoji": "📖",
+            "example": "I like reading novels.",
+            "exampleTr": "Roman okumayı severim."
+          },
+          {
+            "en": "swim",
+            "tr": "yüzmek",
+            "emoji": "🏊",
+            "example": "She swims every Sunday.",
+            "exampleTr": "O her pazar yüzer."
+          },
+          {
+            "en": "play",
+            "tr": "oynamak, çalmak",
+            "emoji": "⚽",
+            "example": "They play football at weekends.",
+            "exampleTr": "Hafta sonları futbol oynarlar."
+          },
+          {
+            "en": "watch",
+            "tr": "izlemek",
+            "emoji": "📺",
+            "example": "He watches films at night.",
+            "exampleTr": "Geceleri film izler."
+          },
+          {
+            "en": "listen to music",
+            "tr": "müzik dinlemek",
+            "emoji": "🎧",
+            "example": "I listen to music on the bus.",
+            "exampleTr": "Otobüste müzik dinlerim."
+          },
+          {
+            "en": "cook",
+            "tr": "yemek pişirmek",
+            "emoji": "🍳",
+            "example": "My father cooks on Sundays.",
+            "exampleTr": "Babam pazar günleri yemek pişirir."
+          },
+          {
+            "en": "go to the cinema",
+            "tr": "sinemaya gitmek",
+            "emoji": "🎬",
+            "example": "We often go to the cinema.",
+            "exampleTr": "Sık sık sinemaya gideriz."
+          },
+          {
+            "en": "always",
+            "tr": "her zaman",
+            "emoji": "♾️",
+            "example": "He is always busy.",
+            "exampleTr": "O her zaman meşguldür."
+          },
+          {
+            "en": "usually",
+            "tr": "genellikle",
+            "emoji": "🔁",
+            "example": "I usually get up at seven.",
+            "exampleTr": "Genellikle yedide kalkarım."
+          },
+          {
+            "en": "sometimes",
+            "tr": "bazen",
+            "emoji": "🎲",
+            "example": "We sometimes play chess.",
+            "exampleTr": "Bazen satranç oynarız."
+          },
+          {
+            "en": "never",
+            "tr": "asla, hiç",
+            "emoji": "🚫",
+            "example": "She never drinks coffee.",
+            "exampleTr": "O asla kahve içmez."
+          },
+          {
+            "en": "hobby",
+            "tr": "hobi",
+            "emoji": "🎨",
+            "example": "My hobby is painting.",
+            "exampleTr": "Hobim resim yapmak."
+          },
+          {
+            "en": "twice a week",
+            "tr": "haftada iki kez",
+            "emoji": "✌️",
+            "example": "I go swimming twice a week.",
+            "exampleTr": "Haftada iki kez yüzmeye giderim."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "What do you do in your free time?",
+            "tr": "Boş zamanında ne yaparsın?"
+          },
+          {
+            "en": "I like reading books.",
+            "tr": "Kitap okumayı severim."
+          },
+          {
+            "en": "She plays tennis on Saturdays.",
+            "tr": "O cumartesi günleri tenis oynar."
+          },
+          {
+            "en": "He does not watch TV.",
+            "tr": "O televizyon izlemez."
+          },
+          {
+            "en": "Do you play the guitar?",
+            "tr": "Gitar çalar mısın?"
+          },
+          {
+            "en": "We usually go to the cinema.",
+            "tr": "Genellikle sinemaya gideriz."
+          },
+          {
+            "en": "How often do you swim?",
+            "tr": "Ne sıklıkla yüzersin?"
+          },
+          {
+            "en": "My brother never cooks.",
+            "tr": "Erkek kardeşim asla yemek pişirmez."
+          }
+        ]
+      }
     },
     {
       "id": "u3",
@@ -31,7 +382,180 @@
       "title": "How Many Brothers Have You Got?",
       "examScope": "all",
       "focus": "How Many Brothers Have You Got?",
-      "content": {}
+      "content": {
+        "keyPoints": [
+          "I/you/we/they → have got; he/she/it → has got.",
+          "Soru: Have you got...? / Has she got...? Kısa cevap: Yes, I have. / No, she hasn't.",
+          "How many + çoğul isim: How many sisters have you got?",
+          "İyelik: Ali's car; çoğulda my parents' house."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"She have got a brother.\" doğrudur.",
+            "answer": false,
+            "explanation": "She ile has got."
+          },
+          {
+            "statement": "\"Have you got a sister?\" sorusuna \"Yes, I have.\" denir.",
+            "answer": true
+          },
+          {
+            "statement": "\"How many brother have you got?\" doğru bir sorudur.",
+            "answer": false,
+            "explanation": "How many ile çoğul isim: brothers."
+          },
+          {
+            "statement": "\"My father's car\" babamın arabası demektir.",
+            "answer": true
+          },
+          {
+            "statement": "\"I haven't got a car.\" cümlesi olumsuzdur.",
+            "answer": true
+          },
+          {
+            "statement": "\"uncle\" kelimesi teyze anlamına gelir.",
+            "answer": false,
+            "explanation": "uncle = amca/dayı; aunt = teyze/hala."
+          }
+        ]
+      },
+      "lang": {
+        "grammar": "## Konu: have got / has got, aile ve How many?\n## have got / has got (sahip olmak)\n- `I / You / We / They have got (I've got) two brothers.`\n- `He / She / It has got (she's got) a sister.`\n- Olumsuz: `I haven't got a car.` · `He hasn't got any children.`\n- Soru: `Have you got a brother?` → `Yes, I have. / No, I haven't.` · `Has she got a dog?` → `Yes, she has.`\nNot: Amerikan İngilizcesinde aynı anlam `I have a brother. / Do you have a brother?` ile verilir.\n\n## How many?\nSayılabilen çoğul isimlerle: `How many brothers have you got?` → `I've got two.`\n\n## İyelik 's\n- `my father's car` (babamın arabası) · `Ayşe's sister` (Ayşe'nin kız kardeşi)\n- Çoğul isimde yalnızca kesme işareti: `my parents' house` (annemle babamın evi)",
+        "vocab": [
+          {
+            "en": "family",
+            "tr": "aile",
+            "emoji": "👨‍👩‍👧‍👦",
+            "example": "I have got a big family.",
+            "exampleTr": "Büyük bir ailem var."
+          },
+          {
+            "en": "brother",
+            "tr": "erkek kardeş",
+            "emoji": "👦",
+            "example": "How many brothers have you got?",
+            "exampleTr": "Kaç erkek kardeşin var?"
+          },
+          {
+            "en": "sister",
+            "tr": "kız kardeş",
+            "emoji": "👧",
+            "example": "She has got two sisters.",
+            "exampleTr": "Onun iki kız kardeşi var."
+          },
+          {
+            "en": "mother",
+            "tr": "anne",
+            "emoji": "🤱",
+            "example": "My mother is a nurse.",
+            "exampleTr": "Annem hemşire."
+          },
+          {
+            "en": "father",
+            "tr": "baba",
+            "emoji": "👨‍🍼",
+            "example": "My father's car is red.",
+            "exampleTr": "Babamın arabası kırmızı."
+          },
+          {
+            "en": "parents",
+            "tr": "anne-baba",
+            "emoji": "👫",
+            "example": "My parents' house is in Kars.",
+            "exampleTr": "Annemle babamın evi Kars'ta."
+          },
+          {
+            "en": "son",
+            "tr": "oğul",
+            "emoji": "👶",
+            "example": "They have got a son.",
+            "exampleTr": "Onların bir oğlu var."
+          },
+          {
+            "en": "daughter",
+            "tr": "kız evlat",
+            "emoji": "👩‍👧",
+            "example": "Her daughter is a doctor.",
+            "exampleTr": "Onun kızı doktor."
+          },
+          {
+            "en": "grandmother",
+            "tr": "büyükanne",
+            "emoji": "👵",
+            "example": "My grandmother has got a garden.",
+            "exampleTr": "Büyükannemin bir bahçesi var."
+          },
+          {
+            "en": "uncle",
+            "tr": "amca, dayı",
+            "emoji": "🧔",
+            "example": "My uncle lives in Ankara.",
+            "exampleTr": "Amcam Ankara'da yaşıyor."
+          },
+          {
+            "en": "aunt",
+            "tr": "teyze, hala",
+            "emoji": "👱‍♀️",
+            "example": "Have you got an aunt?",
+            "exampleTr": "Teyzen ya da halan var mı?"
+          },
+          {
+            "en": "cousin",
+            "tr": "kuzen",
+            "emoji": "👪",
+            "example": "I have got five cousins.",
+            "exampleTr": "Beş kuzenim var."
+          },
+          {
+            "en": "married",
+            "tr": "evli",
+            "emoji": "💍",
+            "example": "My brother is married.",
+            "exampleTr": "Ağabeyim evli."
+          },
+          {
+            "en": "only child",
+            "tr": "tek çocuk",
+            "emoji": "☝️",
+            "example": "I am an only child.",
+            "exampleTr": "Ben tek çocuğum."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "How many brothers have you got?",
+            "tr": "Kaç erkek kardeşin var?"
+          },
+          {
+            "en": "I have got two sisters.",
+            "tr": "İki kız kardeşim var."
+          },
+          {
+            "en": "She has got a son.",
+            "tr": "Onun bir oğlu var."
+          },
+          {
+            "en": "Have you got any cousins?",
+            "tr": "Hiç kuzenin var mı?"
+          },
+          {
+            "en": "He has not got a car.",
+            "tr": "Onun arabası yok."
+          },
+          {
+            "en": "My father's name is Ahmet.",
+            "tr": "Babamın adı Ahmet."
+          },
+          {
+            "en": "I am an only child.",
+            "tr": "Ben tek çocuğum."
+          },
+          {
+            "en": "My uncle is married.",
+            "tr": "Amcam evli."
+          }
+        ]
+      }
     },
     {
       "id": "u4",
@@ -39,7 +563,174 @@
       "title": "Would You Like A Single Or Return Ticket?",
       "examScope": "all",
       "focus": "Would You Like A Single Or Return Ticket?",
-      "content": {}
+      "content": {
+        "keyPoints": [
+          "\"I'd like\" = I would like: kibar istek bildirir.",
+          "\"Would you like...?\" teklif veya kibar sorudur; cevap \"Yes, please / No, thank you\".",
+          "single = tek yön, return = gidiş-dönüş bilet.",
+          "Kibar istekte could, can'den daha naziktir.",
+          "Saat sorma: What time does the train leave/arrive?"
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"I'd like a ticket.\" cümlesinde I'd, \"I would\" kısaltmasıdır.",
+            "answer": true
+          },
+          {
+            "statement": "\"return ticket\" tek yön bilet demektir.",
+            "answer": false,
+            "explanation": "Gidiş-dönüş demektir; tek yön = single."
+          },
+          {
+            "statement": "\"Would you like some tea?\" sorusuna \"Yes, please.\" denebilir.",
+            "answer": true
+          },
+          {
+            "statement": "\"I like a coffee now.\" şu an kahve istediğimizi kibarca söyler.",
+            "answer": false,
+            "explanation": "Doğrusu \"I'd like a coffee.\""
+          },
+          {
+            "statement": "\"Could you help me?\" \"Can you help me?\"den daha kibardır.",
+            "answer": true
+          },
+          {
+            "statement": "\"arrive\" kelimesi kalkmak anlamına gelir.",
+            "answer": false,
+            "explanation": "arrive = varmak; leave = kalkmak/ayrılmak."
+          }
+        ]
+      },
+      "lang": {
+        "grammar": "## Konu: Yolculuk, bilet alma ve kibar istekler (would like, can / could)\n## would like (istemek – kibar)\n- `I'd like a ticket to Ankara, please.` (I'd = I would) → Ankara'ya bir bilet rica ediyorum.\n- `Would you like a single or return ticket?` → Tek yön mü, gidiş-dönüş mü istersiniz?\n- `Would you like to sit by the window?` → Cam kenarında oturmak ister misiniz?\n- Cevap: `Yes, please.` / `No, thank you.`\nDikkat: `I like trains.` (genel olarak severim) ile `I'd like a ticket.` (şimdi istiyorum) farklıdır.\n\n## Kibar soru ve istekler\n- `Can I have a return ticket, please?` · `Could you tell me the time of the next train?` (could daha kibardır)\n\n## Bilgi sorma\n- `How much is a return ticket?` → Gidiş-dönüş bilet ne kadar?\n- `What time does the train leave / arrive?` → Tren ne zaman kalkıyor / varıyor?\n- `Which platform?` → Hangi peron?",
+        "vocab": [
+          {
+            "en": "ticket",
+            "tr": "bilet",
+            "emoji": "🎫",
+            "example": "I'd like a ticket, please.",
+            "exampleTr": "Bir bilet rica ediyorum."
+          },
+          {
+            "en": "single ticket",
+            "tr": "tek yön bilet",
+            "emoji": "➡️",
+            "example": "A single ticket to Kars, please.",
+            "exampleTr": "Kars'a tek yön bir bilet lütfen."
+          },
+          {
+            "en": "return ticket",
+            "tr": "gidiş-dönüş bilet",
+            "emoji": "🔄",
+            "example": "How much is a return ticket?",
+            "exampleTr": "Gidiş-dönüş bilet ne kadar?"
+          },
+          {
+            "en": "train",
+            "tr": "tren",
+            "emoji": "🚆",
+            "example": "The train leaves at nine.",
+            "exampleTr": "Tren dokuzda kalkıyor."
+          },
+          {
+            "en": "station",
+            "tr": "istasyon",
+            "emoji": "🚉",
+            "example": "Where is the station?",
+            "exampleTr": "İstasyon nerede?"
+          },
+          {
+            "en": "platform",
+            "tr": "peron",
+            "emoji": "🛤️",
+            "example": "The train is on platform two.",
+            "exampleTr": "Tren iki numaralı peronda."
+          },
+          {
+            "en": "leave",
+            "tr": "kalkmak, ayrılmak",
+            "emoji": "🛫",
+            "example": "What time does the bus leave?",
+            "exampleTr": "Otobüs saat kaçta kalkıyor?"
+          },
+          {
+            "en": "arrive",
+            "tr": "varmak",
+            "emoji": "🛬",
+            "example": "The train arrives at six.",
+            "exampleTr": "Tren altıda varıyor."
+          },
+          {
+            "en": "seat",
+            "tr": "koltuk",
+            "emoji": "💺",
+            "example": "Would you like a window seat?",
+            "exampleTr": "Cam kenarı koltuk ister misiniz?"
+          },
+          {
+            "en": "passenger",
+            "tr": "yolcu",
+            "emoji": "🧳",
+            "example": "There are fifty passengers.",
+            "exampleTr": "Elli yolcu var."
+          },
+          {
+            "en": "would like",
+            "tr": "istemek (kibar)",
+            "emoji": "🙏",
+            "example": "Would you like some tea?",
+            "exampleTr": "Biraz çay ister misiniz?"
+          },
+          {
+            "en": "timetable",
+            "tr": "sefer saatleri tablosu",
+            "emoji": "🗓️",
+            "example": "Can I see the timetable?",
+            "exampleTr": "Sefer tablosunu görebilir miyim?"
+          },
+          {
+            "en": "journey",
+            "tr": "yolculuk",
+            "emoji": "🗺️",
+            "example": "The journey takes six hours.",
+            "exampleTr": "Yolculuk altı saat sürer."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "Would you like a single or return ticket?",
+            "tr": "Tek yön mü, gidiş-dönüş bilet mi istersiniz?"
+          },
+          {
+            "en": "I'd like a return ticket, please.",
+            "tr": "Gidiş-dönüş bir bilet rica ediyorum."
+          },
+          {
+            "en": "How much is a single ticket?",
+            "tr": "Tek yön bilet ne kadar?"
+          },
+          {
+            "en": "What time does the train leave?",
+            "tr": "Tren saat kaçta kalkıyor?"
+          },
+          {
+            "en": "The train arrives at six.",
+            "tr": "Tren altıda varıyor."
+          },
+          {
+            "en": "Would you like a window seat?",
+            "tr": "Cam kenarı koltuk ister misiniz?"
+          },
+          {
+            "en": "Could you help me, please?",
+            "tr": "Bana yardım edebilir misiniz lütfen?"
+          },
+          {
+            "en": "Which platform is it?",
+            "tr": "Hangi peron?"
+          }
+        ]
+      }
     },
     {
       "id": "u5",
@@ -47,7 +738,180 @@
       "title": "What Year Are You In?",
       "examScope": "all",
       "focus": "What Year Are You In?",
-      "content": {}
+      "content": {
+        "keyPoints": [
+          "Sıra sayıları: first, second, third; sonra -th (fourth, fifth...).",
+          "\"What year are you in?\" → \"I'm in my second year.\"",
+          "Geçmişte be: I/he/she/it was; you/we/they were.",
+          "Olumsuz wasn't/weren't; soru Was/Were ile başlar."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"I am in my two year.\" doğru bir cümledir.",
+            "answer": false,
+            "explanation": "Sıra sayısı gerekir: second year."
+          },
+          {
+            "statement": "\"They was at school.\" doğrudur.",
+            "answer": false,
+            "explanation": "They ile were."
+          },
+          {
+            "statement": "\"Were you at home?\" sorusuna \"Yes, I was.\" denir.",
+            "answer": true
+          },
+          {
+            "statement": "\"third\" üçüncü anlamına gelir.",
+            "answer": true
+          },
+          {
+            "statement": "\"graduate\" sınavdan kalmak demektir.",
+            "answer": false,
+            "explanation": "Mezun olmak demektir."
+          },
+          {
+            "statement": "\"I wasn't tired yesterday.\" cümlesi geçmiş zamandadır.",
+            "answer": true
+          }
+        ]
+      },
+      "lang": {
+        "grammar": "## Konu: Okul hayatı, sıra sayıları ve \"be\" fiilinin geçmişi (was / were)\n## Sıra sayıları\nfirst (1st), second (2nd), third (3rd), fourth (4th), fifth (5th), sixth, seventh, eighth, ninth, tenth, twelfth, twentieth\n- `What year are you in?` → Kaçıncı sınıftasın? → `I'm in my second year.` (ikinci sınıftayım)\n- Tarihler sıra sayısıyla: `on the 29th of October`, `My birthday is on May 19th.`\n\n## was / were\n- `I / he / she / it was` · `you / we / they were`\n- `I was in the first year last year.` → Geçen yıl birinci sınıftaydım.\n- Olumsuz: `She wasn't at school yesterday.` · Soru: `Were you at the library?` → `Yes, I was.`\n- Zaman ifadeleri: **yesterday**, **last year**, **two years ago**\n\n## Okul kelimeleri\n`term` (dönem), `exam` (sınav), `subject` (ders), `pass / fail` (geçmek / kalmak), `graduate` (mezun olmak)",
+        "vocab": [
+          {
+            "en": "first",
+            "tr": "birinci",
+            "emoji": "🥇",
+            "example": "I am in my first year.",
+            "exampleTr": "Birinci sınıftayım."
+          },
+          {
+            "en": "second",
+            "tr": "ikinci",
+            "emoji": "🥈",
+            "example": "She is in her second year.",
+            "exampleTr": "O ikinci sınıfta."
+          },
+          {
+            "en": "third",
+            "tr": "üçüncü",
+            "emoji": "🥉",
+            "example": "He was third in the race.",
+            "exampleTr": "Yarışta üçüncü oldu."
+          },
+          {
+            "en": "year",
+            "tr": "yıl, sınıf (üniversite)",
+            "emoji": "📆",
+            "example": "What year are you in?",
+            "exampleTr": "Kaçıncı sınıftasın?"
+          },
+          {
+            "en": "university",
+            "tr": "üniversite",
+            "emoji": "🏛️",
+            "example": "I study at Atatürk University.",
+            "exampleTr": "Atatürk Üniversitesi'nde okuyorum."
+          },
+          {
+            "en": "subject",
+            "tr": "ders, konu",
+            "emoji": "📚",
+            "example": "My favourite subject is English.",
+            "exampleTr": "En sevdiğim ders İngilizce."
+          },
+          {
+            "en": "exam",
+            "tr": "sınav",
+            "emoji": "📝",
+            "example": "The exam was easy.",
+            "exampleTr": "Sınav kolaydı."
+          },
+          {
+            "en": "term",
+            "tr": "dönem",
+            "emoji": "🍂",
+            "example": "This term I have seven subjects.",
+            "exampleTr": "Bu dönem yedi dersim var."
+          },
+          {
+            "en": "pass",
+            "tr": "(sınavı) geçmek",
+            "emoji": "✅",
+            "example": "I hope I pass the exam.",
+            "exampleTr": "Umarım sınavı geçerim."
+          },
+          {
+            "en": "graduate",
+            "tr": "mezun olmak",
+            "emoji": "🎓",
+            "example": "She will graduate next year.",
+            "exampleTr": "Gelecek yıl mezun olacak."
+          },
+          {
+            "en": "was",
+            "tr": "-di, idi (I/he/she/it)",
+            "emoji": "⏮️",
+            "example": "I was at home yesterday.",
+            "exampleTr": "Dün evdeydim."
+          },
+          {
+            "en": "were",
+            "tr": "-di, idi (you/we/they)",
+            "emoji": "⏪",
+            "example": "We were in the library.",
+            "exampleTr": "Kütüphanedeydik."
+          },
+          {
+            "en": "library",
+            "tr": "kütüphane",
+            "emoji": "🏫",
+            "example": "Were you at the library?",
+            "exampleTr": "Kütüphanede miydin?"
+          },
+          {
+            "en": "last year",
+            "tr": "geçen yıl",
+            "emoji": "🔙",
+            "example": "I was in the first year last year.",
+            "exampleTr": "Geçen yıl birinci sınıftaydım."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "What year are you in?",
+            "tr": "Kaçıncı sınıftasın?"
+          },
+          {
+            "en": "I am in my second year.",
+            "tr": "İkinci sınıftayım."
+          },
+          {
+            "en": "My birthday is on the third of May.",
+            "tr": "Doğum günüm üç Mayıs'ta."
+          },
+          {
+            "en": "I was in the first year last year.",
+            "tr": "Geçen yıl birinci sınıftaydım."
+          },
+          {
+            "en": "Were you at the library yesterday?",
+            "tr": "Dün kütüphanede miydin?"
+          },
+          {
+            "en": "The exam was not difficult.",
+            "tr": "Sınav zor değildi."
+          },
+          {
+            "en": "They were very happy.",
+            "tr": "Onlar çok mutluydu."
+          },
+          {
+            "en": "My favourite subject is history.",
+            "tr": "En sevdiğim ders tarih."
+          }
+        ]
+      }
     },
     {
       "id": "u6",
@@ -55,7 +919,181 @@
       "title": "Who Did You Go With?",
       "examScope": "all",
       "focus": "Who Did You Go With?",
-      "content": {}
+      "content": {
+        "keyPoints": [
+          "Düzenli fiiller -ed alır: visited, stayed, studied.",
+          "Düzensiz fiiller ezberlenir: went, saw, had, bought, met, came, took.",
+          "Olumsuz: didn't + yalın fiil (didn't go).",
+          "Soru: Did + özne + yalın fiil? (Did you go?)",
+          "Geçmiş zaman ifadeleri: yesterday, last summer, two days ago."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"go\" fiilinin geçmiş hâli \"goed\"dir.",
+            "answer": false,
+            "explanation": "Düzensiz: went."
+          },
+          {
+            "statement": "\"I didn't went there.\" doğru bir cümledir.",
+            "answer": false,
+            "explanation": "didn't + yalın fiil: I didn't go."
+          },
+          {
+            "statement": "\"Did you see the castle?\" doğru bir sorudur.",
+            "answer": true
+          },
+          {
+            "statement": "\"study\" fiilinin geçmişi \"studied\"dır.",
+            "answer": true
+          },
+          {
+            "statement": "\"two days ago\" iki gün sonra demektir.",
+            "answer": false,
+            "explanation": "ago = önce."
+          },
+          {
+            "statement": "\"Who did you go with?\" \"Kiminle gittin?\" demektir.",
+            "answer": true
+          }
+        ]
+      },
+      "lang": {
+        "grammar": "## Konu: Geçmiş zaman (Past Simple)\nGeçmişte başlayıp bitmiş olaylar için: \"Geçen yaz Van'a gittim.\"\n## Düzenli fiiller: -ed\n- visit → visited, watch → watched, stay → stayed, study → studied, stop → stopped\n## Düzensiz fiiller (ezberlenmeli)\n- go → **went**, see → **saw**, have → **had**, eat → **ate**, take → **took**, buy → **bought**, come → **came**, meet → **met**\n## Olumsuz ve soru: did\n- `I didn't go to Ankara.` (did not + **yalın fiil**: \"didn't went\" yanlış; yanlış)\n- `Did you have a good time?` → `Yes, I did.` / `No, I didn't.`\n- `Who did you go with?` → `I went with my friends.` · `Where did you stay?` · `When did you come back?`\n## Zaman ifadeleri\n**yesterday**, **last summer**, **two weeks ago**, **in 2020**",
+        "vocab": [
+          {
+            "en": "went",
+            "tr": "gitti (go)",
+            "emoji": "🚶",
+            "example": "I went to Van last summer.",
+            "exampleTr": "Geçen yaz Van'a gittim."
+          },
+          {
+            "en": "saw",
+            "tr": "gördü (see)",
+            "emoji": "👀",
+            "example": "We saw Lake Van.",
+            "exampleTr": "Van Gölü'nü gördük."
+          },
+          {
+            "en": "had",
+            "tr": "sahipti, yedi (have)",
+            "emoji": "🥘",
+            "example": "We had a great time.",
+            "exampleTr": "Harika vakit geçirdik."
+          },
+          {
+            "en": "bought",
+            "tr": "satın aldı (buy)",
+            "emoji": "🛍️",
+            "example": "She bought a souvenir.",
+            "exampleTr": "O bir hediyelik eşya aldı."
+          },
+          {
+            "en": "met",
+            "tr": "tanıştı, buluştu (meet)",
+            "emoji": "🤗",
+            "example": "I met my cousins there.",
+            "exampleTr": "Kuzenlerimle orada buluştum."
+          },
+          {
+            "en": "visited",
+            "tr": "ziyaret etti",
+            "emoji": "🏰",
+            "example": "We visited a castle.",
+            "exampleTr": "Bir kaleyi ziyaret ettik."
+          },
+          {
+            "en": "stayed",
+            "tr": "kaldı",
+            "emoji": "🏨",
+            "example": "They stayed in a hotel.",
+            "exampleTr": "Bir otelde kaldılar."
+          },
+          {
+            "en": "holiday",
+            "tr": "tatil",
+            "emoji": "🏖️",
+            "example": "Did you have a nice holiday?",
+            "exampleTr": "Güzel bir tatil geçirdin mi?"
+          },
+          {
+            "en": "with",
+            "tr": "ile, birlikte",
+            "emoji": "👯",
+            "example": "Who did you go with?",
+            "exampleTr": "Kiminle gittin?"
+          },
+          {
+            "en": "last summer",
+            "tr": "geçen yaz",
+            "emoji": "☀️",
+            "example": "Where did you go last summer?",
+            "exampleTr": "Geçen yaz nereye gittin?"
+          },
+          {
+            "en": "ago",
+            "tr": "önce",
+            "emoji": "⏳",
+            "example": "I came back two days ago.",
+            "exampleTr": "İki gün önce döndüm."
+          },
+          {
+            "en": "yesterday",
+            "tr": "dün",
+            "emoji": "🗞️",
+            "example": "Did you study yesterday?",
+            "exampleTr": "Dün ders çalıştın mı?"
+          },
+          {
+            "en": "took photos",
+            "tr": "fotoğraf çekti",
+            "emoji": "📸",
+            "example": "We took a lot of photos.",
+            "exampleTr": "Bir sürü fotoğraf çektik."
+          },
+          {
+            "en": "came back",
+            "tr": "geri döndü",
+            "emoji": "↩️",
+            "example": "When did you come back?",
+            "exampleTr": "Ne zaman döndün?"
+          }
+        ],
+        "sentences": [
+          {
+            "en": "Who did you go with?",
+            "tr": "Kiminle gittin?"
+          },
+          {
+            "en": "I went with my brother.",
+            "tr": "Erkek kardeşimle gittim."
+          },
+          {
+            "en": "Where did you stay?",
+            "tr": "Nerede kaldınız?"
+          },
+          {
+            "en": "We stayed in a small hotel.",
+            "tr": "Küçük bir otelde kaldık."
+          },
+          {
+            "en": "Did you have a good time?",
+            "tr": "İyi vakit geçirdiniz mi?"
+          },
+          {
+            "en": "I did not buy anything.",
+            "tr": "Hiçbir şey satın almadım."
+          },
+          {
+            "en": "We saw Lake Van last summer.",
+            "tr": "Geçen yaz Van Gölü'nü gördük."
+          },
+          {
+            "en": "She came back two days ago.",
+            "tr": "O iki gün önce döndü."
+          }
+        ]
+      }
     },
     {
       "id": "u7",
@@ -63,7 +1101,173 @@
       "title": "What Were You Doing?",
       "examScope": "all",
       "focus": "What Were You Doing?",
-      "content": {}
+      "content": {
+        "keyPoints": [
+          "Past continuous: was/were + fiil-ing (I was reading).",
+          "Geçmişte belirli bir anda süren eylemi anlatır: At 8 p.m. I was studying.",
+          "when: süren eylemi kesen kısa eylemle (past simple) kullanılır.",
+          "while: aynı anda süren iki eylemde kullanılır."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"They was playing football.\" doğrudur.",
+            "answer": false,
+            "explanation": "They ile were: They were playing."
+          },
+          {
+            "statement": "\"I was reading when he called.\" cümlesinde uzun eylem past continuous'tur.",
+            "answer": true
+          },
+          {
+            "statement": "\"While\" iki eylemin aynı anda sürdüğünü anlatabilir.",
+            "answer": true
+          },
+          {
+            "statement": "\"What were you doing?\" sorusu geniş zaman sorusudur.",
+            "answer": false,
+            "explanation": "Geçmişte süren zaman sorusudur."
+          },
+          {
+            "statement": "\"It was snowing.\" \"Kar yağıyordu.\" demektir.",
+            "answer": true
+          },
+          {
+            "statement": "\"She wasn't sleep.\" doğru bir cümledir.",
+            "answer": false,
+            "explanation": "wasn't + fiil-ing: She wasn't sleeping."
+          }
+        ]
+      },
+      "lang": {
+        "grammar": "## Konu: Geçmişte süren zaman (Past Continuous)\nGeçmişte belirli bir anda **devam etmekte olan** eylem: \"Dün akşam saat 8'de ders çalışıyordum.\"\n**was / were + fiil-ing**\n- `I was studying at 8 p.m.` · `They were watching TV.`\n- Olumsuz: `She wasn't sleeping.` · `We weren't working.`\n- Soru: `What were you doing at nine o'clock?` → `I was having dinner.`\n\n## when ve while\n- Uzun süren eylem (past continuous) yarıda kesilir, kısa eylem (past simple) araya girer:\n  `I was walking home **when** it started to rain.` → Eve yürüyordum, (o sırada) yağmur başladı.\n- İki uzun eylem aynı anda: `**While** I was cooking, my sister was reading.`\n## İpucu\n\"-yordu / -iyordum\" → past continuous; tamamlanmış \"-di\" → past simple.",
+        "vocab": [
+          {
+            "en": "was doing",
+            "tr": "yapıyordu",
+            "emoji": "🔧",
+            "example": "What was he doing?",
+            "exampleTr": "O ne yapıyordu?"
+          },
+          {
+            "en": "were watching",
+            "tr": "izliyorlardı",
+            "emoji": "🍿",
+            "example": "They were watching a film.",
+            "exampleTr": "Film izliyorlardı."
+          },
+          {
+            "en": "sleeping",
+            "tr": "uyuyor(du)",
+            "emoji": "😴",
+            "example": "I was sleeping at midnight.",
+            "exampleTr": "Gece yarısı uyuyordum."
+          },
+          {
+            "en": "studying",
+            "tr": "ders çalışıyor(du)",
+            "emoji": "📓",
+            "example": "She was studying for the exam.",
+            "exampleTr": "Sınava çalışıyordu."
+          },
+          {
+            "en": "walking",
+            "tr": "yürüyor(du)",
+            "emoji": "🚶‍♀️",
+            "example": "I was walking home.",
+            "exampleTr": "Eve yürüyordum."
+          },
+          {
+            "en": "raining",
+            "tr": "yağmur yağıyor(du)",
+            "emoji": "🌧️",
+            "example": "It was raining all day.",
+            "exampleTr": "Bütün gün yağmur yağıyordu."
+          },
+          {
+            "en": "snowing",
+            "tr": "kar yağıyor(du)",
+            "emoji": "❄️",
+            "example": "It was snowing in Erzurum.",
+            "exampleTr": "Erzurum'da kar yağıyordu."
+          },
+          {
+            "en": "when",
+            "tr": "-dığında, iken",
+            "emoji": "⚡",
+            "example": "The phone rang when I was cooking.",
+            "exampleTr": "Yemek yaparken telefon çaldı."
+          },
+          {
+            "en": "while",
+            "tr": "-ken (sırasında)",
+            "emoji": "⏱️",
+            "example": "While I was reading, he was sleeping.",
+            "exampleTr": "Ben okurken o uyuyordu."
+          },
+          {
+            "en": "rang",
+            "tr": "(telefon) çaldı",
+            "emoji": "📞",
+            "example": "The phone rang at ten.",
+            "exampleTr": "Telefon onda çaldı."
+          },
+          {
+            "en": "at midnight",
+            "tr": "gece yarısı",
+            "emoji": "🌌",
+            "example": "What were you doing at midnight?",
+            "exampleTr": "Gece yarısı ne yapıyordun?"
+          },
+          {
+            "en": "having dinner",
+            "tr": "akşam yemeği yiyor(du)",
+            "emoji": "🍽️",
+            "example": "We were having dinner at eight.",
+            "exampleTr": "Saat sekizde akşam yemeği yiyorduk."
+          },
+          {
+            "en": "waiting",
+            "tr": "bekliyor(du)",
+            "emoji": "⌛",
+            "example": "I was waiting for the bus.",
+            "exampleTr": "Otobüsü bekliyordum."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "What were you doing at nine?",
+            "tr": "Saat dokuzda ne yapıyordun?"
+          },
+          {
+            "en": "I was studying for the exam.",
+            "tr": "Sınava çalışıyordum."
+          },
+          {
+            "en": "They were watching a film.",
+            "tr": "Film izliyorlardı."
+          },
+          {
+            "en": "She was not sleeping.",
+            "tr": "O uyumuyordu."
+          },
+          {
+            "en": "It was snowing in Erzurum.",
+            "tr": "Erzurum'da kar yağıyordu."
+          },
+          {
+            "en": "The phone rang when I was cooking.",
+            "tr": "Yemek yaparken telefon çaldı."
+          },
+          {
+            "en": "While I was reading, he was sleeping.",
+            "tr": "Ben okurken o uyuyordu."
+          },
+          {
+            "en": "Were you waiting for the bus?",
+            "tr": "Otobüsü mü bekliyordun?"
+          }
+        ]
+      }
     },
     {
       "id": "u8",
@@ -71,7 +1275,170 @@
       "title": "Where's He Gone?",
       "examScope": "final",
       "focus": "Where's He Gone?",
-      "content": {}
+      "content": {
+        "keyPoints": [
+          "Present perfect: have/has + fiilin 3. hâli (gone, seen, eaten).",
+          "has gone = gitti ve hâlâ orada; has been = gidip döndü.",
+          "just (az önce), already (çoktan), yet (henüz – olumsuz/soru), ever (hiç – soru), never (hiç).",
+          "Belli bir geçmiş zaman (yesterday, last year) varsa past simple kullanılır."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"He has gone to Ankara.\" cümlesine göre o şu an Ankara'dadır (dönmedi).",
+            "answer": true
+          },
+          {
+            "statement": "\"I have seen him yesterday.\" doğru bir cümledir.",
+            "answer": false,
+            "explanation": "Belli geçmiş zaman: I saw him yesterday."
+          },
+          {
+            "statement": "\"yet\" genellikle olumsuz ve soru cümlelerinde kullanılır.",
+            "answer": true
+          },
+          {
+            "statement": "\"She have finished.\" doğrudur.",
+            "answer": false,
+            "explanation": "She ile has."
+          },
+          {
+            "statement": "\"Have you ever been to Kars?\" sorusu hiç bulunup bulunmadığını sorar.",
+            "answer": true
+          },
+          {
+            "statement": "\"eat\" fiilinin 3. hâli \"ate\"dir.",
+            "answer": false,
+            "explanation": "ate 2. hâl; 3. hâl eaten."
+          }
+        ]
+      },
+      "lang": {
+        "grammar": "## Konu: Present Perfect (has/have + 3. hâl)\nGeçmişte olmuş ama **şimdiyle bağlantısı** olan olaylar: \"O dışarı çıktı (şu an burada değil).\"\n- `I have (I've) finished my homework.` · `He has (he's) gone to the market.`\n- Olumsuz: `I haven't seen him.` · Soru: `Have you ever been to İstanbul?` → `Yes, I have.`\n## gone ve been\n- `He has **gone** to Ankara.` → Ankara'ya gitti, **hâlâ orada** (dönmedi).\n- `He has **been** to Ankara.` → Ankara'da **bulundu**, gidip **döndü**.\n- `Where's he gone?` = `Where has he gone?` → Nereye gitti (şu an yok)?\n## just / already / yet / ever / never\n- `I have just eaten.` (az önce) · `She has already left.` (çoktan)\n- `Have you finished yet?` (soru: henüz) · `I haven't finished yet.` (olumsuz: henüz)\n- `Have you ever seen snow?` (hiç) · `I have never been to Japan.` (hiç ... değil)\n## Past simple ile farkı\nBelli geçmiş zaman varsa past simple: `I saw him **yesterday**.` (\"I have seen him yesterday\" yanlış; yanlış)",
+        "vocab": [
+          {
+            "en": "gone",
+            "tr": "gitmiş (go, 3. hâl)",
+            "emoji": "🏃",
+            "example": "He's gone to the market.",
+            "exampleTr": "Markete gitti (şu an yok)."
+          },
+          {
+            "en": "been",
+            "tr": "bulunmuş (be, 3. hâl)",
+            "emoji": "🧭",
+            "example": "I have been to Kars.",
+            "exampleTr": "Kars'ta bulundum."
+          },
+          {
+            "en": "just",
+            "tr": "az önce",
+            "example": "She has just arrived.",
+            "exampleTr": "Az önce geldi."
+          },
+          {
+            "en": "already",
+            "tr": "çoktan, zaten",
+            "emoji": "✔️",
+            "example": "I have already eaten.",
+            "exampleTr": "Ben çoktan yedim."
+          },
+          {
+            "en": "yet",
+            "tr": "henüz, daha",
+            "emoji": "⏸️",
+            "example": "I haven't finished yet.",
+            "exampleTr": "Henüz bitirmedim."
+          },
+          {
+            "en": "ever",
+            "tr": "hiç (soru)",
+            "emoji": "❓",
+            "example": "Have you ever seen the sea?",
+            "exampleTr": "Hiç deniz gördün mü?"
+          },
+          {
+            "en": "seen",
+            "tr": "görmüş (see)",
+            "emoji": "👁️",
+            "example": "I haven't seen him today.",
+            "exampleTr": "Onu bugün görmedim."
+          },
+          {
+            "en": "finished",
+            "tr": "bitirmiş",
+            "emoji": "🏁",
+            "example": "Have you finished your homework?",
+            "exampleTr": "Ödevini bitirdin mi?"
+          },
+          {
+            "en": "lost",
+            "tr": "kaybetmiş (lose)",
+            "emoji": "🔑",
+            "example": "I have lost my keys.",
+            "exampleTr": "Anahtarlarımı kaybettim."
+          },
+          {
+            "en": "has left",
+            "tr": "ayrıldı, gitti (leave)",
+            "example": "The bus has already left.",
+            "exampleTr": "Otobüs çoktan gitti."
+          },
+          {
+            "en": "written",
+            "tr": "yazmış (write)",
+            "emoji": "✍️",
+            "example": "She has written a letter.",
+            "exampleTr": "Bir mektup yazdı."
+          },
+          {
+            "en": "eaten",
+            "tr": "yemiş (eat)",
+            "example": "Have you eaten cağ kebabı?",
+            "exampleTr": "Cağ kebabı yedin mi?"
+          },
+          {
+            "en": "market",
+            "tr": "market, pazar",
+            "emoji": "🛒",
+            "example": "Mom has gone to the market.",
+            "exampleTr": "Annem markete gitti."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "Where's he gone?",
+            "tr": "O nereye gitti?"
+          },
+          {
+            "en": "He has gone to the market.",
+            "tr": "Markete gitti."
+          },
+          {
+            "en": "I have just finished my homework.",
+            "tr": "Ödevimi az önce bitirdim."
+          },
+          {
+            "en": "Have you ever been to İstanbul?",
+            "tr": "Hiç İstanbul'da bulundun mu?"
+          },
+          {
+            "en": "She has already left.",
+            "tr": "O çoktan ayrıldı."
+          },
+          {
+            "en": "I have not seen him yet.",
+            "tr": "Onu henüz görmedim."
+          },
+          {
+            "en": "We have lost our keys.",
+            "tr": "Anahtarlarımızı kaybettik."
+          },
+          {
+            "en": "I have never eaten sushi.",
+            "tr": "Hiç suşi yemedim."
+          }
+        ]
+      }
     },
     {
       "id": "u9",
@@ -79,7 +1446,173 @@
       "title": "How Long Have You Been Living In Erzurum?",
       "examScope": "final",
       "focus": "How Long Have You Been Living In Erzurum?",
-      "content": {}
+      "content": {
+        "keyPoints": [
+          "Present perfect continuous: have/has been + fiil-ing.",
+          "Geçmişte başlayıp hâlâ devam eden eylemi anlatır.",
+          "for + süre (for three years); since + başlangıç (since 2020).",
+          "How long...? sorusu süre sorar.",
+          "\"-dır/-dir\" anlamı şimdiki zamanla değil present perfect (continuous) ile verilir."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"I have been living here since five years.\" doğrudur.",
+            "answer": false,
+            "explanation": "Süre için for: for five years."
+          },
+          {
+            "statement": "\"since 2020\" 2020'den beri demektir.",
+            "answer": true
+          },
+          {
+            "statement": "\"She has been working all day.\" doğru bir cümledir.",
+            "answer": true
+          },
+          {
+            "statement": "\"I live here for three years.\" \"Üç yıldır burada yaşıyorum\" anlamında doğrudur.",
+            "answer": false,
+            "explanation": "Doğrusu: I have been living here for three years."
+          },
+          {
+            "statement": "\"How long\" süre sormak için kullanılır.",
+            "answer": true
+          },
+          {
+            "statement": "\"He have been waiting.\" doğrudur.",
+            "answer": false,
+            "explanation": "He ile has been."
+          }
+        ]
+      },
+      "lang": {
+        "grammar": "## Konu: Present Perfect Continuous, for / since ve How long?\nGeçmişte başlayıp **hâlâ devam eden** eylemler: \"Üç yıldır Erzurum'da yaşıyorum.\"\n**have/has been + fiil-ing**\n- `I have been living in Erzurum for three years.`\n- `She has been working here since 2020.`\n- Soru: `How long have you been living in Erzurum?` → Ne zamandır Erzurum'da yaşıyorsun?\n- Olumsuz: `I haven't been sleeping well.`\n## for ve since\n- **for** + süre: `for two hours`, `for ten years`, `for a long time`\n- **since** + başlangıç noktası: `since 2019`, `since Monday`, `since I was a child`\n## Sık hata\nTürkçedeki \"-dır, -dir\" şimdiki zamanla çevrilmez: \"I live here for three years.\" yanlış; → `I have been living here for three years.`\nDurum fiilleriyle (know, like, have = sahip olmak) present perfect kullanılır: `I have known him for years.`",
+        "vocab": [
+          {
+            "en": "how long",
+            "tr": "ne zamandır, ne kadar süre",
+            "emoji": "⏲️",
+            "example": "How long have you been waiting?",
+            "exampleTr": "Ne zamandır bekliyorsun?"
+          },
+          {
+            "en": "for",
+            "tr": "(süre) -dır, boyunca",
+            "emoji": "🕰️",
+            "example": "I have been living here for five years.",
+            "exampleTr": "Beş yıldır burada yaşıyorum."
+          },
+          {
+            "en": "since",
+            "tr": "-den beri",
+            "emoji": "📌",
+            "example": "She has been working since 2020.",
+            "exampleTr": "2020'den beri çalışıyor."
+          },
+          {
+            "en": "living",
+            "tr": "yaşıyor",
+            "emoji": "🏡",
+            "example": "We have been living in Erzurum.",
+            "exampleTr": "Erzurum'da yaşıyoruz."
+          },
+          {
+            "en": "working",
+            "tr": "çalışıyor",
+            "emoji": "💼",
+            "example": "He has been working all day.",
+            "exampleTr": "Bütün gün çalışıyor."
+          },
+          {
+            "en": "learning",
+            "tr": "öğreniyor",
+            "emoji": "🧠",
+            "example": "I have been learning English for a year.",
+            "exampleTr": "Bir yıldır İngilizce öğreniyorum."
+          },
+          {
+            "en": "have been waiting",
+            "tr": "bekliyor(dur)",
+            "emoji": "🪑",
+            "example": "We have been waiting for an hour.",
+            "exampleTr": "Bir saattir bekliyoruz."
+          },
+          {
+            "en": "known",
+            "tr": "tanımış, bilmiş (know)",
+            "emoji": "🫂",
+            "example": "I have known her since school.",
+            "exampleTr": "Onu okuldan beri tanıyorum."
+          },
+          {
+            "en": "neighbour",
+            "tr": "komşu",
+            "emoji": "🏘️",
+            "example": "Our neighbours have been living here for years.",
+            "exampleTr": "Komşularımız yıllardır burada yaşıyor."
+          },
+          {
+            "en": "move",
+            "tr": "taşınmak",
+            "emoji": "📦",
+            "example": "We moved to Erzurum in 2019.",
+            "exampleTr": "2019'da Erzurum'a taşındık."
+          },
+          {
+            "en": "cold",
+            "tr": "soğuk",
+            "emoji": "🌨️",
+            "example": "It has been very cold this week.",
+            "exampleTr": "Bu hafta hava çok soğuk."
+          },
+          {
+            "en": "a long time",
+            "tr": "uzun zaman",
+            "example": "I have been waiting for a long time.",
+            "exampleTr": "Uzun zamandır bekliyorum."
+          },
+          {
+            "en": "city",
+            "tr": "şehir",
+            "emoji": "🏙️",
+            "example": "Erzurum is a beautiful city.",
+            "exampleTr": "Erzurum güzel bir şehir."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "How long have you been living in Erzurum?",
+            "tr": "Ne zamandır Erzurum'da yaşıyorsun?"
+          },
+          {
+            "en": "I have been living here for three years.",
+            "tr": "Üç yıldır burada yaşıyorum."
+          },
+          {
+            "en": "She has been working since 2020.",
+            "tr": "2020'den beri çalışıyor."
+          },
+          {
+            "en": "We have been waiting for an hour.",
+            "tr": "Bir saattir bekliyoruz."
+          },
+          {
+            "en": "He has been learning English since September.",
+            "tr": "Eylülden beri İngilizce öğreniyor."
+          },
+          {
+            "en": "I have known him for a long time.",
+            "tr": "Onu uzun zamandır tanıyorum."
+          },
+          {
+            "en": "It has been snowing since morning.",
+            "tr": "Sabahtan beri kar yağıyor."
+          },
+          {
+            "en": "How long have you been studying?",
+            "tr": "Ne zamandır ders çalışıyorsun?"
+          }
+        ]
+      }
     },
     {
       "id": "u10",
@@ -87,7 +1620,170 @@
       "title": "They Had Left Before I Woke Up",
       "examScope": "final",
       "focus": "They Had Left Before I Woke Up",
-      "content": {}
+      "content": {
+        "keyPoints": [
+          "Past perfect: had + fiilin 3. hâli (had left, had seen).",
+          "Geçmişteki iki olaydan önce olanı anlatır; sonraki olay past simple olur.",
+          "before, after, by the time, already ile sık kullanılır.",
+          "had tüm şahıslarda aynıdır."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"They had left before I woke up.\" cümlesinde önce olan eylem \"left\"tir.",
+            "answer": true
+          },
+          {
+            "statement": "\"She had went home.\" doğru bir cümledir.",
+            "answer": false,
+            "explanation": "had + 3. hâl: had gone."
+          },
+          {
+            "statement": "Past perfect'te he/she/it ile \"has\" kullanılır.",
+            "answer": false,
+            "explanation": "Tüm şahıslarda had."
+          },
+          {
+            "statement": "\"By the time I arrived, they had gone.\" doğru bir cümledir.",
+            "answer": true
+          },
+          {
+            "statement": "\"I had never seen snow before.\" \"Daha önce hiç kar görmemiştim.\" demektir.",
+            "answer": true
+          },
+          {
+            "statement": "Past perfect, şu an devam eden eylemler için kullanılır.",
+            "answer": false,
+            "explanation": "Geçmişteki bir olaydan önce olanlar içindir."
+          }
+        ]
+      },
+      "lang": {
+        "grammar": "## Konu: Past Perfect (had + 3. hâl)\nGeçmişteki bir olaydan **daha önce** olmuş olayı anlatır (\"-mişti\").\n- `They **had left** before I **woke up**.` → Ben uyanmadan önce onlar gitmişti.\n  (önce: gitmişlerdi → past perfect; sonra: uyandım → past simple)\n- `When I arrived, the film **had** already **started**.` → Vardığımda film çoktan başlamıştı.\n- Olumsuz: `I hadn't seen the sea before.` · Soru: `Had you finished your homework?`\n## before / after / by the time\n- `**After** she **had finished** her work, she went home.`\n- `**By the time** we got to the station, the train **had left**.` → İstasyona vardığımızda tren gitmişti.\n## Not\nhad tüm şahıslarda aynıdır: `I/he/they had gone`. Kısaltma: `I'd gone`, `she'd left`.",
+        "vocab": [
+          {
+            "en": "had left",
+            "tr": "ayrılmıştı",
+            "emoji": "🚪",
+            "example": "They had left before I woke up.",
+            "exampleTr": "Ben uyanmadan önce gitmişlerdi."
+          },
+          {
+            "en": "woke up",
+            "tr": "uyandı",
+            "emoji": "⏰",
+            "example": "I woke up at nine.",
+            "exampleTr": "Dokuzda uyandım."
+          },
+          {
+            "en": "before",
+            "tr": "-den önce",
+            "example": "I had eaten before the lesson.",
+            "exampleTr": "Dersten önce yemiştim."
+          },
+          {
+            "en": "after",
+            "tr": "-den sonra",
+            "emoji": "⏭️",
+            "example": "After he had finished, he went out.",
+            "exampleTr": "Bitirdikten sonra dışarı çıktı."
+          },
+          {
+            "en": "by the time",
+            "tr": "-dığı zamana kadar",
+            "emoji": "⌚",
+            "example": "By the time I arrived, they had gone.",
+            "exampleTr": "Ben vardığımda gitmişlerdi."
+          },
+          {
+            "en": "had finished",
+            "tr": "bitirmişti",
+            "emoji": "🎯",
+            "example": "She had finished before nine.",
+            "exampleTr": "Dokuzdan önce bitirmişti."
+          },
+          {
+            "en": "started",
+            "tr": "başlamış",
+            "emoji": "▶️",
+            "example": "The lesson had started.",
+            "exampleTr": "Ders başlamıştı."
+          },
+          {
+            "en": "forgotten",
+            "tr": "unutmuş (forget)",
+            "emoji": "🤦",
+            "example": "I had forgotten my keys.",
+            "exampleTr": "Anahtarlarımı unutmuştum."
+          },
+          {
+            "en": "had missed",
+            "tr": "kaçırmıştı",
+            "example": "We had missed the bus.",
+            "exampleTr": "Otobüsü kaçırmıştık."
+          },
+          {
+            "en": "arrived",
+            "tr": "vardı",
+            "example": "When we arrived, the shop had closed.",
+            "exampleTr": "Vardığımızda dükkan kapanmıştı."
+          },
+          {
+            "en": "closed",
+            "tr": "kapanmış",
+            "emoji": "🔒",
+            "example": "The bank had closed.",
+            "exampleTr": "Banka kapanmıştı."
+          },
+          {
+            "en": "breakfast",
+            "tr": "kahvaltı",
+            "emoji": "🥐",
+            "example": "They had had breakfast before we came.",
+            "exampleTr": "Biz gelmeden kahvaltı etmişlerdi."
+          },
+          {
+            "en": "never before",
+            "tr": "daha önce hiç",
+            "emoji": "🆕",
+            "example": "I had never seen snow before.",
+            "exampleTr": "Daha önce hiç kar görmemiştim."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "They had left before I woke up.",
+            "tr": "Ben uyanmadan önce gitmişlerdi."
+          },
+          {
+            "en": "The film had already started.",
+            "tr": "Film çoktan başlamıştı."
+          },
+          {
+            "en": "By the time we arrived, the train had left.",
+            "tr": "Biz vardığımızda tren gitmişti."
+          },
+          {
+            "en": "I had forgotten my book.",
+            "tr": "Kitabımı unutmuştum."
+          },
+          {
+            "en": "She had not seen the sea before.",
+            "tr": "O daha önce denizi görmemişti."
+          },
+          {
+            "en": "After he had finished, he went home.",
+            "tr": "Bitirdikten sonra eve gitti."
+          },
+          {
+            "en": "Had you eaten before the exam?",
+            "tr": "Sınavdan önce yemek yemiş miydin?"
+          },
+          {
+            "en": "We had missed the last bus.",
+            "tr": "Son otobüsü kaçırmıştık."
+          }
+        ]
+      }
     },
     {
       "id": "u11",
@@ -95,7 +1791,185 @@
       "title": "I'll Have A Doner",
       "examScope": "final",
       "focus": "I'll Have A Doner",
-      "content": {}
+      "content": {
+        "keyPoints": [
+          "will + yalın fiil: anlık karar (I'll have...), teklif (I'll help you), tahmin (It will rain).",
+          "Olumsuz: won't = will not.",
+          "Önceden yapılmış plan için be going to kullanılır.",
+          "Restoranda: Are you ready to order? / I'll have... / Can I have the bill?"
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"I'll have a doner.\" cümlesinde will anlık bir kararı bildirir.",
+            "answer": true
+          },
+          {
+            "statement": "\"won't\" will not'un kısaltmasıdır.",
+            "answer": true
+          },
+          {
+            "statement": "\"She will comes tomorrow.\" doğrudur.",
+            "answer": false,
+            "explanation": "will + yalın fiil: will come."
+          },
+          {
+            "statement": "\"Can I have the bill?\" menüyü istemek demektir.",
+            "answer": false,
+            "explanation": "Hesabı istemek demektir."
+          },
+          {
+            "statement": "Önceden planlanmış niyet için \"be going to\" kullanılır.",
+            "answer": true
+          },
+          {
+            "statement": "\"waiter\" garson demektir.",
+            "answer": true
+          }
+        ]
+      },
+      "lang": {
+        "grammar": "## Konu: will (anlık karar, teklif, tahmin) ve restoranda sipariş\n## will + yalın fiil\n- **Anlık karar**: `I'll have a doner, please.` → Döner alayım. (siparişi o an veriyoruz)\n- **Teklif / söz**: `I'll help you.` · `I'll call you later.`\n- **Tahmin**: `It will rain tomorrow.`\n- Olumsuz: `won't` (will not): `I won't be late.` · Soru: `Will you come?` → `Yes, I will.`\n- Kısaltma: I'll, you'll, he'll, we'll, they'll\n## Restoranda\n- Garson: `Are you ready to order?` · `What would you like to drink?`\n- Müşteri: `I'll have the soup, please.` · `Can I have the bill, please?` (hesap) · `Could I have some water?`\n## will ve be going to\nÖnceden planlanmış niyet için **be going to**: `I'm going to visit my aunt this weekend.` (plan) — o an verilen karar için **will**.",
+        "vocab": [
+          {
+            "en": "doner",
+            "tr": "döner",
+            "emoji": "🌯",
+            "example": "I'll have a doner, please.",
+            "exampleTr": "Bir döner alayım lütfen."
+          },
+          {
+            "en": "menu",
+            "tr": "menü",
+            "emoji": "📋",
+            "example": "Can I see the menu?",
+            "exampleTr": "Menüyü görebilir miyim?"
+          },
+          {
+            "en": "order",
+            "tr": "sipariş vermek",
+            "emoji": "🧾",
+            "example": "Are you ready to order?",
+            "exampleTr": "Sipariş vermeye hazır mısınız?"
+          },
+          {
+            "en": "waiter",
+            "tr": "garson",
+            "emoji": "🤵",
+            "example": "The waiter brought the soup.",
+            "exampleTr": "Garson çorbayı getirdi."
+          },
+          {
+            "en": "bill",
+            "tr": "hesap",
+            "emoji": "💳",
+            "example": "Can I have the bill, please?",
+            "exampleTr": "Hesabı alabilir miyim?"
+          },
+          {
+            "en": "soup",
+            "tr": "çorba",
+            "emoji": "🍲",
+            "example": "I'll have the lentil soup.",
+            "exampleTr": "Mercimek çorbası alayım."
+          },
+          {
+            "en": "salad",
+            "tr": "salata",
+            "emoji": "🥗",
+            "example": "Would you like a salad?",
+            "exampleTr": "Salata ister misiniz?"
+          },
+          {
+            "en": "drink",
+            "tr": "içecek; içmek",
+            "emoji": "🥤",
+            "example": "What would you like to drink?",
+            "exampleTr": "Ne içmek istersiniz?"
+          },
+          {
+            "en": "ayran",
+            "tr": "ayran",
+            "emoji": "🥛",
+            "example": "An ayran, please.",
+            "exampleTr": "Bir ayran lütfen."
+          },
+          {
+            "en": "dessert",
+            "tr": "tatlı",
+            "emoji": "🍮",
+            "example": "We'll have baklava for dessert.",
+            "exampleTr": "Tatlı olarak baklava alacağız."
+          },
+          {
+            "en": "I'll",
+            "tr": "ben ...ecek(im)",
+            "emoji": "🙋‍♂️",
+            "alt": [
+              "I will"
+            ],
+            "example": "I'll help you.",
+            "exampleTr": "Sana yardım edeceğim."
+          },
+          {
+            "en": "won't",
+            "tr": "...meyecek",
+            "emoji": "🙅",
+            "alt": [
+              "will not"
+            ],
+            "example": "I won't be late.",
+            "exampleTr": "Geç kalmayacağım."
+          },
+          {
+            "en": "hungry",
+            "tr": "aç",
+            "emoji": "😋",
+            "example": "I'm hungry. I'll have a doner.",
+            "exampleTr": "Açım. Bir döner yiyeceğim."
+          },
+          {
+            "en": "delicious",
+            "tr": "lezzetli",
+            "emoji": "🤤",
+            "example": "The kebab was delicious.",
+            "exampleTr": "Kebap çok lezzetliydi."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "I'll have a doner, please.",
+            "tr": "Bir döner alayım lütfen."
+          },
+          {
+            "en": "Are you ready to order?",
+            "tr": "Sipariş vermeye hazır mısınız?"
+          },
+          {
+            "en": "What would you like to drink?",
+            "tr": "Ne içmek istersiniz?"
+          },
+          {
+            "en": "Can I have the bill, please?",
+            "tr": "Hesabı alabilir miyim lütfen?"
+          },
+          {
+            "en": "I'll help you with your bags.",
+            "tr": "Çantalarına yardım edeyim."
+          },
+          {
+            "en": "It will snow tomorrow.",
+            "tr": "Yarın kar yağacak."
+          },
+          {
+            "en": "I won't be late.",
+            "tr": "Geç kalmayacağım."
+          },
+          {
+            "en": "We will have baklava for dessert.",
+            "tr": "Tatlı olarak baklava alacağız."
+          }
+        ]
+      }
     },
     {
       "id": "u12",
@@ -103,7 +1977,178 @@
       "title": "It's On The Left",
       "examScope": "final",
       "focus": "It's On The Left",
-      "content": {}
+      "content": {
+        "keyPoints": [
+          "Emir cümleleri yalın fiille başlar: Go, Turn, Take; olumsuzu Don't ile.",
+          "on the left / on the right = solda / sağda.",
+          "opposite (karşısında), next to (yanında), between (arasında), on the corner (köşede).",
+          "Yol sorma: How can I get to...? / Where is...? / Is there a ... near here?"
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"opposite\" yanında demektir.",
+            "answer": false,
+            "explanation": "Karşısında demektir; yanında = next to."
+          },
+          {
+            "statement": "\"Turn left.\" bir emir cümlesidir.",
+            "answer": true
+          },
+          {
+            "statement": "\"It's on the right.\" \"Sağda.\" demektir.",
+            "answer": true
+          },
+          {
+            "statement": "\"between\" iki şeyin arasında demektir.",
+            "answer": true
+          },
+          {
+            "statement": "\"Don't turn here.\" olumlu bir emir cümlesidir.",
+            "answer": false,
+            "explanation": "Olumsuz emirdir."
+          },
+          {
+            "statement": "\"It's a five-minute walk.\" çok uzak olduğunu anlatır.",
+            "answer": false,
+            "explanation": "Beş dakikalık yürüme mesafesi, yakın demektir."
+          }
+        ]
+      },
+      "lang": {
+        "grammar": "## Konu: Yol tarifi, yer edatları ve emir cümleleri\n## Yol sorma\n- `Excuse me, how can I get to the museum?` · `Where is the post office?` · `Is there a pharmacy near here?`\n## Yol tarifi (emir cümleleri yalın fiille başlar)\n- `Go straight on.` (düz git) · `Turn left / right.` (sola/sağa dön)\n- `Take the first street on the left.` (soldaki ilk sokağa gir)\n- `Go past the bank.` (bankayı geç) · `Cross the road.` (karşıya geç)\n- Olumsuz emir: `Don't turn here.`\n## Yer edatları\n- `It's **on the left / on the right**.` (solda/sağda)\n- `**next to**` (yanında) · `**opposite**` (karşısında) · `**between**` (arasında) · `**behind**` (arkasında) · `**in front of**` (önünde) · `**on the corner**` (köşede)\n- `The bank is **opposite** the hospital.` · `The café is **between** the bank and the cinema.`\n## Uzaklık\n`It's near / far.` · `It's a five-minute walk.` (5 dakikalık yürüme mesafesi)",
+        "vocab": [
+          {
+            "en": "left",
+            "tr": "sol",
+            "emoji": "⬅️",
+            "example": "It's on the left.",
+            "exampleTr": "Solda."
+          },
+          {
+            "en": "right",
+            "tr": "sağ",
+            "example": "Turn right at the bank.",
+            "exampleTr": "Bankadan sağa dön."
+          },
+          {
+            "en": "straight on",
+            "tr": "dümdüz",
+            "emoji": "⬆️",
+            "example": "Go straight on.",
+            "exampleTr": "Dümdüz git."
+          },
+          {
+            "en": "turn",
+            "tr": "dönmek",
+            "emoji": "↪️",
+            "example": "Turn left at the corner.",
+            "exampleTr": "Köşeden sola dön."
+          },
+          {
+            "en": "opposite",
+            "tr": "karşısında",
+            "emoji": "🔃",
+            "example": "The bank is opposite the hotel.",
+            "exampleTr": "Banka otelin karşısında."
+          },
+          {
+            "en": "next to",
+            "tr": "yanında",
+            "emoji": "↔️",
+            "example": "The café is next to the cinema.",
+            "exampleTr": "Kafe sinemanın yanında."
+          },
+          {
+            "en": "between",
+            "tr": "arasında",
+            "example": "It is between the bank and the school.",
+            "exampleTr": "Banka ile okulun arasında."
+          },
+          {
+            "en": "corner",
+            "tr": "köşe",
+            "emoji": "📐",
+            "example": "The pharmacy is on the corner.",
+            "exampleTr": "Eczane köşede."
+          },
+          {
+            "en": "museum",
+            "tr": "müze",
+            "emoji": "🖼️",
+            "example": "How can I get to the museum?",
+            "exampleTr": "Müzeye nasıl gidebilirim?"
+          },
+          {
+            "en": "pharmacy",
+            "tr": "eczane",
+            "emoji": "💊",
+            "example": "Is there a pharmacy near here?",
+            "exampleTr": "Buralarda eczane var mı?"
+          },
+          {
+            "en": "post office",
+            "tr": "postane",
+            "emoji": "📮",
+            "example": "Where is the post office?",
+            "exampleTr": "Postane nerede?"
+          },
+          {
+            "en": "cross",
+            "tr": "karşıya geçmek",
+            "emoji": "🚸",
+            "example": "Cross the road at the lights.",
+            "exampleTr": "Işıklardan karşıya geç."
+          },
+          {
+            "en": "near",
+            "tr": "yakın",
+            "emoji": "🤏",
+            "example": "It's near the station.",
+            "exampleTr": "İstasyona yakın."
+          },
+          {
+            "en": "far",
+            "tr": "uzak",
+            "emoji": "🔭",
+            "example": "Is it far from here?",
+            "exampleTr": "Buradan uzak mı?"
+          }
+        ],
+        "sentences": [
+          {
+            "en": "It's on the left.",
+            "tr": "Solda."
+          },
+          {
+            "en": "Excuse me, where is the museum?",
+            "tr": "Affedersiniz, müze nerede?"
+          },
+          {
+            "en": "Go straight on and turn right.",
+            "tr": "Dümdüz git ve sağa dön."
+          },
+          {
+            "en": "The bank is opposite the hospital.",
+            "tr": "Banka hastanenin karşısında."
+          },
+          {
+            "en": "The pharmacy is on the corner.",
+            "tr": "Eczane köşede."
+          },
+          {
+            "en": "Take the first street on the left.",
+            "tr": "Soldaki ilk sokağa gir."
+          },
+          {
+            "en": "Is it far from here?",
+            "tr": "Buradan uzak mı?"
+          },
+          {
+            "en": "It's a five-minute walk.",
+            "tr": "Beş dakikalık yürüme mesafesi."
+          }
+        ]
+      }
     },
     {
       "id": "u13",
@@ -111,7 +2156,181 @@
       "title": "The Bus Left On Time",
       "examScope": "final",
       "focus": "The Bus Left On Time",
-      "content": {}
+      "content": {
+        "keyPoints": [
+          "on time = tam zamanında; in time = yetişecek zamanda.",
+          "Durum zarfı çoğunlukla sıfat + -ly: quickly, carefully.",
+          "good → well; fast, hard, late değişmez.",
+          "Sıfat ismi, zarf fiili niteler: a careful driver / drive carefully.",
+          "Ulaşım: by bus, by train; ama on foot."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"She speaks English good.\" doğru bir cümledir.",
+            "answer": false,
+            "explanation": "Zarf gerekir: well."
+          },
+          {
+            "statement": "\"The bus left on time.\" otobüsün tam saatinde kalktığını anlatır.",
+            "answer": true
+          },
+          {
+            "statement": "\"fast\" kelimesinin zarf hâli \"fastly\"dir.",
+            "answer": false,
+            "explanation": "fast hem sıfat hem zarftır."
+          },
+          {
+            "statement": "\"carefully\" dikkatlice demektir.",
+            "answer": true
+          },
+          {
+            "statement": "Yürüyerek gitmek \"by foot\" diye söylenir.",
+            "answer": false,
+            "explanation": "Doğrusu \"on foot\"."
+          },
+          {
+            "statement": "\"We arrived in time for the film.\" filme yetiştiğimizi anlatır.",
+            "answer": true
+          }
+        ]
+      },
+      "lang": {
+        "grammar": "## Konu: Ulaşım, zaman ifadeleri ve durum zarfları (geçmiş zamanda anlatım)\n## Zaman ifadeleri\n- **on time**: tam zamanında (plana göre) → `The bus left on time.`\n- **in time**: yetişecek zamanda → `We arrived in time for the film.`\n- **late / early**: geç / erken → `The train was late.`\n## Durum zarfları (nasıl?)\nSıfat + **-ly**: quick → **quickly**, slow → **slowly**, careful → **carefully**, quiet → **quietly**\n- Düzensiz: good → **well**, fast → **fast**, hard → **hard**, late → **late**\n- `The driver drove carefully.` · `She speaks English well.` (\"speaks good\" yanlış; yanlış)\n- Sıfat ismi niteler (`a careful driver`), zarf fiili niteler (`He drives carefully.`)\n## Geçmiş zamanda anlatım\n`The bus left on time, but it moved slowly because of the snow. We arrived late.`\nUlaşım: `by bus / by train / by car` (ile), ama `on foot` (yürüyerek).",
+        "vocab": [
+          {
+            "en": "on time",
+            "tr": "tam zamanında",
+            "emoji": "🕗",
+            "example": "The bus left on time.",
+            "exampleTr": "Otobüs tam zamanında kalktı."
+          },
+          {
+            "en": "in time",
+            "tr": "zamanında, yetişerek",
+            "emoji": "🏃‍♂️",
+            "example": "We arrived in time for the film.",
+            "exampleTr": "Filme yetiştik."
+          },
+          {
+            "en": "late",
+            "tr": "geç",
+            "emoji": "🐌",
+            "example": "The train was late.",
+            "exampleTr": "Tren gecikti."
+          },
+          {
+            "en": "early",
+            "tr": "erken",
+            "emoji": "🌅",
+            "example": "I got up early.",
+            "exampleTr": "Erken kalktım."
+          },
+          {
+            "en": "bus",
+            "tr": "otobüs",
+            "emoji": "🚌",
+            "example": "I go to work by bus.",
+            "exampleTr": "İşe otobüsle giderim."
+          },
+          {
+            "en": "driver",
+            "tr": "sürücü, şoför",
+            "emoji": "🧑‍✈️",
+            "example": "The driver drove carefully.",
+            "exampleTr": "Şoför dikkatli sürdü."
+          },
+          {
+            "en": "quickly",
+            "tr": "hızlıca",
+            "emoji": "💨",
+            "example": "She walked quickly.",
+            "exampleTr": "Hızlıca yürüdü."
+          },
+          {
+            "en": "slowly",
+            "tr": "yavaşça",
+            "emoji": "🐢",
+            "example": "The bus moved slowly in the snow.",
+            "exampleTr": "Otobüs karda yavaşça ilerledi."
+          },
+          {
+            "en": "carefully",
+            "tr": "dikkatlice",
+            "emoji": "🦺",
+            "example": "Drive carefully!",
+            "exampleTr": "Dikkatli sür!"
+          },
+          {
+            "en": "well",
+            "tr": "iyi (zarf)",
+            "emoji": "🌟",
+            "example": "He speaks English well.",
+            "exampleTr": "İngilizceyi iyi konuşur."
+          },
+          {
+            "en": "on foot",
+            "tr": "yürüyerek",
+            "emoji": "👣",
+            "example": "I came on foot.",
+            "exampleTr": "Yürüyerek geldim."
+          },
+          {
+            "en": "traffic",
+            "tr": "trafik",
+            "emoji": "🚦",
+            "example": "There was a lot of traffic.",
+            "exampleTr": "Çok trafik vardı."
+          },
+          {
+            "en": "missed the bus",
+            "tr": "otobüsü kaçırdı",
+            "emoji": "😩",
+            "example": "I missed the bus.",
+            "exampleTr": "Otobüsü kaçırdım."
+          },
+          {
+            "en": "got on",
+            "tr": "(araca) bindi",
+            "emoji": "🚏",
+            "example": "We got on the bus at eight.",
+            "exampleTr": "Sekizde otobüse bindik."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "The bus left on time.",
+            "tr": "Otobüs tam zamanında kalktı."
+          },
+          {
+            "en": "We arrived in time for the lesson.",
+            "tr": "Derse yetiştik."
+          },
+          {
+            "en": "The train was late because of the snow.",
+            "tr": "Tren kar yüzünden gecikti."
+          },
+          {
+            "en": "The driver drove carefully.",
+            "tr": "Şoför dikkatli sürdü."
+          },
+          {
+            "en": "She speaks English very well.",
+            "tr": "O İngilizceyi çok iyi konuşur."
+          },
+          {
+            "en": "I missed the bus this morning.",
+            "tr": "Bu sabah otobüsü kaçırdım."
+          },
+          {
+            "en": "We went to school on foot.",
+            "tr": "Okula yürüyerek gittik."
+          },
+          {
+            "en": "The bus moved slowly.",
+            "tr": "Otobüs yavaşça ilerledi."
+          }
+        ]
+      }
     },
     {
       "id": "u14",
@@ -119,7 +2338,181 @@
       "title": "Mount Ararat Is The Highest",
       "examScope": "final",
       "focus": "Mount Ararat Is The Highest",
-      "content": {}
+      "content": {
+        "keyPoints": [
+          "Kısa sıfatlar: -er than / the -est (higher, the highest).",
+          "Uzun sıfatlar: more ... than / the most ... (more beautiful, the most beautiful).",
+          "Düzensiz: good-better-the best, bad-worse-the worst.",
+          "Eşitlik: as ... as (as cold as).",
+          "İki derece birlikte kullanılmaz: \"more colder\" yanlıştır."
+        ],
+        "trueFalse": [
+          {
+            "statement": "\"Mount Ararat is the highest mountain in Turkey.\" cümlesi üstünlük derecesidir.",
+            "answer": true
+          },
+          {
+            "statement": "\"Erzurum is more colder than İzmir.\" doğrudur.",
+            "answer": false,
+            "explanation": "colder yeterli; more eklenmez."
+          },
+          {
+            "statement": "\"good\" sıfatının üstünlük derecesi \"the goodest\"tir.",
+            "answer": false,
+            "explanation": "Düzensiz: the best."
+          },
+          {
+            "statement": "\"beautiful\" gibi uzun sıfatlar \"more / the most\" ile derecelendirilir.",
+            "answer": true
+          },
+          {
+            "statement": "\"Kars is as cold as Erzurum.\" iki şehrin eşit derecede soğuk olduğunu söyler.",
+            "answer": true
+          },
+          {
+            "statement": "\"big\" sıfatının karşılaştırma hâli \"biger\"dir.",
+            "answer": false,
+            "explanation": "Ünsüz ikilenir: bigger."
+          }
+        ]
+      },
+      "lang": {
+        "grammar": "## Konu: Karşılaştırma (comparative) ve üstünlük (superlative) dereceleri\n## Kısa sıfatlar (tek heceli)\n- **-er (than)** / **the -est**: high → higher → **the highest**; cold → colder → the coldest; big → bigger → the biggest (ünsüz ikilenir)\n- -y ile biten: easy → easier → the easiest; happy → happier → the happiest\n## Uzun sıfatlar (iki+ heceli)\n- **more ... (than)** / **the most ...**: beautiful → more beautiful → the most beautiful; expensive → more expensive\n## Düzensizler\ngood → better → **the best** · bad → worse → **the worst** · far → farther/further → the farthest\n## Kullanım\n- `Erzurum is **colder than** İzmir.`\n- `Mount Ararat is **the highest** mountain in Turkey.` (Ağrı Dağı Türkiye'nin en yüksek dağıdır, 5.137 m)\n- `Lake Van is **the largest** lake in Turkey.`\n- Eşitlik: `as ... as` → `Kars is **as cold as** Erzurum.` · `not as ... as`\nSık hata: \"more colder\" yanlış;, \"the most highest\" yanlış; (iki derece birden kullanılmaz).",
+        "vocab": [
+          {
+            "en": "mountain",
+            "tr": "dağ",
+            "emoji": "🏔️",
+            "example": "Mount Ararat is the highest mountain in Turkey.",
+            "exampleTr": "Ağrı Dağı Türkiye'nin en yüksek dağıdır."
+          },
+          {
+            "en": "highest",
+            "tr": "en yüksek",
+            "emoji": "📈",
+            "example": "It is the highest building in the city.",
+            "exampleTr": "Şehrin en yüksek binası."
+          },
+          {
+            "en": "higher",
+            "tr": "daha yüksek",
+            "emoji": "⏫",
+            "example": "Ararat is higher than Erciyes.",
+            "exampleTr": "Ağrı Dağı Erciyes'ten daha yüksektir."
+          },
+          {
+            "en": "colder",
+            "tr": "daha soğuk",
+            "emoji": "🥶",
+            "example": "Erzurum is colder than Antalya.",
+            "exampleTr": "Erzurum Antalya'dan daha soğuktur."
+          },
+          {
+            "en": "the largest",
+            "tr": "en büyük (alan)",
+            "emoji": "🌊",
+            "example": "Lake Van is the largest lake in Turkey.",
+            "exampleTr": "Van Gölü Türkiye'nin en büyük gölüdür."
+          },
+          {
+            "en": "longest",
+            "tr": "en uzun",
+            "emoji": "🏞️",
+            "example": "The Kızılırmak is the longest river in Turkey.",
+            "exampleTr": "Kızılırmak Türkiye'nin en uzun nehridir."
+          },
+          {
+            "en": "more beautiful",
+            "tr": "daha güzel",
+            "emoji": "🌸",
+            "example": "Spring is more beautiful than winter.",
+            "exampleTr": "İlkbahar kıştan daha güzeldir."
+          },
+          {
+            "en": "the most expensive",
+            "tr": "en pahalı",
+            "emoji": "💎",
+            "example": "This is the most expensive phone.",
+            "exampleTr": "Bu en pahalı telefon."
+          },
+          {
+            "en": "better",
+            "tr": "daha iyi",
+            "emoji": "📶",
+            "example": "Your English is better than mine.",
+            "exampleTr": "Senin İngilizcen benimkinden iyi."
+          },
+          {
+            "en": "the best",
+            "tr": "en iyi",
+            "emoji": "🏆",
+            "example": "She is the best student in the class.",
+            "exampleTr": "O sınıfın en iyi öğrencisi."
+          },
+          {
+            "en": "worse",
+            "tr": "daha kötü",
+            "emoji": "👎",
+            "example": "The weather is worse today.",
+            "exampleTr": "Bugün hava daha kötü."
+          },
+          {
+            "en": "than",
+            "tr": "-den (daha)",
+            "emoji": "⚖️",
+            "example": "A car is faster than a bike.",
+            "exampleTr": "Araba bisikletten daha hızlıdır."
+          },
+          {
+            "en": "lake",
+            "tr": "göl",
+            "emoji": "🏕️",
+            "example": "Lake Van is very big.",
+            "exampleTr": "Van Gölü çok büyüktür."
+          },
+          {
+            "en": "as cold as",
+            "tr": "... kadar soğuk",
+            "emoji": "🧊",
+            "example": "Kars is as cold as Erzurum.",
+            "exampleTr": "Kars Erzurum kadar soğuktur."
+          }
+        ],
+        "sentences": [
+          {
+            "en": "Mount Ararat is the highest mountain in Turkey.",
+            "tr": "Ağrı Dağı Türkiye'nin en yüksek dağıdır."
+          },
+          {
+            "en": "Erzurum is colder than İzmir.",
+            "tr": "Erzurum İzmir'den daha soğuktur."
+          },
+          {
+            "en": "Lake Van is the largest lake in Turkey.",
+            "tr": "Van Gölü Türkiye'nin en büyük gölüdür."
+          },
+          {
+            "en": "This book is more interesting than that one.",
+            "tr": "Bu kitap şundan daha ilginç."
+          },
+          {
+            "en": "She is the best student in our class.",
+            "tr": "O sınıfımızın en iyi öğrencisi."
+          },
+          {
+            "en": "Kars is as cold as Erzurum.",
+            "tr": "Kars Erzurum kadar soğuktur."
+          },
+          {
+            "en": "My phone is cheaper than yours.",
+            "tr": "Benim telefonum seninkinden daha ucuz."
+          },
+          {
+            "en": "Today is worse than yesterday.",
+            "tr": "Bugün dünden daha kötü."
+          }
+        ]
+      }
     }
   ]
 }

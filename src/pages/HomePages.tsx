@@ -5,7 +5,7 @@ import { QuizRunner } from '../activities/QuizRunner'
 import { activityMeta } from '../activities/registry'
 import { Page } from '../components/Layout'
 import { BackHeader, Empty } from '../components/ui'
-import { useCourses } from '../store/courses'
+import { readyUnitCount, useCourses } from '../store/courses'
 import { progressStore, recordSession, startOfWeek } from '../store/progress'
 import { applyTheme, settingsStore } from '../store/settings'
 import type { QuestionKind, QuestionRef } from '../types'
@@ -64,8 +64,11 @@ export function HomePage() {
         </Link>
       </div>
       <LanguageHomeCard />
-      <h2 className="section-title">Derslerim</h2>
-      <CourseList courses={courses} />
+      <div className="row gap">
+        <h2 className="section-title grow">Çalışmaya hazır dersler</h2>
+        <Link to="/ogrenme" className="link small">Tüm dersler →</Link>
+      </div>
+      <CourseList courses={courses.filter((c) => readyUnitCount(c) > 0)} />
     </Page>
   )
 }

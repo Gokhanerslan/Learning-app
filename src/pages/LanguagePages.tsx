@@ -57,7 +57,7 @@ export function LanguageReviewPage() {
 
 /** Ana sayfadaki dil kartı: seri, günlük hedef, tekrar bekleyen kelimeler */
 export function LanguageHomeCard() {
-  const courses = useCourses().filter((c) => c.language)
+  const courses = useCourses().filter((c) => c.language && c.units.some((u) => u.lang))
   const s = langStore.use()
   if (!courses.length) return null
   const xpToday = s.xp[today()] ?? 0

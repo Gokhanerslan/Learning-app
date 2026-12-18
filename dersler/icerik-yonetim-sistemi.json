@@ -1,0 +1,121 @@
+{
+  "id": "icerik-yonetim-sistemi",
+  "code": "BİL2010",
+  "title": "İçerik Yönetim Sistemi",
+  "term": "2. Sınıf · Bahar (IV. Yarıyıl)",
+  "description": "BİL2010 · 2. Sınıf · Bahar (IV. Yarıyıl) · 2 kredi, 3 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "İçerik Yönetim Sistemi Tanıtımı, Türleri ve Güncel Kullanımları",
+      "examScope": "all",
+      "focus": "İçerik Yönetim Sistemi Tanıtımı, Türleri ve Güncel Kullanımları",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Seçilen İçerik Yönetim Sisteminin Kurulumu",
+      "examScope": "all",
+      "focus": "Seçilen İçerik Yönetim Sisteminin Kurulumu",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "İçerik Yönetim Sistemi Arayüzünü Tanıma",
+      "examScope": "all",
+      "focus": "İçerik Yönetim Sistemi Arayüzünü Tanıma",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "İçerik Yönetim Sistemleri Genel Ayarlar Yapılandırılması ve Kullanıcı Rolleri",
+      "examScope": "all",
+      "focus": "İçerik Yönetim Sistemleri Genel Ayarlar Yapılandırılması ve Kullanıcı Rolleri",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "İçerik Yönetim Sisteminde Sayfalar, Yazılar ve Yorumlar ile Çalışma",
+      "examScope": "all",
+      "focus": "İçerik Yönetim Sisteminde Sayfalar, Yazılar ve Yorumlar ile Çalışma",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "İçerik Yönetim Sisteminin Ortam, Kategori, Etiket Yöneticisini Kullanma ve Menü Düzenleme",
+      "examScope": "all",
+      "focus": "İçerik Yönetim Sisteminin Ortam, Kategori, Etiket Yöneticisini Kullanma ve Menü Düzenleme",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "İçerik Yönetim Sisteminde Araçlar ve Bileşenleri Kullanma",
+      "examScope": "all",
+      "focus": "İçerik Yönetim Sisteminde Araçlar ve Bileşenleri Kullanma",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "İçerik Yönetim Sisteminde Şablonları Kullanma",
+      "examScope": "final",
+      "focus": "İçerik Yönetim Sisteminde Şablonları Kullanma",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "İçerik Yönetim Sisteminde Eklenti Kurulumu ve Kullanımı",
+      "examScope": "final",
+      "focus": "İçerik Yönetim Sisteminde Eklenti Kurulumu ve Kullanımı",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "İçerik Yönetim Sisteminde Eklenti ile Çoklu Dil Oluşturma",
+      "examScope": "final",
+      "focus": "İçerik Yönetim Sisteminde Eklenti ile Çoklu Dil Oluşturma",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Elementor Eklenti ve Elementlerinin Kullanımı I",
+      "examScope": "final",
+      "focus": "Elementor Eklenti ve Elementlerinin Kullanımı I",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "Elementor Eklenti ve Elementlerinin Kullanımı II",
+      "examScope": "final",
+      "focus": "Elementor Eklenti ve Elementlerinin Kullanımı II",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "İçerik Yönetim Sisteminde Eklenti ile Arama Motoru Optimizasyonu ve SEO",
+      "examScope": "final",
+      "focus": "İçerik Yönetim Sisteminde Eklenti ile Arama Motoru Optimizasyonu ve SEO",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "İçerik Yönetim Sisteminde Yedekleme ve Yayınlama",
+      "examScope": "final",
+      "focus": "İçerik Yönetim Sisteminde Yedekleme ve Yayınlama",
+      "content": {}
+    }
+  ]
+}

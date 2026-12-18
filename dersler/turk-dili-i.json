@@ -1,0 +1,121 @@
+{
+  "id": "turk-dili-i",
+  "code": "ORT1001",
+  "title": "Türk Dili I",
+  "term": "1. Sınıf · Güz (I. Yarıyıl)",
+  "description": "ORT1001 · 1. Sınıf · Güz (I. Yarıyıl) · 2 kredi, 3 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Dil Nedir? Dilin Tanımı ve Önemi",
+      "examScope": "all",
+      "focus": "Dil Nedir? Dilin Tanımı ve Önemi",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Dil - Kültür",
+      "examScope": "all",
+      "focus": "Dil - Kültür",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "Dil Aileleri-Dil Grupları/ Türkçenin Dünya Dilleri Arasındaki Yeri",
+      "examScope": "all",
+      "focus": "Dil Aileleri-Dil Grupları/ Türkçenin Dünya Dilleri Arasındaki Yeri",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "Dil Türleri (Lehçe, Şive, Ağız)",
+      "examScope": "all",
+      "focus": "Dil Türleri (Lehçe, Şive, Ağız)",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "Türkçenin Söz Varlığı",
+      "examScope": "all",
+      "focus": "Türkçenin Söz Varlığı",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "Türkçenin Ses Özellikleri",
+      "examScope": "all",
+      "focus": "Türkçenin Ses Özellikleri",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "Kelime Bilgisi ve Ekler",
+      "examScope": "all",
+      "focus": "Kelime Bilgisi ve Ekler",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Kelimede Anlam",
+      "examScope": "final",
+      "focus": "Kelimede Anlam",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Kalıplaşmış İfadeler",
+      "examScope": "final",
+      "focus": "Kalıplaşmış İfadeler",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Türkçede Vurgu ve Tonlama",
+      "examScope": "final",
+      "focus": "Türkçede Vurgu ve Tonlama",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Cümlenin Ögeleri",
+      "examScope": "final",
+      "focus": "Cümlenin Ögeleri",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "Cümle Çeşitleri I",
+      "examScope": "final",
+      "focus": "Cümle Çeşitleri I",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "Cümle Çeşitleri II",
+      "examScope": "final",
+      "focus": "Cümle Çeşitleri II",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Örnek Cümle Çözümlemeleri",
+      "examScope": "final",
+      "focus": "Örnek Cümle Çözümlemeleri",
+      "content": {}
+    }
+  ]
+}

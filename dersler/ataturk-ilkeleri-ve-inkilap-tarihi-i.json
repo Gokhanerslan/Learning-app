@@ -1,0 +1,121 @@
+{
+  "id": "ataturk-ilkeleri-ve-inkilap-tarihi-i",
+  "code": "ORT2001",
+  "title": "Atatürk İlkeleri ve İnkılap Tarihi I",
+  "term": "2. Sınıf · Güz (III. Yarıyıl)",
+  "description": "ORT2001 · 2. Sınıf · Güz (III. Yarıyıl) · 2 kredi, 3 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Amaç ve Kavramlar",
+      "examScope": "all",
+      "focus": "Amaç ve Kavramlar",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Osmanlı Devleti’nin Çöküş Süreci",
+      "examScope": "all",
+      "focus": "Osmanlı Devleti’nin Çöküş Süreci",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "Osmanlı Devleti’nde Yenileşme Hareketleri",
+      "examScope": "all",
+      "focus": "Osmanlı Devleti’nde Yenileşme Hareketleri",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "II. Meşrutiyet Dönemi ve Fikir Hareketleri",
+      "examScope": "all",
+      "focus": "II. Meşrutiyet Dönemi ve Fikir Hareketleri",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "Trablusgarp – Balkan Savaşları ve I. Dünya Savaşı'nın Sebepleri",
+      "examScope": "all",
+      "focus": "Trablusgarp – Balkan Savaşları ve I. Dünya Savaşı'nın Sebepleri",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "I. Dünya Savaşı ve Osmanlı Devleti",
+      "examScope": "all",
+      "focus": "I. Dünya Savaşı ve Osmanlı Devleti",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "I. Dünya Savaşı’nın Sona Ermesi",
+      "examScope": "all",
+      "focus": "I. Dünya Savaşı’nın Sona Ermesi",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Mondros Mütarekesi Sonrası Genel Durum ve Kurulan Cemiyetler",
+      "examScope": "final",
+      "focus": "Mondros Mütarekesi Sonrası Genel Durum ve Kurulan Cemiyetler",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Mondros Mütarekesi ve Mustafa Kemal Paşa’nın Tavrı",
+      "examScope": "final",
+      "focus": "Mondros Mütarekesi ve Mustafa Kemal Paşa’nın Tavrı",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Mustafa Kemal Paşa’nın Anadolu’ya Geçmesi",
+      "examScope": "final",
+      "focus": "Mustafa Kemal Paşa’nın Anadolu’ya Geçmesi",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Erzurum Kongresi ve Yerel Kongreler",
+      "examScope": "final",
+      "focus": "Erzurum Kongresi ve Yerel Kongreler",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "Sivas Kongresi ve Sonraki Gelişmeler",
+      "examScope": "final",
+      "focus": "Sivas Kongresi ve Sonraki Gelişmeler",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "Heyet-i Temsiliye’nin Ankara’daki Faaliyetleri ve Misak-ı Millî’nin İlanı",
+      "examScope": "final",
+      "focus": "Heyet-i Temsiliye’nin Ankara’daki Faaliyetleri ve Misak-ı Millî’nin İlanı",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Türkiye Büyük Millet Meclisi’nin Açılması, Sevr Barış Antlaşması ve Milli Mücadele'de Basın",
+      "examScope": "final",
+      "focus": "Türkiye Büyük Millet Meclisi’nin Açılması, Sevr Barış Antlaşması ve Milli Mücadele'de Basın",
+      "content": {}
+    }
+  ]
+}

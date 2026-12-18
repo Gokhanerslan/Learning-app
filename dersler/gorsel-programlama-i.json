@@ -1,0 +1,121 @@
+{
+  "id": "gorsel-programlama-i",
+  "code": "BİL2005",
+  "title": "Görsel Programlama I",
+  "term": "2. Sınıf · Güz (III. Yarıyıl)",
+  "description": "BİL2005 · 2. Sınıf · Güz (III. Yarıyıl) · 4 kredi, 6 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Görsel Programlamaya Giriş",
+      "examScope": "all",
+      "focus": "Görsel Programlamaya Giriş",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "JavaFX Uygulama Yapısı",
+      "examScope": "all",
+      "focus": "JavaFX Uygulama Yapısı",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "Temel Arayüz Bileşenleri",
+      "examScope": "all",
+      "focus": "Temel Arayüz Bileşenleri",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "Kullanıcı Etkileşimli Kontroller",
+      "examScope": "all",
+      "focus": "Kullanıcı Etkileşimli Kontroller",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "Tablo ve Menü Yapıları",
+      "examScope": "all",
+      "focus": "Tablo ve Menü Yapıları",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "Düzen (Layout) Yönetimi",
+      "examScope": "all",
+      "focus": "Düzen (Layout) Yönetimi",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "Olay Yönetimi ve Dinleyiciler",
+      "examScope": "all",
+      "focus": "Olay Yönetimi ve Dinleyiciler",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Grafik ve Medya Kullanımı",
+      "examScope": "final",
+      "focus": "Grafik ve Medya Kullanımı",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Form ve Veri İşleme",
+      "examScope": "final",
+      "focus": "Form ve Veri İşleme",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Veri Tabanı Bağlantısı",
+      "examScope": "final",
+      "focus": "Veri Tabanı Bağlantısı",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Dosya İşlemleri",
+      "examScope": "final",
+      "focus": "Dosya İşlemleri",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "Çoklu Pencere ve Navigasyon",
+      "examScope": "final",
+      "focus": "Çoklu Pencere ve Navigasyon",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "Arayüz Tasarımı ve Stil",
+      "examScope": "final",
+      "focus": "Arayüz Tasarımı ve Stil",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Görsel Programlamada Yapay Zeka Kullanımı",
+      "examScope": "final",
+      "focus": "Görsel Programlamada Yapay Zeka Kullanımı",
+      "content": {}
+    }
+  ]
+}

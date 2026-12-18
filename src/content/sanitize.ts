@@ -290,6 +290,8 @@ export function normalizeCourse(input: unknown, stats: Stats = { dropped: 0 }): 
     id: slug(str(input.id) || title),
     title,
     ...(str(input.description) && { description: str(input.description) }),
+    ...(str(input.code) && { code: str(input.code) }),
+    ...(str(input.term) && { term: str(input.term) }),
     ...(language && { language }),
     units,
   }

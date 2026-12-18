@@ -91,3 +91,15 @@ export function examScopeLabel(course: Course) {
   if (midterm.length === 0) return `Vize hariç sınavlar: Ünite ${range(all)}`
   return `Vize: Ünite ${range(midterm)} · Diğerleri: ${range(all)}`
 }
+
+/** Ünitede çalışılabilir içerik var mı? */
+export const unitReady = (u: Unit) => Object.keys(u.content).length > 0 || !!u.lang
+
+export const readyUnitCount = (c: Course) => c.units.filter(unitReady).length
+
+const ROMAN: Record<string, number> = { I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6, VII: 7, VIII: 8 }
+/** "(III. Yarıyıl)" → 3; dönemsiz dersler en sona */
+export function termOrder(term?: string) {
+  const m = term?.match(/\((I{1,3}|IV|V|VI{0,3})\.\s*Yarıyıl\)/)
+  return m ? ROMAN[m[1]] : 99
+}

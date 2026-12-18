@@ -1,0 +1,121 @@
+{
+  "id": "ataturk-ilkeleri-ve-inkilap-tarihi-ii",
+  "code": "ORT2002",
+  "title": "Atatürk İlkeleri ve İnkılap Tarihi II",
+  "term": "2. Sınıf · Bahar (IV. Yarıyıl)",
+  "description": "ORT2002 · 2. Sınıf · Bahar (IV. Yarıyıl) · 2 kredi, 3 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Türkiye Büyük Millet Meclisi'nin Açılmasından İtibaren Yaşanan Gelişmeler",
+      "examScope": "all",
+      "focus": "Türkiye Büyük Millet Meclisi'nin Açılmasından İtibaren Yaşanan Gelişmeler",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Sakarya’dan Lozan’a Askerî ve Siyasi Gelişmeler",
+      "examScope": "all",
+      "focus": "Sakarya’dan Lozan’a Askerî ve Siyasi Gelişmeler",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "İstiklal Savaşı Sonrası Türk Siyasal Hayatında Yaşanan Gelişmeler",
+      "examScope": "all",
+      "focus": "İstiklal Savaşı Sonrası Türk Siyasal Hayatında Yaşanan Gelişmeler",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "Cumhuriyetin İlanı Sonrası Çok Partili Hayata Geçiş Çabaları ve Bazı Önemli Gelişmeler",
+      "examScope": "all",
+      "focus": "Cumhuriyetin İlanı Sonrası Çok Partili Hayata Geçiş Çabaları ve Bazı Önemli Gelişmeler",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "Türk Hukuk İnkılabı",
+      "examScope": "all",
+      "focus": "Türk Hukuk İnkılabı",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "Eğitim ve Kültür Hayatındaki Düzenlemeler",
+      "examScope": "all",
+      "focus": "Eğitim ve Kültür Hayatındaki Düzenlemeler",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "Sosyal Alanda Yapılan İnkılaplar",
+      "examScope": "all",
+      "focus": "Sosyal Alanda Yapılan İnkılaplar",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Ekonomik Alanda Yapılan İnkılaplar",
+      "examScope": "final",
+      "focus": "Ekonomik Alanda Yapılan İnkılaplar",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Mustafa Kemal Atatürk Döneminde Dış Politika",
+      "examScope": "final",
+      "focus": "Mustafa Kemal Atatürk Döneminde Dış Politika",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Atatürk'ün Ölümünden Sonra Türkiye",
+      "examScope": "final",
+      "focus": "Atatürk'ün Ölümünden Sonra Türkiye",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "II. Dünya Savaşı Süreci",
+      "examScope": "final",
+      "focus": "II. Dünya Savaşı Süreci",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "Çok Partili Hayata Geçiş ve Demokrat Parti’nin Kurulması",
+      "examScope": "final",
+      "focus": "Çok Partili Hayata Geçiş ve Demokrat Parti’nin Kurulması",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "Atatürk Düşünce Sistemi Çerçevesinde Atatürk İlkeleri",
+      "examScope": "final",
+      "focus": "Atatürk Düşünce Sistemi Çerçevesinde Atatürk İlkeleri",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Bütünleyici İlkeler",
+      "examScope": "final",
+      "focus": "Bütünleyici İlkeler",
+      "content": {}
+    }
+  ]
+}

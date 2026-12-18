@@ -1,0 +1,125 @@
+{
+  "id": "yabanci-dil-i",
+  "code": "ORT1003",
+  "title": "Yabancı Dil I",
+  "term": "1. Sınıf · Güz (I. Yarıyıl)",
+  "description": "ORT1003 · 1. Sınıf · Güz (I. Yarıyıl) · 2 kredi, 3 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "language": {
+    "code": "en-US",
+    "name": "İngilizce"
+  },
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "What Is Your Name?",
+      "examScope": "all",
+      "focus": "What Is Your Name?",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "What Do You Do In Your Free Time?",
+      "examScope": "all",
+      "focus": "What Do You Do In Your Free Time?",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "How Many Brothers Have You Got?",
+      "examScope": "all",
+      "focus": "How Many Brothers Have You Got?",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "Would You Like A Single Or Return Ticket?",
+      "examScope": "all",
+      "focus": "Would You Like A Single Or Return Ticket?",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "What Year Are You In?",
+      "examScope": "all",
+      "focus": "What Year Are You In?",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "Who Did You Go With?",
+      "examScope": "all",
+      "focus": "Who Did You Go With?",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "What Were You Doing?",
+      "examScope": "all",
+      "focus": "What Were You Doing?",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Where's He Gone?",
+      "examScope": "final",
+      "focus": "Where's He Gone?",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "How Long Have You Been Living In Erzurum?",
+      "examScope": "final",
+      "focus": "How Long Have You Been Living In Erzurum?",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "They Had Left Before I Woke Up",
+      "examScope": "final",
+      "focus": "They Had Left Before I Woke Up",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "I'll Have A Doner",
+      "examScope": "final",
+      "focus": "I'll Have A Doner",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "It's On The Left",
+      "examScope": "final",
+      "focus": "It's On The Left",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "The Bus Left On Time",
+      "examScope": "final",
+      "focus": "The Bus Left On Time",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Mount Ararat Is The Highest",
+      "examScope": "final",
+      "focus": "Mount Ararat Is The Highest",
+      "content": {}
+    }
+  ]
+}

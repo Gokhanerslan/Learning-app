@@ -1,0 +1,121 @@
+{
+  "id": "masaustu-yayincilik",
+  "code": "BIL1008",
+  "title": "Masaüstü Yayıncılık",
+  "term": "1. Sınıf · Bahar (II. Yarıyıl)",
+  "description": "BIL1008 · 1. Sınıf · Bahar (II. Yarıyıl) · 3 kredi, 4 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Masaüstü Yayıncılığa Giriş",
+      "examScope": "all",
+      "focus": "Masaüstü Yayıncılığa Giriş",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Masaüstü Yayıncılıkta Temel Kavramlar",
+      "examScope": "all",
+      "focus": "Masaüstü Yayıncılıkta Temel Kavramlar",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "Yayına Hazırlık ve Planlama Süreci",
+      "examScope": "all",
+      "focus": "Yayına Hazırlık ve Planlama Süreci",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "Kelime İşlem Yazılımları İle Metin Tasarımı",
+      "examScope": "all",
+      "focus": "Kelime İşlem Yazılımları İle Metin Tasarımı",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "Broşür Tasarımı ve Hazırlama",
+      "examScope": "all",
+      "focus": "Broşür Tasarımı ve Hazırlama",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "Görsel İçerik Hazırlama",
+      "examScope": "all",
+      "focus": "Görsel İçerik Hazırlama",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "Animasyon Hazırlama",
+      "examScope": "all",
+      "focus": "Animasyon Hazırlama",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Adobe Indesign İle Yayın Tasarımı",
+      "examScope": "final",
+      "focus": "Adobe Indesign İle Yayın Tasarımı",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Scribus",
+      "examScope": "final",
+      "focus": "Scribus",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Masaüstü Yayıncılık Ürünlerinin Baskı Süreci",
+      "examScope": "final",
+      "focus": "Masaüstü Yayıncılık Ürünlerinin Baskı Süreci",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "E-kitaplar ve Özellikleri",
+      "examScope": "final",
+      "focus": "E-kitaplar ve Özellikleri",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "E-kitap İçin Görsel Hazırlama",
+      "examScope": "final",
+      "focus": "E-kitap İçin Görsel Hazırlama",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "E-kitap İçin Video Hazırlama",
+      "examScope": "final",
+      "focus": "E-kitap İçin Video Hazırlama",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "E-kitap Dağıtımı Uygulaması",
+      "examScope": "final",
+      "focus": "E-kitap Dağıtımı Uygulaması",
+      "content": {}
+    }
+  ]
+}

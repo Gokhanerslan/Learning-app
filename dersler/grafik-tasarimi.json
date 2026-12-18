@@ -1,0 +1,121 @@
+{
+  "id": "grafik-tasarimi",
+  "code": "BIL1007",
+  "title": "Grafik Tasarımı",
+  "term": "1. Sınıf · Güz (I. Yarıyıl)",
+  "description": "BIL1007 · 1. Sınıf · Güz (I. Yarıyıl) · 3 kredi, 6 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Grafik Tasarımıyla İlgili Temel Kavramlar",
+      "examScope": "all",
+      "focus": "Grafik Tasarımıyla İlgili Temel Kavramlar",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Grafik Tasarım Programları ve Adobe Photoshop Kurulumu",
+      "examScope": "all",
+      "focus": "Grafik Tasarım Programları ve Adobe Photoshop Kurulumu",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "Renk, Renk Seçimi, Alan Seçimi ve Renk Paleti (RGB-CMYK Renk Skalası)",
+      "examScope": "all",
+      "focus": "Renk, Renk Seçimi, Alan Seçimi ve Renk Paleti (RGB-CMYK Renk Skalası)",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "Çalışma Alanı, Çizim Araçları ve Paneller",
+      "examScope": "all",
+      "focus": "Çalışma Alanı, Çizim Araçları ve Paneller",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "Katman İşlemleri ve Katman Efektleri",
+      "examScope": "all",
+      "focus": "Katman İşlemleri ve Katman Efektleri",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "Hizalama, Cetveller, Birimler ve Kılavuz Çizgileri Kullanma, Yazdırma Seçenekleri",
+      "examScope": "all",
+      "focus": "Hizalama, Cetveller, Birimler ve Kılavuz Çizgileri Kullanma, Yazdırma Seçenekleri",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "Filtreler ve Değişimler",
+      "examScope": "all",
+      "focus": "Filtreler ve Değişimler",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Metin İşleme",
+      "examScope": "final",
+      "focus": "Metin İşleme",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Resim Üzerinde İşlemler",
+      "examScope": "final",
+      "focus": "Resim Üzerinde İşlemler",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Ayarlar ve Yollar Panelleri ile Çalışma",
+      "examScope": "final",
+      "focus": "Ayarlar ve Yollar Panelleri ile Çalışma",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Dosyaları Kaydetme, Dışarı Aktarma ve Farklı Formatlarda Kaydetme (Jpg, Png, Gif, Pdf)",
+      "examScope": "final",
+      "focus": "Dosyaları Kaydetme, Dışarı Aktarma ve Farklı Formatlarda Kaydetme (Jpg, Png, Gif, Pdf)",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "Birden Fazla Dosya Üzerinde Toplu İşlemler (Batch Processes)",
+      "examScope": "final",
+      "focus": "Birden Fazla Dosya Üzerinde Toplu İşlemler (Batch Processes)",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "Hareketli Görseller Oluşturma",
+      "examScope": "final",
+      "focus": "Hareketli Görseller Oluşturma",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Tasarım Ürünleri Örnek Uygulamaları",
+      "examScope": "final",
+      "focus": "Tasarım Ürünleri Örnek Uygulamaları",
+      "content": {}
+    }
+  ]
+}

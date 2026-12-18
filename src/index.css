@@ -446,3 +446,15 @@ tbody th { color: var(--muted); font-weight: 600; }
 .lang-hero { display: flex; flex-direction: column; gap: 12px; border-color: var(--accent); }
 .lang-hero h3 { margin: 0; }
 .hero-emoji { font-size: 2.6rem; }
+
+/* Dönem grupları ve hazır olmayan üniteler */
+.term-group { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 4px 12px 12px; }
+.term-group > summary { list-style: none; display: flex; align-items: center; gap: 10px; padding: 12px 4px; font-weight: 700; cursor: pointer; }
+.term-group > summary::-webkit-details-marker { display: none; }
+.term-group > summary::before { content: '▸'; color: var(--muted); transition: transform 0.15s; }
+.term-group[open] > summary::before { transform: rotate(90deg); }
+.term-group .list-item { background: var(--bg); }
+.list-item.not-ready { opacity: 0.6; }
+.unit-tile.not-ready { opacity: 0.45; }
+.check { cursor: pointer; }
+.check input { width: 18px; height: 18px; accent-color: var(--accent); }

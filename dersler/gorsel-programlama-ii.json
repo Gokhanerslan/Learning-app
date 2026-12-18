@@ -1,0 +1,121 @@
+{
+  "id": "gorsel-programlama-ii",
+  "code": "BIL2006",
+  "title": "Görsel Programlama II",
+  "term": "2. Sınıf · Bahar (IV. Yarıyıl)",
+  "description": "BIL2006 · 2. Sınıf · Bahar (IV. Yarıyıl) · 4 kredi, 6 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Metotlara (Prosedür ve Fonksiyon) Giriş",
+      "examScope": "all",
+      "focus": "Metotlara (Prosedür ve Fonksiyon) Giriş",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "String Sınıfının Metot ve Özellikleri",
+      "examScope": "all",
+      "focus": "String Sınıfının Metot ve Özellikleri",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "Matematiksel Metotlar ve Zaman Fonksiyonları",
+      "examScope": "all",
+      "focus": "Matematiksel Metotlar ve Zaman Fonksiyonları",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "Metotların Aşırı Yüklenmesi ve Çeşitli Metotlar",
+      "examScope": "all",
+      "focus": "Metotların Aşırı Yüklenmesi ve Çeşitli Metotlar",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "C# İle Veri Tabanı İşlemlerine Giriş",
+      "examScope": "all",
+      "focus": "C# İle Veri Tabanı İşlemlerine Giriş",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "C# ile Temel Crud İşlemleri",
+      "examScope": "all",
+      "focus": "C# ile Temel Crud İşlemleri",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "Tableadapter İle Temel Crud İşlemleri",
+      "examScope": "all",
+      "focus": "Tableadapter İle Temel Crud İşlemleri",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "C# ile XML İşlemleri",
+      "examScope": "final",
+      "focus": "C# ile XML İşlemleri",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "İsim Uzayı Hazırlama ve Kullanma",
+      "examScope": "final",
+      "focus": "İsim Uzayı Hazırlama ve Kullanma",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Grafik Nesneleri Özellikleri ve Grafik Oluşturma",
+      "examScope": "final",
+      "focus": "Grafik Nesneleri Özellikleri ve Grafik Oluşturma",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Raporlama Nesneleri Özellikleri ve Rapor Oluşturma",
+      "examScope": "final",
+      "focus": "Raporlama Nesneleri Özellikleri ve Rapor Oluşturma",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "Hata Kontrolü ve Hata Ayıklama",
+      "examScope": "final",
+      "focus": "Hata Kontrolü ve Hata Ayıklama",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "Kurulum (Setup) Dosyası Oluşturma",
+      "examScope": "final",
+      "focus": "Kurulum (Setup) Dosyası Oluşturma",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Index ve Span",
+      "examScope": "final",
+      "focus": "Index ve Span",
+      "content": {}
+    }
+  ]
+}

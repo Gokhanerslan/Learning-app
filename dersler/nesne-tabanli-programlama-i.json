@@ -1,12 +1,86 @@
 {
-  "id": "nesne-tabanli-programlama-1",
+  "id": "nesne-tabanli-programlama-i",
+  "code": "BİL2007",
   "title": "Nesne Tabanlı Programlama I",
-  "description": "Atatürk Üniversitesi AÖF Nesne Tabanlı Programlama I ders kitabının ünite PDF'lerinden hazırlanmış çalışma içeriği (C#). Kitapta güncel C# ile uyuşmayan noktalar ünitelerde \"Güncel C# notu\" olarak belirtilmiştir. Şimdilik Ünite 10 (Sınıflar) eklidir.",
+  "term": "2. Sınıf · Güz (III. Yarıyıl)",
+  "description": "BİL2007 · 2. Sınıf · Güz (III. Yarıyıl) · 4 kredi, 5 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır. Ünite 10, yüklenen ders kitabı PDF'inden (Sınıflar) hazırlanmıştır; resmî listede 10. konu \"İleri Düzey Metot İşlemleri\" olarak geçer.",
   "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Nesne Tabanlı Programlamanın Temelleri ve C#",
+      "examScope": "all",
+      "focus": "Nesne Tabanlı Programlamanın Temelleri ve C#",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Sınıf Yapısına Giriş",
+      "examScope": "all",
+      "focus": "Sınıf Yapısına Giriş",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "Sınıf Türleri",
+      "examScope": "all",
+      "focus": "Sınıf Türleri",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "Nesne Yapısına Giriş",
+      "examScope": "all",
+      "focus": "Nesne Yapısına Giriş",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "Sınıf ve Nesne İlişkisi",
+      "examScope": "all",
+      "focus": "Sınıf ve Nesne İlişkisi",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "Sınıflarda Alan ve Özellik Kullanımı",
+      "examScope": "all",
+      "focus": "Sınıflarda Alan ve Özellik Kullanımı",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "Erişim Belirleyiciler",
+      "examScope": "all",
+      "focus": "Erişim Belirleyiciler",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Metotlara Giriş",
+      "examScope": "final",
+      "focus": "Metotlara Giriş",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Kurucu ve Statik Metotlar",
+      "examScope": "final",
+      "focus": "Kurucu ve Statik Metotlar",
+      "content": {}
+    },
     {
       "id": "u10",
       "number": 10,
-      "title": "Sınıflar",
+      "title": "Sınıflar (ders kitabı Ünite 10)",
       "examScope": "final",
       "focus": "PDF s.1–21: sınıf ve nesne kavramı, sınıf tanımlama, erişim belirleyiciler (private, public, protected, internal, protected internal), Main metodunun ayrı sınıfta ve ayrı dosyada olması, this anahtar sözcüğü, set ve get (özellik), yapıcı, kopyalayıcı ve yıkıcı metotlar, çöp toplayıcı (GC), statik sınıflar, statik değişkenler ve statik metotlar",
       "content": {
@@ -762,6 +836,38 @@
           }
         ]
       }
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Diziler",
+      "examScope": "final",
+      "focus": "Diziler",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "Koleksiyonlar I",
+      "examScope": "final",
+      "focus": "Koleksiyonlar I",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "Koleksiyonlar II",
+      "examScope": "final",
+      "focus": "Koleksiyonlar II",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Değişmezler, Sabitler ve Numaralandırma",
+      "examScope": "final",
+      "focus": "Değişmezler, Sabitler ve Numaralandırma",
+      "content": {}
     }
   ]
 }

@@ -2,13 +2,18 @@
 // talimatlar. Cevaplar src/content/sanitize.ts ile okunur.
 import type { Course } from '../types'
 
-const RULES = `Kurallar:
-- Dil Türkçe. Teknik terimlerin İngilizcesini ilk geçtiği yerde parantez içinde ver, örn. "değişken (variable)".
-- Bilgiler ekteki PDF'e dayansın; PDF'te olmayan bir bilgiyi gerçekmiş gibi ekleme. Anlatımı kolaylaştıran örnek ve benzetmeler serbest.
+const RULES_HEAD = `Kurallar:
+- Dil Türkçe. Teknik terimlerin İngilizcesini ilk geçtiği yerde parantez içinde ver, örn. "değişken (variable)".`
+const SOURCE_PDF = `- Bilgiler ekteki PDF'e dayansın; PDF'te olmayan bir bilgiyi gerçekmiş gibi ekleme. Anlatımı kolaylaştıran örnek ve benzetmeler serbest.`
+const SOURCE_TOPIC = `- Elimde bu ünitenin PDF'i yok. Konuyu, Türkiye'deki üniversitelerin ön lisans (açık öğretim) düzeyindeki ders kitaplarında anlatıldığı kapsamda, güvenilir ve yerleşik bilgilere dayanarak öğret. Tarih, sayı, isim gibi bilgilerde emin olmadığın şeyi yazma; tartışmalı konularda yaygın kabul gören görüşü ver.`
+const RULES = `${RULES_HEAD}
+${SOURCE_PDF}
 - Ezberden çok anlamayı hedefle: neden-sonuç ilişkileri, kavram farkları, pratikte nerede kullanıldığı.
 - Programlama/otomasyon gibi uygulamalı konularda kısa ve doğru kod örnekleri ver (metin içinde \`\`\` blokları ile).
 - Sorular net olsun; çeldiriciler mantıklı ama açıkça yanlış, doğru cevap tartışmasız olsun.
 - Cevabın YALNIZCA geçerli bir JSON nesnesi olsun (istersen \`\`\`json bloğu içinde). JSON dışında açıklama yazma.`
+
+const rules = (noPdf: boolean) => (noPdf ? RULES.replace(SOURCE_PDF, SOURCE_TOPIC) : RULES)
 
 /** Etkinlik alanları: örnek yapı + hedef sayı. İki kısma bölünebilir (uzun cevaplar kesilmesin diye). */
 const FIELDS = {
@@ -69,7 +74,7 @@ ${OUTLINE_SHAPE}`
 }
 
 /** 2. adım: bir ünitenin içeriği (tamamı veya iki kısımdan biri) */
-export function unitChatPrompt(course: Course, unitIndex: number, part: UnitPart, extra = '') {
+export function unitChatPrompt(course: Course, unitIndex: number, part: UnitPart, extra = '', noPdf = false) {
   const u = course.units[unitIndex]
   const keys = part === 'part1' ? PART_1 : part === 'part2' ? PART_2 : [...PART_1, ...PART_2]
   const partLabel = part === 'part1' ? ' (1. kısım: anlatım ve alıştırmalar)' : part === 'part2' ? ' (2. kısım: değerlendirme ve yansıtıcı etkinlikler)' : ''
@@ -78,20 +83,24 @@ export function unitChatPrompt(course: Course, unitIndex: number, part: UnitPart
 Üniteler:
 ${list}
 
-Şimdi ekteki PDF'e göre yalnızca ${u.number}. ünite için çalışma içeriği hazırla${partLabel}: "${u.title}"
+Şimdi ${noPdf ? '' : 'ekteki PDF\'e göre '}yalnızca ${u.number}. ünite için çalışma içeriği hazırla${partLabel}: "${u.title}"
 ${u.focus ? `Kapsam: ${u.focus}\n` : ''}Diğer ünitelerin konularını tekrar etme.
 ${note(extra)}
-${RULES}
+${rules(noPdf)}
 
 ${contentSpec(keys)}`
 }
 
 /** Yabancı dil dersleri için: Dil Antrenmanı modunun kullandığı kelime, cümle ve dilbilgisi içeriği */
-export function languageUnitChatPrompt(course: Course, unitIndex: number, extra = '') {
+export function languageUnitChatPrompt(course: Course, unitIndex: number, extra = '', noPdf = false) {
   const u = course.units[unitIndex]
   const langName = course.language?.name ?? 'yabancı dil'
+  const list = course.units.map((x) => `${x.number}. ${x.title}`).join('\n')
   return `Ders: ${course.title}
-Ekteki PDF'e göre ${u.number}. ünite ("${u.title}") için ${langName} öğrenme içeriği hazırla.
+Üniteler:
+${list}
+
+${noPdf ? '' : 'Ekteki PDF\'e göre '}${u.number}. ünite ("${u.title}") için ${langName} öğrenme içeriği hazırla.${noPdf ? `\nElimde PDF yok: ünite başlığının ve ders sırasının işaret ettiği dilbilgisi konusunu ve kelimeleri, Türkiye'deki üniversitelerin açık öğretim ${course.title} dersi düzeyinde (A1–A2) sen belirle ve grammar notunun başında konuyu açıkça yaz.` : ''}
 ${u.focus ? `Kapsam: ${u.focus}\n` : ''}${note(extra)}
 Kurallar:
 - vocab: Ünitedeki en önemli 12-15 kelime veya kalıp. "en" alanı ${langName} kelime/ifade, "tr" Türkçesi.
@@ -100,7 +109,7 @@ Kurallar:
   Kabul edilebilir başka yazımlar varsa "alt" listesine yaz (örn. "thank you" için ["thanks"]).
 - sentences: Ünitenin dilbilgisini ve kelimelerini kullanan 8-10 kısa cümle (3-8 kelime). Öğrenci bunları kelime kartlarından kuracak.
 - grammar: Ünitenin dilbilgisi konusunu Türkçe, kısa başlıklar (##), maddeler (-) ve örneklerle anlat; Türklerin sık yaptığı hataları belirt.
-- Bilgiler PDF'e dayansın. Cevabın YALNIZCA geçerli bir JSON olsun.
+- ${noPdf ? 'Doğal ve doğru İngilizce kullan; emin olmadığın kullanımı yazma.' : 'Bilgiler PDF\'e dayansın.'} Cevabın YALNIZCA geçerli bir JSON olsun.
 
 JSON yapısı:
 {

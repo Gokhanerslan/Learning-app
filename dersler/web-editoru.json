@@ -1,0 +1,121 @@
+{
+  "id": "web-editoru",
+  "code": "BİL1004",
+  "title": "Web Editörü",
+  "term": "1. Sınıf · Bahar (II. Yarıyıl)",
+  "description": "BİL1004 · 1. Sınıf · Bahar (II. Yarıyıl) · 3 kredi, 5 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Web Editörü Temel Araçları",
+      "examScope": "all",
+      "focus": "Web Editörü Temel Araçları",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Metin İşlemleri",
+      "examScope": "all",
+      "focus": "Metin İşlemleri",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "Tablo İşlemleri",
+      "examScope": "all",
+      "focus": "Tablo İşlemleri",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "Çoklu Ortam İşlemleri",
+      "examScope": "all",
+      "focus": "Çoklu Ortam İşlemleri",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "Bağlantılar",
+      "examScope": "all",
+      "focus": "Bağlantılar",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "Şablonlar",
+      "examScope": "all",
+      "focus": "Şablonlar",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "Çerçeve İşlemleri",
+      "examScope": "all",
+      "focus": "Çerçeve İşlemleri",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Stil Sayfaları Geliştirme",
+      "examScope": "final",
+      "focus": "Stil Sayfaları Geliştirme",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Varlık ve Kütüphane İşlemleri",
+      "examScope": "final",
+      "focus": "Varlık ve Kütüphane İşlemleri",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Form İşlemleri",
+      "examScope": "final",
+      "focus": "Form İşlemleri",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Etkileşimli Öğeler",
+      "examScope": "final",
+      "focus": "Etkileşimli Öğeler",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "JQUERY ve Öge Etkileşimleri",
+      "examScope": "final",
+      "focus": "JQUERY ve Öge Etkileşimleri",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "Erişebilirlik ve Site Yönetimi",
+      "examScope": "final",
+      "focus": "Erişebilirlik ve Site Yönetimi",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "WEB Sayfasının Yayımı",
+      "examScope": "final",
+      "focus": "WEB Sayfasının Yayımı",
+      "content": {}
+    }
+  ]
+}

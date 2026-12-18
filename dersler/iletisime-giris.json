@@ -1,0 +1,121 @@
+{
+  "id": "iletisime-giris",
+  "code": "BİL2009",
+  "title": "İletişime Giriş",
+  "term": "2. Sınıf · Güz (III. Yarıyıl)",
+  "description": "BİL2009 · 2. Sınıf · Güz (III. Yarıyıl) · 4 kredi, 6 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "İletişim Nedir? Kavramlar ve Tanımlar",
+      "examScope": "all",
+      "focus": "İletişim Nedir? Kavramlar ve Tanımlar",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "İletişim Süreci ve Temel Öğeleri",
+      "examScope": "all",
+      "focus": "İletişim Süreci ve Temel Öğeleri",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "İletişim Türleri",
+      "examScope": "all",
+      "focus": "İletişim Türleri",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "İletişim Araştırmalarının Tarihsel Gelişimi",
+      "examScope": "all",
+      "focus": "İletişim Araştırmalarının Tarihsel Gelişimi",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "İletişim Kuramlarına Giriş",
+      "examScope": "all",
+      "focus": "İletişim Kuramlarına Giriş",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "Anlam, Dil ve Göstergebilim",
+      "examScope": "all",
+      "focus": "Anlam, Dil ve Göstergebilim",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "Sözsüz İletişim ve Simgesellik",
+      "examScope": "all",
+      "focus": "Sözsüz İletişim ve Simgesellik",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Kültür, Kimlik ve İletişim",
+      "examScope": "final",
+      "focus": "Kültür, Kimlik ve İletişim",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Kitle İletişimi ve Medya Sistemleri",
+      "examScope": "final",
+      "focus": "Kitle İletişimi ve Medya Sistemleri",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Yeni Medya, Dijitalleşme ve Toplum",
+      "examScope": "final",
+      "focus": "Yeni Medya, Dijitalleşme ve Toplum",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Yapay Zekâ, Algoritmalar ve İletişim",
+      "examScope": "final",
+      "focus": "Yapay Zekâ, Algoritmalar ve İletişim",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "Eleştirel İletişim Yaklaşımları",
+      "examScope": "final",
+      "focus": "Eleştirel İletişim Yaklaşımları",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "İletişim Etiği",
+      "examScope": "final",
+      "focus": "İletişim Etiği",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "İletişim Biliminde Yöntem ve Araştırma",
+      "examScope": "final",
+      "focus": "İletişim Biliminde Yöntem ve Araştırma",
+      "content": {}
+    }
+  ]
+}

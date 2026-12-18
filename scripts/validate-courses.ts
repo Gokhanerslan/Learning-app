@@ -23,6 +23,7 @@ for (const f of files) {
     console.log(`✓ ${path}: "${course.title}", ${course.units.length} ünite`)
     if (raw.id && raw.id !== course.id) console.log(`  ! id "${raw.id}" → "${course.id}" olarak kullanılacak (küçük harf, tireli olmalı)`)
     if (stats.dropped) console.log(`  ! ${stats.dropped} madde eksik/hatalı olduğu için atlanacak`)
+    const empty: number[] = []
     for (const u of course.units) {
       if (u.lang) {
         // Dil ünitesi: etkinlikler kelime/cümlelerden türetilir; asıl içerik bunlardır
@@ -30,9 +31,11 @@ for (const f of files) {
         if (u.lang.sentences.length < 4) console.log(`  ! Ünite ${u.number}: en az 4 cümle önerilir (${u.lang.sentences.length})`)
         continue
       }
+      if (Object.keys(u.content).length === 0) { empty.push(u.number); continue }
       const missing = ACTIVITIES.filter((k) => !(k in u.content))
       if (missing.length) console.log(`  ! Ünite ${u.number} (${u.title}): eksik etkinlikler: ${missing.join(', ')}`)
     }
+    if (empty.length) console.log(`  · ${empty.length} ünite henüz boş (${empty.join(', ')})`)
   } catch (e) {
     failed = true
     console.log(`✗ ${path}: ${(e as Error).message}`)

@@ -1,0 +1,121 @@
+{
+  "id": "turk-dili-ii",
+  "code": "ORT1002",
+  "title": "Türk Dili II",
+  "term": "1. Sınıf · Bahar (II. Yarıyıl)",
+  "description": "ORT1002 · 1. Sınıf · Bahar (II. Yarıyıl) · 2 kredi, 3 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Yazım Kuralları",
+      "examScope": "all",
+      "focus": "Yazım Kuralları",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Noktalama İşaretleri",
+      "examScope": "all",
+      "focus": "Noktalama İşaretleri",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "İyi Bir Anlatımın Özellikleri ve Anlatım Bozuklukları",
+      "examScope": "all",
+      "focus": "İyi Bir Anlatımın Özellikleri ve Anlatım Bozuklukları",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "Yazılı Anlatım",
+      "examScope": "all",
+      "focus": "Yazılı Anlatım",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "Yazılı Anlatım Türleri",
+      "examScope": "all",
+      "focus": "Yazılı Anlatım Türleri",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "Yazılı Anlatım Türleri II",
+      "examScope": "all",
+      "focus": "Yazılı Anlatım Türleri II",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "Yazılı Anlatım Türleri (Edebi Türler)",
+      "examScope": "all",
+      "focus": "Yazılı Anlatım Türleri (Edebi Türler)",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Yazılı Anlatım Türleri (Edebi Türler) II",
+      "examScope": "final",
+      "focus": "Yazılı Anlatım Türleri (Edebi Türler) II",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Özet Çıkarma ve Not Alma Teknikleri",
+      "examScope": "final",
+      "focus": "Özet Çıkarma ve Not Alma Teknikleri",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Sözlü Anlatım Etkili Konuşma",
+      "examScope": "final",
+      "focus": "Sözlü Anlatım Etkili Konuşma",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Beden Dili",
+      "examScope": "final",
+      "focus": "Beden Dili",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "Beden Dili II",
+      "examScope": "final",
+      "focus": "Beden Dili II",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "Sözlü Anlatım Türleri",
+      "examScope": "final",
+      "focus": "Sözlü Anlatım Türleri",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Sözlü Anlatım Türleri II",
+      "examScope": "final",
+      "focus": "Sözlü Anlatım Türleri II",
+      "content": {}
+    }
+  ]
+}

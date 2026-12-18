@@ -1,0 +1,121 @@
+{
+  "id": "internet-programciligi-ii",
+  "code": "BİL2004",
+  "title": "İnternet Programcılığı II",
+  "term": "2. Sınıf · Bahar (IV. Yarıyıl)",
+  "description": "BİL2004 · 2. Sınıf · Bahar (IV. Yarıyıl) · 4 kredi, 6 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Internetin Temelleri",
+      "examScope": "all",
+      "focus": "Internetin Temelleri",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Web Programlama Araçları ve Dinamik Web",
+      "examScope": "all",
+      "focus": "Web Programlama Araçları ve Dinamik Web",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "ASP",
+      "examScope": "all",
+      "focus": "ASP",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "ASP.NET: Giriş",
+      "examScope": "all",
+      "focus": "ASP.NET: Giriş",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "ASP.NET: CSharp",
+      "examScope": "all",
+      "focus": "ASP.NET: CSharp",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "ASP.NET: MVC",
+      "examScope": "all",
+      "focus": "ASP.NET: MVC",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "ASP.NET: Veri Tabanı",
+      "examScope": "all",
+      "focus": "ASP.NET: Veri Tabanı",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "PHP Diline Giriş",
+      "examScope": "final",
+      "focus": "PHP Diline Giriş",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "PHP’de İleri Konular",
+      "examScope": "final",
+      "focus": "PHP’de İleri Konular",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "PHP: Veri Tabanı",
+      "examScope": "final",
+      "focus": "PHP: Veri Tabanı",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Python Programlama Diline Giriş",
+      "examScope": "final",
+      "focus": "Python Programlama Diline Giriş",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "Python ile Web Programlama",
+      "examScope": "final",
+      "focus": "Python ile Web Programlama",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "Web Servisleri",
+      "examScope": "final",
+      "focus": "Web Servisleri",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Güvenli Web Programlama",
+      "examScope": "final",
+      "focus": "Güvenli Web Programlama",
+      "content": {}
+    }
+  ]
+}

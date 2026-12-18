@@ -1,0 +1,121 @@
+{
+  "id": "veri-tabani-yonetim-sistemleri",
+  "code": "BİL1002",
+  "title": "Veri Tabanı Yönetim Sistemleri",
+  "term": "1. Sınıf · Bahar (II. Yarıyıl)",
+  "description": "BİL1002 · 1. Sınıf · Bahar (II. Yarıyıl) · 3 kredi, 5 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Veri Tabanı Temel Kavramları",
+      "examScope": "all",
+      "focus": "Veri Tabanı Temel Kavramları",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Veri Tabanı ve Normalizasyon",
+      "examScope": "all",
+      "focus": "Veri Tabanı ve Normalizasyon",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "Veri Tabanı Araçlarının Kurulumunu Yapmak",
+      "examScope": "all",
+      "focus": "Veri Tabanı Araçlarının Kurulumunu Yapmak",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "Tabloları Oluşturmak ve Özelliklerini Belirlemek",
+      "examScope": "all",
+      "focus": "Tabloları Oluşturmak ve Özelliklerini Belirlemek",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "TSQL ile Veri Tabanı ve Tabloları Oluşturmak, Özelliklerini Belirlemek",
+      "examScope": "all",
+      "focus": "TSQL ile Veri Tabanı ve Tabloları Oluşturmak, Özelliklerini Belirlemek",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "Sorgu Oluşturmak ve Çeşitlerini Kullanmak-1",
+      "examScope": "all",
+      "focus": "Sorgu Oluşturmak ve Çeşitlerini Kullanmak-1",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "Sorgu Oluşturmak ve Çeşitlerini Kullanmak-2",
+      "examScope": "all",
+      "focus": "Sorgu Oluşturmak ve Çeşitlerini Kullanmak-2",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Sorgu Oluşturmak ve Çeşitlerini Kullanmak - 3",
+      "examScope": "final",
+      "focus": "Sorgu Oluşturmak ve Çeşitlerini Kullanmak - 3",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Sorgu Oluşturmak ve Çeşitlerini Kullanmak - 4",
+      "examScope": "final",
+      "focus": "Sorgu Oluşturmak ve Çeşitlerini Kullanmak - 4",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "İlişkili Tablolar ile Sorgu Hazırlamak",
+      "examScope": "final",
+      "focus": "İlişkili Tablolar ile Sorgu Hazırlamak",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Görüntü (VIEW), Store Prosedür ve Fonksiyonlar",
+      "examScope": "final",
+      "focus": "Görüntü (VIEW), Store Prosedür ve Fonksiyonlar",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "Veri Tabanı Yönetimi Yapmak",
+      "examScope": "final",
+      "focus": "Veri Tabanı Yönetimi Yapmak",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "Veri Tabanı Güvenliğini Sağlamak",
+      "examScope": "final",
+      "focus": "Veri Tabanı Güvenliğini Sağlamak",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Veri Tabanında Yedekleme ve Geri Yükleme",
+      "examScope": "final",
+      "focus": "Veri Tabanında Yedekleme ve Geri Yükleme",
+      "content": {}
+    }
+  ]
+}

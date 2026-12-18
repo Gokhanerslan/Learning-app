@@ -1,0 +1,125 @@
+{
+  "id": "yabanci-dil-ii",
+  "code": "ORT1004",
+  "title": "Yabancı Dil II",
+  "term": "1. Sınıf · Bahar (II. Yarıyıl)",
+  "description": "ORT1004 · 1. Sınıf · Bahar (II. Yarıyıl) · 2 kredi, 3 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "language": {
+    "code": "en-US",
+    "name": "İngilizce"
+  },
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Can I Send A Letter?",
+      "examScope": "all",
+      "focus": "Can I Send A Letter?",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "I Had Better Try It On",
+      "examScope": "all",
+      "focus": "I Had Better Try It On",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "They Are Made In Turkey",
+      "examScope": "all",
+      "focus": "They Are Made In Turkey",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "They Will Be Shortened",
+      "examScope": "all",
+      "focus": "They Will Be Shortened",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "If I Were You I Would Take That One",
+      "examScope": "all",
+      "focus": "If I Were You I Would Take That One",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "I Wish He Would Return Very Soon",
+      "examScope": "all",
+      "focus": "I Wish He Would Return Very Soon",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "I Need A Car Which Is Strong",
+      "examScope": "all",
+      "focus": "I Need A Car Which Is Strong",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "We Have A Flat Where There Are Three Bedrooms",
+      "examScope": "final",
+      "focus": "We Have A Flat Where There Are Three Bedrooms",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Do You Know Where She Is",
+      "examScope": "final",
+      "focus": "Do You Know Where She Is",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "The Doctor Said That I Should Rest",
+      "examScope": "final",
+      "focus": "The Doctor Said That I Should Rest",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "I Would Like To Invite You",
+      "examScope": "final",
+      "focus": "I Would Like To Invite You",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "I Will Call You Only If There Is A Cancellation",
+      "examScope": "final",
+      "focus": "I Will Call You Only If There Is A Cancellation",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "I Will Finish My Homework As Early As I Can",
+      "examScope": "final",
+      "focus": "I Will Finish My Homework As Early As I Can",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Would You Like to Come Over?",
+      "examScope": "final",
+      "focus": "Would You Like to Come Over?",
+      "content": {}
+    }
+  ]
+}

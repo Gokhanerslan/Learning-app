@@ -1,0 +1,121 @@
+{
+  "id": "nesne-tabanli-programlama-ii",
+  "code": "BİL2008",
+  "title": "Nesne Tabanlı Programlama II",
+  "term": "2. Sınıf · Bahar (IV. Yarıyıl)",
+  "description": "BİL2008 · 2. Sınıf · Bahar (IV. Yarıyıl) · 4 kredi, 7 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Python Programlama Dilinin Temelleri I",
+      "examScope": "all",
+      "focus": "Python Programlama Dilinin Temelleri I",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Python Programlama Dilinin Temelleri II",
+      "examScope": "all",
+      "focus": "Python Programlama Dilinin Temelleri II",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "Python’da Fonksiyonlar",
+      "examScope": "all",
+      "focus": "Python’da Fonksiyonlar",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "Python’da Kütüphaneler",
+      "examScope": "all",
+      "focus": "Python’da Kütüphaneler",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "Python’da Sınıflar",
+      "examScope": "all",
+      "focus": "Python’da Sınıflar",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "Python’da Kalıtım (Inheritance)",
+      "examScope": "all",
+      "focus": "Python’da Kalıtım (Inheritance)",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "Python’da Hatalar ve İstisnalar",
+      "examScope": "all",
+      "focus": "Python’da Hatalar ve İstisnalar",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Python’da Dosya İşlemleri",
+      "examScope": "final",
+      "focus": "Python’da Dosya İşlemleri",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Python’da Sqlite ile Veri Tabanı İşlemleri",
+      "examScope": "final",
+      "focus": "Python’da Sqlite ile Veri Tabanı İşlemleri",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Python’da Veri Görselleştirme (Matplotlib)",
+      "examScope": "final",
+      "focus": "Python’da Veri Görselleştirme (Matplotlib)",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Matplotlib ile Grafik Türleri",
+      "examScope": "final",
+      "focus": "Matplotlib ile Grafik Türleri",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "Numpy Kütüphanesi",
+      "examScope": "final",
+      "focus": "Numpy Kütüphanesi",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "Pandas Kütüphanesi",
+      "examScope": "final",
+      "focus": "Pandas Kütüphanesi",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Yapay Zeka",
+      "examScope": "final",
+      "focus": "Yapay Zeka",
+      "content": {}
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "web-tasariminin-temelleri",
+  "code": "BIL1005",
+  "title": "Web Tasarımının Temelleri",
+  "term": "1. Sınıf · Güz (I. Yarıyıl)",
+  "description": "BIL1005 · 1. Sınıf · Güz (I. Yarıyıl) · 3 kredi, 6 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Web Tasarımına Giriş & İnternet Teknolojileri ve Temel Kavramlar",
+      "examScope": "all",
+      "focus": "Web Tasarımına Giriş & İnternet Teknolojileri ve Temel Kavramlar",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Web Tasarım Süreci ve Kullanıcı Deneyimi (UX)",
+      "examScope": "all",
+      "focus": "Web Tasarım Süreci ve Kullanıcı Deneyimi (UX)",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "Arayüz Tasarımı (UI) ve Görsel Tasarım İlkeleri",
+      "examScope": "all",
+      "focus": "Arayüz Tasarımı (UI) ve Görsel Tasarım İlkeleri",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "Web Tasarımına Giriş: HTML ve Temel Bilgiler",
+      "examScope": "all",
+      "focus": "Web Tasarımına Giriş: HTML ve Temel Bilgiler",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "HTML ile Sayfa Yapılandırma",
+      "examScope": "all",
+      "focus": "HTML ile Sayfa Yapılandırma",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "CSS Temelleri",
+      "examScope": "all",
+      "focus": "CSS Temelleri",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "İleri CSS Teknikleri",
+      "examScope": "all",
+      "focus": "İleri CSS Teknikleri",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Web Tasarımda JavaScript’e Giriş",
+      "examScope": "final",
+      "focus": "Web Tasarımda JavaScript’e Giriş",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "İleri JavaScript ve Etkileşimli Web",
+      "examScope": "final",
+      "focus": "İleri JavaScript ve Etkileşimli Web",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Web Tasarım Araçları ve Çerçeveler",
+      "examScope": "final",
+      "focus": "Web Tasarım Araçları ve Çerçeveler",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Web Performansı ve Güvenliği",
+      "examScope": "final",
+      "focus": "Web Performansı ve Güvenliği",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "İçerik Yönetim Sistemleri",
+      "examScope": "final",
+      "focus": "İçerik Yönetim Sistemleri",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "Web Tasarımında Yapay Zekâ Uygulamaları",
+      "examScope": "final",
+      "focus": "Web Tasarımında Yapay Zekâ Uygulamaları",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Web Tasarım Yol Haritası, Proje Geliştirme ve Yayına Alma",
+      "examScope": "final",
+      "focus": "Web Tasarım Yol Haritası, Proje Geliştirme ve Yayına Alma",
+      "content": {}
+    }
+  ]
+}

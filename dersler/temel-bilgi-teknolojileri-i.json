@@ -1,0 +1,121 @@
+{
+  "id": "temel-bilgi-teknolojileri-i",
+  "code": "BİL1009",
+  "title": "Temel Bilgi Teknolojileri I",
+  "term": "1. Sınıf · Güz (I. Yarıyıl)",
+  "description": "BİL1009 · 1. Sınıf · Güz (I. Yarıyıl) · 2 kredi, 3 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Bilgi Teknolojilerinde Temel Kavramlar",
+      "examScope": "all",
+      "focus": "Bilgi Teknolojilerinde Temel Kavramlar",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Bilgisayarın Yapısı",
+      "examScope": "all",
+      "focus": "Bilgisayarın Yapısı",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "İşletim Sistemleri",
+      "examScope": "all",
+      "focus": "İşletim Sistemleri",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "Temel Bilgisayar Kullanımı",
+      "examScope": "all",
+      "focus": "Temel Bilgisayar Kullanımı",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "Kelime İşlemciler",
+      "examScope": "all",
+      "focus": "Kelime İşlemciler",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "Kelime İşlemcilerde Metin Biçimlendirme İşlemleri",
+      "examScope": "all",
+      "focus": "Kelime İşlemcilerde Metin Biçimlendirme İşlemleri",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "Kelime İşlemcilerde Belge Biçimlendirme İşlemleri",
+      "examScope": "all",
+      "focus": "Kelime İşlemcilerde Belge Biçimlendirme İşlemleri",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Hesap Tabloları",
+      "examScope": "final",
+      "focus": "Hesap Tabloları",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Hesap Tablolarında İşlemler",
+      "examScope": "final",
+      "focus": "Hesap Tablolarında İşlemler",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Öğrenme Yönetim Sistemleri",
+      "examScope": "final",
+      "focus": "Öğrenme Yönetim Sistemleri",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Çevrimiçi Öğrenme Ortamları",
+      "examScope": "final",
+      "focus": "Çevrimiçi Öğrenme Ortamları",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "Temel Bilgi Teknolojilerinde İletişim Araçları",
+      "examScope": "final",
+      "focus": "Temel Bilgi Teknolojilerinde İletişim Araçları",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "Mobil Öğrenme",
+      "examScope": "final",
+      "focus": "Mobil Öğrenme",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Açık ve Uzaktan Öğretim",
+      "examScope": "final",
+      "focus": "Açık ve Uzaktan Öğretim",
+      "content": {}
+    }
+  ]
+}

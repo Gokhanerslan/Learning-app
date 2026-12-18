@@ -111,6 +111,8 @@ function UnitStep({ course, index, open, onOpen, onSaved }: {
 }) {
   const unit = course.units[index]
   const isLang = !!course.language
+  // Resmî ders programından gelen derslerde PDF genelde yok: varsayılan olarak konu başlığından hazırlat
+  const [noPdf, setNoPdf] = useState(!!course.code)
   const [part, setPart] = useState<UnitPart | 'lang'>(isLang ? 'lang' : 'all')
   const [paste, setPaste] = useState('')
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null)
@@ -165,7 +167,11 @@ function UnitStep({ course, index, open, onOpen, onSaved }: {
               ? 'Cevap yarıda kesilirse (özellikle ChatGPT/Gemini) iki kısım hâlinde isteyin.'
               : part === 'part1' ? 'Anlatım, sözlük, podcast, kartlar ve alıştırmalar.' : 'Sorular ve yansıtıcı etkinlikler.'}
           </p>
-          <CopyButton text={part === 'lang' ? languageUnitChatPrompt(course, index) : unitChatPrompt(course, index, part)} label={`Ünite ${unit.number} talimatını kopyala`} />
+          <label className="row gap small check">
+            <input type="checkbox" checked={noPdf} onChange={(e) => setNoPdf(e.target.checked)} />
+            <span>PDF'im yok, konu başlığından hazırlat</span>
+          </label>
+          <CopyButton text={part === 'lang' ? languageUnitChatPrompt(course, index, '', noPdf) : unitChatPrompt(course, index, part, '', noPdf)} label={`Ünite ${unit.number} talimatını kopyala`} />
           <textarea className="input mono" rows={5} value={paste} onChange={(e) => { setPaste(e.target.value); setMsg(null) }}
             placeholder="Cevabı buraya yapıştırın…" />
           <button className="btn" disabled={!paste.trim()} onClick={save}>Kaydet</button>
@@ -194,7 +200,7 @@ export function WizardCoursePage() {
           <h3 className="grow">2. Üniteleri tek tek hazırlatın</h3>
         </div>
         {AI_HELP}
-        <p className="small muted">Yeni bir sohbete geçerseniz PDF'i tekrar ekleyin. Kaydedilen üniteleri hemen çalışabilirsiniz.</p>
+        <p className="small muted">Yeni bir sohbete geçerseniz PDF'i tekrar ekleyin. PDF'iniz yoksa ünitede "PDF'im yok" seçeneğini işaretleyin; yapay zekâ ünite başlığından hazırlar (bu durumda içeriği kitabınızla karşılaştırarak çalışın). Kaydedilen üniteleri hemen çalışabilirsiniz.</p>
       </div>
       {course.units.map((_, i) => (
         <UnitStep key={course.units[i].id} course={course} index={i} open={open === i}

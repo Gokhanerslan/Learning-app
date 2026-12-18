@@ -1,0 +1,121 @@
+{
+  "id": "e-ticaret",
+  "code": "BİL2002",
+  "title": "E-Ticaret",
+  "term": "2. Sınıf · Bahar (IV. Yarıyıl)",
+  "description": "BİL2002 · 2. Sınıf · Bahar (IV. Yarıyıl) · 3 kredi, 5 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Giriş ve Temel Kavramlar",
+      "examScope": "all",
+      "focus": "Giriş ve Temel Kavramlar",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Elektronik Ticaretin Etkileri",
+      "examScope": "all",
+      "focus": "Elektronik Ticaretin Etkileri",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "Elektronik Ticaretin Araçları I",
+      "examScope": "all",
+      "focus": "Elektronik Ticaretin Araçları I",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "Elektronik Ticaretin Araçları II",
+      "examScope": "all",
+      "focus": "Elektronik Ticaretin Araçları II",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "Elektronik Ticaretin Araçları III",
+      "examScope": "all",
+      "focus": "Elektronik Ticaretin Araçları III",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "Elektronik Ticaretin Araçları IV",
+      "examScope": "all",
+      "focus": "Elektronik Ticaretin Araçları IV",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "E-ticarette Ödeme Sistemleri",
+      "examScope": "all",
+      "focus": "E-ticarette Ödeme Sistemleri",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Elektronik Ödeme Sistemlerinde Güvenlik",
+      "examScope": "final",
+      "focus": "Elektronik Ödeme Sistemlerinde Güvenlik",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "E-İş ve E-Dönüşüm",
+      "examScope": "final",
+      "focus": "E-İş ve E-Dönüşüm",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Elektronik İşletme ve Bilgi Sistemleri",
+      "examScope": "final",
+      "focus": "Elektronik İşletme ve Bilgi Sistemleri",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Elektronik Ticaret ve Pazarlama",
+      "examScope": "final",
+      "focus": "Elektronik Ticaret ve Pazarlama",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "Elektronik Ticaret ve Pazarlama II",
+      "examScope": "final",
+      "focus": "Elektronik Ticaret ve Pazarlama II",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "Elektronik Ticaret Uygulamaları",
+      "examScope": "final",
+      "focus": "Elektronik Ticaret Uygulamaları",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Elektronik Ticaret ve Hukuk",
+      "examScope": "final",
+      "focus": "Elektronik Ticaret ve Hukuk",
+      "content": {}
+    }
+  ]
+}

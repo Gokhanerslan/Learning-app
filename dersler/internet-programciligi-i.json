@@ -1,0 +1,121 @@
+{
+  "id": "internet-programciligi-i",
+  "code": "BİL2003",
+  "title": "İnternet Programcılığı I",
+  "term": "2. Sınıf · Güz (III. Yarıyıl)",
+  "description": "BİL2003 · 2. Sınıf · Güz (III. Yarıyıl) · 4 kredi, 6 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "HTML'e Giriş",
+      "examScope": "all",
+      "focus": "HTML'e Giriş",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "HTML5 ile Gelen Yenilikler",
+      "examScope": "all",
+      "focus": "HTML5 ile Gelen Yenilikler",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "HTML5 ile Yeni Veri Girişi ve Form Elemanları",
+      "examScope": "all",
+      "focus": "HTML5 ile Yeni Veri Girişi ve Form Elemanları",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "HTML5 ile İleri Teknolojiler",
+      "examScope": "all",
+      "focus": "HTML5 ile İleri Teknolojiler",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "CSS ve Metin Stilleri",
+      "examScope": "all",
+      "focus": "CSS ve Metin Stilleri",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "CSS'te Renk Tanımı ve Tablo Düzenleme",
+      "examScope": "all",
+      "focus": "CSS'te Renk Tanımı ve Tablo Düzenleme",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "Liste ve Görsellerde CSS Stilleri",
+      "examScope": "all",
+      "focus": "Liste ve Görsellerde CSS Stilleri",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "CSS'te Kutu Modeli, Kalıtsallık ve Öncelikler",
+      "examScope": "final",
+      "focus": "CSS'te Kutu Modeli, Kalıtsallık ve Öncelikler",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Javascript ile Kodlamaya Giriş",
+      "examScope": "final",
+      "focus": "Javascript ile Kodlamaya Giriş",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Javascript Dili ve Komutları",
+      "examScope": "final",
+      "focus": "Javascript Dili ve Komutları",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Javascript'te İleri Konular",
+      "examScope": "final",
+      "focus": "Javascript'te İleri Konular",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "JQuery'e Giriş",
+      "examScope": "final",
+      "focus": "JQuery'e Giriş",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "JQuery Mobile ile Tasarım",
+      "examScope": "final",
+      "focus": "JQuery Mobile ile Tasarım",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Bootstrap ile Duyarlı Web Tasarımı",
+      "examScope": "final",
+      "focus": "Bootstrap ile Duyarlı Web Tasarımı",
+      "content": {}
+    }
+  ]
+}

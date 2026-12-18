@@ -1,0 +1,121 @@
+{
+  "id": "programlama-temelleri",
+  "code": "BIL1003",
+  "title": "Programlama Temelleri",
+  "term": "1. Sınıf · Güz (I. Yarıyıl)",
+  "description": "BIL1003 · 1. Sınıf · Güz (I. Yarıyıl) · 4 kredi, 7 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Temel Kavramlar",
+      "examScope": "all",
+      "focus": "Temel Kavramlar",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Algoritmalar ve Akış Diyagramları",
+      "examScope": "all",
+      "focus": "Algoritmalar ve Akış Diyagramları",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "İlk C++ Programı (Merhaba Dünya)",
+      "examScope": "all",
+      "focus": "İlk C++ Programı (Merhaba Dünya)",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "Bir C++ Programının Yazılması, Derlenmesi ve Çalıştırılması",
+      "examScope": "all",
+      "focus": "Bir C++ Programının Yazılması, Derlenmesi ve Çalıştırılması",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "Veri Türleri, Değişkenler, Sabitler ve Operatörler",
+      "examScope": "all",
+      "focus": "Veri Türleri, Değişkenler, Sabitler ve Operatörler",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "İlişkisel ve Mantıksal Operatörler ve Şartlı Deyimler",
+      "examScope": "all",
+      "focus": "İlişkisel ve Mantıksal Operatörler ve Şartlı Deyimler",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "Döngüler",
+      "examScope": "all",
+      "focus": "Döngüler",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Fonksiyonlar",
+      "examScope": "final",
+      "focus": "Fonksiyonlar",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Tek Boyutlu Diziler",
+      "examScope": "final",
+      "focus": "Tek Boyutlu Diziler",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "İki Boyutlu Diziler",
+      "examScope": "final",
+      "focus": "İki Boyutlu Diziler",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "String Sınıfı ve Karakter Dizisi İşlemleri",
+      "examScope": "final",
+      "focus": "String Sınıfı ve Karakter Dizisi İşlemleri",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "Dosya İşleme",
+      "examScope": "final",
+      "focus": "Dosya İşleme",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "Nesneye Yönelik Programlamaya Giriş",
+      "examScope": "final",
+      "focus": "Nesneye Yönelik Programlamaya Giriş",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Hata Ayıklama",
+      "examScope": "final",
+      "focus": "Hata Ayıklama",
+      "content": {}
+    }
+  ]
+}

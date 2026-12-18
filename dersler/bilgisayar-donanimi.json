@@ -1,0 +1,121 @@
+{
+  "id": "bilgisayar-donanimi",
+  "code": "BİL1006",
+  "title": "Bilgisayar Donanımı",
+  "term": "1. Sınıf · Bahar (II. Yarıyıl)",
+  "description": "BİL1006 · 1. Sınıf · Bahar (II. Yarıyıl) · 4 kredi, 7 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Bilgisayarın Genel Yapısı",
+      "examScope": "all",
+      "focus": "Bilgisayarın Genel Yapısı",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Bilgisayarın Tarihçesi",
+      "examScope": "all",
+      "focus": "Bilgisayarın Tarihçesi",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "Anakartlar",
+      "examScope": "all",
+      "focus": "Anakartlar",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "İşlemciler",
+      "examScope": "all",
+      "focus": "İşlemciler",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "Bellekler",
+      "examScope": "all",
+      "focus": "Bellekler",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "Disk Sürücüleri",
+      "examScope": "all",
+      "focus": "Disk Sürücüleri",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "Bilgisayar Kasaları",
+      "examScope": "all",
+      "focus": "Bilgisayar Kasaları",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Görüntüleme Bileşenleri",
+      "examScope": "final",
+      "focus": "Görüntüleme Bileşenleri",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Donanım Kartları",
+      "examScope": "final",
+      "focus": "Donanım Kartları",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Dış Donanım Bileşenleri",
+      "examScope": "final",
+      "focus": "Dış Donanım Bileşenleri",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Yazıcılar",
+      "examScope": "final",
+      "focus": "Yazıcılar",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "Modemler ve Ethernet Kartları",
+      "examScope": "final",
+      "focus": "Modemler ve Ethernet Kartları",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "Görüntü İşleme Bileşenleri",
+      "examScope": "final",
+      "focus": "Görüntü İşleme Bileşenleri",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Ek Donanımlar",
+      "examScope": "final",
+      "focus": "Ek Donanımlar",
+      "content": {}
+    }
+  ]
+}

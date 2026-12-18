@@ -1,0 +1,121 @@
+{
+  "id": "temel-bilgi-teknolojileri-ii",
+  "code": "BIL1010",
+  "title": "Temel Bilgi Teknolojileri II",
+  "term": "1. Sınıf · Bahar (II. Yarıyıl)",
+  "description": "BIL1010 · 1. Sınıf · Bahar (II. Yarıyıl) · 2 kredi, 3 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Sunu Yazılımları I",
+      "examScope": "all",
+      "focus": "Sunu Yazılımları I",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Sunu Yazılımları II",
+      "examScope": "all",
+      "focus": "Sunu Yazılımları II",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "Sunu Yazılımları III",
+      "examScope": "all",
+      "focus": "Sunu Yazılımları III",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "İnternet",
+      "examScope": "all",
+      "focus": "İnternet",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "İnternet Uygulamaları",
+      "examScope": "all",
+      "focus": "İnternet Uygulamaları",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "Virüsler ve Virüs Programları",
+      "examScope": "all",
+      "focus": "Virüsler ve Virüs Programları",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "Bulut Bilişim",
+      "examScope": "all",
+      "focus": "Bulut Bilişim",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Sosyal Medya",
+      "examScope": "final",
+      "focus": "Sosyal Medya",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Yaşam Boyu Öğrenme ve Bilişim",
+      "examScope": "final",
+      "focus": "Yaşam Boyu Öğrenme ve Bilişim",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Dijital Devlet",
+      "examScope": "final",
+      "focus": "Dijital Devlet",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Taşınabilir ve Giyilebilir Teknolojiler",
+      "examScope": "final",
+      "focus": "Taşınabilir ve Giyilebilir Teknolojiler",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "Sanal Dünyalar",
+      "examScope": "final",
+      "focus": "Sanal Dünyalar",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "Bilişim Güvenliği",
+      "examScope": "final",
+      "focus": "Bilişim Güvenliği",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Telif Hakları ve Etik",
+      "examScope": "final",
+      "focus": "Telif Hakları ve Etik",
+      "content": {}
+    }
+  ]
+}

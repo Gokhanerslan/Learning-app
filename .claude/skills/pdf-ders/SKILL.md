@@ -75,3 +75,14 @@ Ders bir yabancı dil dersiyse derse `"language": { "code": "en-US", "name": "İ
 - `grammar`: Türkçe dilbilgisi notu; Türklerin sık yaptığı hataları belirt.
 - `content` içine en az `keyPoints` ve dilbilgisini ölçen 6 `trueFalse` ekle. Sözlük, kartlar, eşleştirme, boşluk
   doldurma ve konu anlatımı `lang`'dan otomatik türetilir.
+
+## PDF yoksa: ders programından üretim
+
+`dersler/` klasöründeki resmî program dersleri (alanında `code` ve `term` olanlar) 14 ünite başlığıyla hazırdır;
+boş ünitelerin `content` alanı `{}`'dir. Kullanıcı PDF vermeden bir ünite/ders isterse:
+
+- Ünite başlığını (`title`) ve `focus` alanını kapsam kabul et; Türkiye'deki ön lisans (açık öğretim) ders kitapları
+  düzeyinde, yerleşik bilgilere dayanarak yaz. Emin olmadığın tarih, sayı ve isimleri yazma.
+- Ünite numarasını, başlığını ve `examScope` değerini değiştirme; yalnızca `content` (dil derslerinde `lang`) doldur.
+- PDF'ten hazırlanmış bir ünitenin üzerine yazma. Kullanıcıya içeriğin PDF'ten değil genel kaynaklardan hazırlandığını
+  ve kitabıyla karşılaştırması gerektiğini söyle.

@@ -1,0 +1,121 @@
+{
+  "id": "temel-matematik",
+  "code": "BIL1001",
+  "title": "Temel Matematik",
+  "term": "1. Sınıf · Güz (I. Yarıyıl)",
+  "description": "BIL1001 · 1. Sınıf · Güz (I. Yarıyıl) · 2 kredi, 2 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Kümeler",
+      "examScope": "all",
+      "focus": "Kümeler",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Sayılar",
+      "examScope": "all",
+      "focus": "Sayılar",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "Özdeşlikler ve Denklemler",
+      "examScope": "all",
+      "focus": "Özdeşlikler ve Denklemler",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "Oran Orantı ve Denklem Problemleri",
+      "examScope": "all",
+      "focus": "Oran Orantı ve Denklem Problemleri",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "Lineer Denklemler ve Eşitsizlikler",
+      "examScope": "all",
+      "focus": "Lineer Denklemler ve Eşitsizlikler",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "Lineer Denklem ve Eşitsizlik Uygulamaları",
+      "examScope": "all",
+      "focus": "Lineer Denklem ve Eşitsizlik Uygulamaları",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "Fonksiyonlar",
+      "examScope": "all",
+      "focus": "Fonksiyonlar",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Polinom Fonksiyonlar",
+      "examScope": "final",
+      "focus": "Polinom Fonksiyonlar",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Üstel ve Logaritma Fonksiyonu",
+      "examScope": "final",
+      "focus": "Üstel ve Logaritma Fonksiyonu",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Limit ve Süreklilik",
+      "examScope": "final",
+      "focus": "Limit ve Süreklilik",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Türev",
+      "examScope": "final",
+      "focus": "Türev",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "Türev Uygulamaları",
+      "examScope": "final",
+      "focus": "Türev Uygulamaları",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "Grafik Çizimi",
+      "examScope": "final",
+      "focus": "Grafik Çizimi",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Maksimum ve Minimum Problemleri (Optimizasyon)",
+      "examScope": "final",
+      "focus": "Maksimum ve Minimum Problemleri (Optimizasyon)",
+      "content": {}
+    }
+  ]
+}

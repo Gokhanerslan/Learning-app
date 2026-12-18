@@ -33,7 +33,7 @@ export function ExamsPage() {
   return (
     <Page header={<div className="plain-header"><h1>Sınavlar</h1><p className="muted">Deneme sınavları: Doğru/Yanlış ve Boşluk Doldurma sorularından rastgele {EXAM_SIZE} soru</p></div>}>
       <div className="stack">
-        {courses.map((c) => {
+        {courses.filter((c) => examRefs(c, 'final').length > 0).map((c) => {
           const hasFinal = c.units.some((u) => u.examScope === 'final')
           const types: ExamType[] = hasFinal ? (['vize', 'final'] as ExamType[]).filter((t) => examRefs(c, t).length > 0) : ['final']
           return (

@@ -10,6 +10,10 @@ export interface Course {
   description?: string
   /** repo: depodaki dersler/ klasöründen gelir. imported: kullanıcının bu cihazda eklediği ders */
   source?: 'repo' | 'imported'
+  /** Ders kodu, örn. BİL2007 */
+  code?: string
+  /** Dönem bilgisi, örn. "2. Sınıf · Güz (III. Yarıyıl)"; ders listesinde gruplama için */
+  term?: string
   /** Dil dersiyse öğretilen dil (seslendirme için), örn. { code: 'en-US', name: 'İngilizce' } */
   language?: { code: string; name: string }
   units: Unit[]

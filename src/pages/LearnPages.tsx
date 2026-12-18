@@ -6,33 +6,64 @@ import { Link, useParams } from 'react-router-dom'
 import { ACTIVITIES, SECTIONS, hasContent } from '../activities/registry'
 import { Page } from '../components/Layout'
 import { BackHeader, Empty, Tile } from '../components/ui'
-import { examScopeLabel, findUnit, useCourse, useCourses } from '../store/courses'
+import { examScopeLabel, findUnit, readyUnitCount, termOrder, unitReady, useCourse, useCourses } from '../store/courses'
 import { progressStore } from '../store/progress'
 import type { Course } from '../types'
 
 export function CourseList({ courses }: { courses: Course[] }) {
   return (
     <div className="stack">
-      {courses.map((c) => (
-        <Link key={c.id} to={`/ders/${c.id}`} className="list-item">
-          <span className="tile-icon"><BookOpenText size={24} /></span>
-          <span className="grow">
-            <span className="li-title">{c.title}</span>
-            <span className="li-sub">{c.units.length} ünite{c.source === 'imported' ? ' · bu cihazda' : ''}</span>
-          </span>
-          <span className="chev">›</span>
-        </Link>
-      ))}
+      {courses.map((c) => {
+        const ready = readyUnitCount(c)
+        return (
+          <Link key={c.id} to={`/ders/${c.id}`} className={`list-item ${ready ? '' : 'not-ready'}`}>
+            <span className="tile-icon"><BookOpenText size={24} /></span>
+            <span className="grow">
+              <span className="li-title">{c.title}</span>
+              <span className="li-sub">
+                {c.code ? `${c.code} · ` : ''}{ready === c.units.length ? `${c.units.length} ünite` : `${ready} / ${c.units.length} ünite hazır`}
+                {c.source === 'imported' ? ' · bu cihazda' : ''}
+              </span>
+            </span>
+            <span className="chev">›</span>
+          </Link>
+        )
+      })}
     </div>
   )
 }
 
+/** Dersleri dönemlerine göre gruplar (1. yarıyıl → 4. yarıyıl, dönemsizler en sonda) */
+export function groupByTerm(courses: Course[]) {
+  const groups = new Map<string, Course[]>()
+  for (const c of [...courses].sort((a, b) => termOrder(a.term) - termOrder(b.term) || a.title.localeCompare(b.title, 'tr'))) {
+    const key = c.term ?? 'Ek dersler'
+    groups.set(key, [...(groups.get(key) ?? []), c])
+  }
+  return [...groups.entries()]
+}
+
 export function LearnPage() {
   const courses = useCourses()
+  const [onlyReady, setOnlyReady] = useState(false)
+  const shown = onlyReady ? courses.filter((c) => readyUnitCount(c) > 0) : courses
   return (
     <Page header={<div className="plain-header"><h1>Öğrenme</h1></div>}>
-      <h2 className="section-title">Derslerim</h2>
-      <CourseList courses={courses} />
+      <div className="row gap">
+        <h2 className="section-title grow">Dersler</h2>
+        <button className={`btn small ${onlyReady ? '' : 'ghost'}`} onClick={() => setOnlyReady(!onlyReady)}>
+          {onlyReady ? 'Hazır olanlar' : 'Tümü'}
+        </button>
+      </div>
+      {groupByTerm(shown).map(([term, list]) => (
+        <details key={term} className="term-group" open={onlyReady || list.some((c) => readyUnitCount(c) > 0)}>
+          <summary>
+            <span className="grow">{term}</span>
+            <span className="muted small">{list.length} ders</span>
+          </summary>
+          <CourseList courses={list} />
+        </details>
+      ))}
       <h2 className="section-title">Ders ekle</h2>
       <AddCourseLinks />
     </Page>
@@ -53,7 +84,7 @@ export function CoursePage() {
   const grid = (units: typeof midterm, tone: 'green' | 'orange') => (
     <div className="grid four">
       {units.map((u) => (
-        <Link key={u.id} to={`/ders/${course.id}/unite/${u.id}`} className={`unit-tile ${tone}`}>
+        <Link key={u.id} to={`/ders/${course.id}/unite/${u.id}`} className={`unit-tile ${tone} ${unitReady(u) ? '' : 'not-ready'}`} title={u.title}>
           <span className="tile-icon"><BookOpenText size={22} /></span>
           <span className="muted small">Ünite</span>
           <span className="unit-num">{u.number}</span>

@@ -1,0 +1,121 @@
+{
+  "id": "calisma-iliskileri-ve-etik",
+  "code": "BİL2001",
+  "title": "Çalışma İlişkileri ve Etik",
+  "term": "2. Sınıf · Güz (III. Yarıyıl)",
+  "description": "BİL2001 · 2. Sınıf · Güz (III. Yarıyıl) · 3 kredi, 4 AKTS. Ünite başlıkları Atatürk Üniversitesi AÖF Bilgisayar Programcılığı resmî ders içeriğinden alınmıştır.",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "Çalışma İlişkilerine Giriş",
+      "examScope": "all",
+      "focus": "Çalışma İlişkilerine Giriş",
+      "content": {}
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "Endüstri İlişkilerinde Sistem Teorisi",
+      "examScope": "all",
+      "focus": "Endüstri İlişkilerinde Sistem Teorisi",
+      "content": {}
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "Çalışma İlişkilerine Kuramsal Bakış",
+      "examScope": "all",
+      "focus": "Çalışma İlişkilerine Kuramsal Bakış",
+      "content": {}
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "Çalışma Yaşamı ve Devlet",
+      "examScope": "all",
+      "focus": "Çalışma Yaşamı ve Devlet",
+      "content": {}
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "Birey ve Kişilik",
+      "examScope": "all",
+      "focus": "Birey ve Kişilik",
+      "content": {}
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "Duygular, Değerler, Tutumlar ve İş Tatmini",
+      "examScope": "all",
+      "focus": "Duygular, Değerler, Tutumlar ve İş Tatmini",
+      "content": {}
+    },
+    {
+      "id": "u7",
+      "number": 7,
+      "title": "Çalışma Yaşamında Gruplar ve Takımlar",
+      "examScope": "all",
+      "focus": "Çalışma Yaşamında Gruplar ve Takımlar",
+      "content": {}
+    },
+    {
+      "id": "u8",
+      "number": 8,
+      "title": "Çalışma İlişkilerinde Çatışma",
+      "examScope": "final",
+      "focus": "Çalışma İlişkilerinde Çatışma",
+      "content": {}
+    },
+    {
+      "id": "u9",
+      "number": 9,
+      "title": "Çalışma İlişkilerinde Stres ve Yönetimi",
+      "examScope": "final",
+      "focus": "Çalışma İlişkilerinde Stres ve Yönetimi",
+      "content": {}
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "title": "Çalışma İlişkilerinde Sendika ve Sendikacılık",
+      "examScope": "final",
+      "focus": "Çalışma İlişkilerinde Sendika ve Sendikacılık",
+      "content": {}
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "title": "Toplu Pazarlık ve Toplu İş Sözleşmesi",
+      "examScope": "final",
+      "focus": "Toplu Pazarlık ve Toplu İş Sözleşmesi",
+      "content": {}
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "title": "Çalışma İlişkilerinde Güncel Gelişmeler",
+      "examScope": "final",
+      "focus": "Çalışma İlişkilerinde Güncel Gelişmeler",
+      "content": {}
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "title": "Psikolojik Sözleşme ve Kariyer",
+      "examScope": "final",
+      "focus": "Psikolojik Sözleşme ve Kariyer",
+      "content": {}
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "title": "Çalışma Yaşamında Etik",
+      "examScope": "final",
+      "focus": "Çalışma Yaşamında Etik",
+      "content": {}
+    }
+  ]
+}

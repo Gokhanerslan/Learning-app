@@ -39,8 +39,7 @@ jobs:
           distribution: temurin
           java-version: 21
 
-      - uses: android-actions/setup-android@v3
-
+      # ubuntu-latest'te Android SDK hazır kurulu gelir (ANDROID_HOME); eksik platformları Gradle kendisi indirir.
       - name: Web uygulamasını derle ve Android projesine kopyala
         run: |
           npm ci

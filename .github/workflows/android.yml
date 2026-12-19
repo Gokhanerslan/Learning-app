@@ -1,0 +1,75 @@
+# Android APK'sını derler ve GitHub "Releases" sayfasında yayımlar.
+# Telefondan indirme adresi: https://github.com/<kullanıcı>/<depo>/releases/latest
+name: Android APK
+
+on:
+  push:
+    paths:
+      - 'src/**'
+      - 'dersler/**'
+      - 'public/**'
+      - 'index.html'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'capacitor.config.json'
+      - 'android/**'
+      - '.github/workflows/android.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - uses: android-actions/setup-android@v3
+
+      - name: Web uygulamasını derle ve Android projesine kopyala
+        run: |
+          npm ci
+          npm run build
+          npx cap sync android
+
+      - name: APK derle
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleRelease --no-daemon -PversionCode=${{ github.run_number }} -PversionName=1.${{ github.run_number }}
+
+      - name: APK'yı adlandır
+        run: cp android/app/build/outputs/apk/release/app-release.apk OgrenmeAsistani.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: OgrenmeAsistani-apk
+          path: OgrenmeAsistani.apk
+
+      - name: Release yayımla
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: android-v1.${{ github.run_number }}
+          name: Öğrenme Asistanı Android 1.${{ github.run_number }}
+          target_commitish: ${{ github.sha }}
+          make_latest: true
+          body: |
+            Telefona kurmak için aşağıdaki **OgrenmeAsistani.apk** dosyasını indirip açın.
+            İlk kurulumda Android "bilinmeyen kaynaklardan yükleme" izni isteyebilir.
+            Yeni sürümler öncekinin üzerine kurulur; ilerlemeniz korunur.
+          files: OgrenmeAsistani.apk

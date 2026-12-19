@@ -88,3 +88,10 @@ src/activities/        Etkinlik bileşenleri ve soru motoru
 src/pages/             Ekranlar
 src/store/             localStorage tabanlı durum (dersler, ilerleme, ayarlar)
 ```
+
+## Android uygulaması
+
+Telefona kurmak için: **https://github.com/gokhanerslan/learning-app/releases/latest** adresinden
+`OgrenmeAsistani.apk` dosyasını indirip açın (ilk kurulumda "bilinmeyen kaynaklardan yükleme" izni istenebilir).
+APK, depoya her gönderimde GitHub Actions tarafından otomatik derlenir; yeni sürüm eskisinin üzerine kurulur,
+ilerleme kaybolmaz. Dil Antrenmanı'nda seslendirme ve konuşma tanıma için telefonun kendi servisleri kullanılır.

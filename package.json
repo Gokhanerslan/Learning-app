@@ -9,16 +9,24 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "build:pc": "tsc -b && vite build --mode pc && node scripts/copy-pc.ts",
-    "dersleri-dogrula": "node scripts/validate-courses.ts"
+    "dersleri-dogrula": "node scripts/validate-courses.ts",
+    "android:sync": "npm run build && npx -y node@24 node_modules/@capacitor/cli/bin/capacitor sync android"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.22.0",
+    "@capacitor-community/speech-recognition": "^9.0.0",
+    "@capacitor-community/text-to-speech": "^9.0.0",
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/share": "^9.0.2",
     "lucide-react": "^1.94.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.8"
   },
   "devDependencies": {
+    "@capacitor/cli": "^9.2.0",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",

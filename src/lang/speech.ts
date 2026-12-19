@@ -1,9 +1,18 @@
 // Tarayıcının yerleşik seslendirme (speechSynthesis) ve konuşma tanıma (SpeechRecognition) özellikleri.
 // İkisi de isteğe bağlıdır; desteklenmeyen tarayıcılarda ilgili alıştırmalar atlanır.
+// Android uygulamasında WebView bu API'leri sunmadığı için cihazın yerel servisleri (Capacitor eklentileri) kullanılır.
+import { isNative } from '../native'
 
-export const canSpeak = () => typeof window !== 'undefined' && 'speechSynthesis' in window
+export const canSpeak = () => isNative() || (typeof window !== 'undefined' && 'speechSynthesis' in window)
 
 export function speak(text: string, lang = 'en-US', rate = 0.9) {
+  if (isNative()) {
+    void import('@capacitor-community/text-to-speech').then(async ({ TextToSpeech }) => {
+      await TextToSpeech.stop().catch(() => {})
+      await TextToSpeech.speak({ text, lang, rate, category: 'ambient' }).catch(() => {})
+    })
+    return
+  }
   if (!canSpeak()) return
   speechSynthesis.cancel()
   const u = new SpeechSynthesisUtterance(text)
@@ -32,10 +41,27 @@ function recognitionCtor(): RecognitionCtor | undefined {
   return (w.SpeechRecognition ?? w.webkitSpeechRecognition) as RecognitionCtor | undefined
 }
 
-export const canListen = () => !!recognitionCtor()
+export const canListen = () => isNative() || !!recognitionCtor()
+
+async function listenNative(lang: string): Promise<string[]> {
+  const { SpeechRecognition } = await import('@capacitor-community/speech-recognition')
+  const { available } = await SpeechRecognition.available()
+  if (!available) throw new Error('Bu cihazda konuşma tanıma kullanılamıyor.')
+  const perm = await SpeechRecognition.requestPermissions()
+  if (perm.speechRecognition !== 'granted') throw new Error('Mikrofon izni verilmedi.')
+  try {
+    const res = await SpeechRecognition.start({ language: lang, maxResults: 3, partialResults: false, popup: false })
+    const matches = res.matches ?? []
+    if (!matches.length) throw new Error('Ses algılanmadı.')
+    return matches
+  } catch (e) {
+    throw e instanceof Error && e.message === 'Ses algılanmadı.' ? e : new Error('Ses anlaşılamadı, tekrar deneyin.')
+  }
+}
 
 /** Bir kez dinler; söylenen metnin olası yazımlarını döndürür. */
 export function listenOnce(lang = 'en-US'): Promise<string[]> {
+  if (isNative()) return listenNative(lang)
   const Ctor = recognitionCtor()
   if (!Ctor) return Promise.reject(new Error('Bu tarayıcı konuşma tanımayı desteklemiyor.'))
   return new Promise((resolve, reject) => {

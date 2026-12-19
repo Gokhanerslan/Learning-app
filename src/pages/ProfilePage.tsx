@@ -9,16 +9,12 @@ import { deleteImportedCourse, findCourseById, isRepoCourse, saveImportedCourse,
 import { resetProgress } from '../store/progress'
 import { applyTheme, settingsStore } from '../store/settings'
 import type { Course } from '../types'
+import { saveTextFile } from '../native'
 import { copyText } from '../util'
 
 function downloadJson(course: Course) {
   const { source: _source, ...rest } = course
-  const blob = new Blob([JSON.stringify(rest, null, 2) + '\n'], { type: 'application/json' })
-  const a = document.createElement('a')
-  a.href = URL.createObjectURL(blob)
-  a.download = `${course.id}.json`
-  a.click()
-  URL.revokeObjectURL(a.href)
+  void saveTextFile(`${course.id}.json`, JSON.stringify(rest, null, 2) + '\n')
 }
 
 export function ProfilePage() {

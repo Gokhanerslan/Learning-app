@@ -1,0 +1,6 @@
+{
+  "appId": "com.gokhanerslan.ogrenmeasistani",
+  "appName": "Öğrenme Asistanı",
+  "webDir": "dist",
+  "android": { "allowMixedContent": false }
+}

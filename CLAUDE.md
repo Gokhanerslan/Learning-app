@@ -15,6 +15,8 @@ sunucu yok; ilerleme tarayıcıda (localStorage) saklanır. Arayüz ve içerik d
 
 - `npm run dev` geliştirme sunucusu, `npm run build` web derlemesi (`dist/`)
 - `npm run build:pc` → `pc/OgrenmeAsistani.html` (çift tıklayınca açılan tek dosya). Ders veya kod değişince yeniden üret ve commit et.
+- Android: `android/` (Capacitor). APK'yı `.github/workflows/android.yml` derler ve Releases'e koyar (her push'ta).
+  Yerel eşitleme: `npm run android:sync` (Capacitor CLI Node 24 ister). Yerel özellikler: `src/native.ts`.
 - `npm run dersleri-dogrula` → `dersler/` dosyalarını kontrol eder
 - `npm run lint`
 
